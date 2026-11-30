@@ -330,6 +330,8 @@ type VerseToolbarProps = {
   readonly result: QuranVerse;
   readonly isPlaying: boolean;
   readonly selectedQari: string;
+  readonly repeatMode: "off" | "one" | "surah";
+  readonly autoPlaySurah: boolean;
   readonly showTafsir: boolean;
   readonly copied: boolean;
   readonly isBookmarked: boolean;
@@ -337,6 +339,8 @@ type VerseToolbarProps = {
   readonly onFontSizeChange: (change: number) => void;
   readonly onQariChange: (qariId: string) => void;
   readonly onAudioToggle: () => void;
+  readonly onRepeatToggle: () => void;
+  readonly onAutoPlayToggle: () => void;
   readonly onTafsirToggle: () => void;
   readonly onCopy: () => void;
   readonly onBookmarkToggle: () => void;
@@ -346,6 +350,8 @@ function VerseToolbar({
   result,
   isPlaying,
   selectedQari,
+  repeatMode,
+  autoPlaySurah,
   showTafsir,
   copied,
   isBookmarked,
@@ -353,6 +359,8 @@ function VerseToolbar({
   onFontSizeChange,
   onQariChange,
   onAudioToggle,
+  onRepeatToggle,
+  onAutoPlayToggle,
   onTafsirToggle,
   onCopy,
   onBookmarkToggle,
@@ -368,33 +376,70 @@ function VerseToolbar({
         </span>
       </div>
 
-      <div className="flex items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2">
         <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl border border-slate-200 dark:border-slate-700">
           <button onClick={() => onFontSizeChange(-0.2)} className="px-2 py-1 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-emerald-500 cursor-pointer" title={isEn ? "Decrease text size" : "Kecilkan Teks Arab"}>A-</button>
           <span className="text-[10px] text-slate-400 px-1">{isEn ? "Size" : "Ukuran"}</span>
           <button onClick={() => onFontSizeChange(0.2)} className="px-2 py-1 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-emerald-500 cursor-pointer" title={isEn ? "Increase text size" : "Besarkan Teks Arab"}>A+</button>
         </div>
 
-        {result.audio ? (
-          <div className="flex items-center gap-1.5">
-            <select
-              aria-label={isEn ? "Select Qari" : "Pilih Qori Murottal"}
-              value={selectedQari}
-              onChange={(e) => onQariChange(e.target.value)}
-              className="max-w-44 px-2.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-xs font-medium cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
-              title={isEn ? "Choose Qari (Reciter)" : "Pilih Qori Murottal"}
-            >
-              {QARI_OPTIONS.map((q) => (
-                <option key={q.id} value={q.id}>
-                  {q.label}
-                </option>
-              ))}
-            </select>
-            <button onClick={onAudioToggle} className={`p-2.5 rounded-xl border transition-all cursor-pointer ${isPlaying ? "bg-emerald-600 text-white border-emerald-600 shadow-md shadow-emerald-600/20" : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 border-slate-200 dark:border-slate-700"}`} title={isPlaying ? (isEn ? "Pause Recitation" : "Jeda Murottal") : (isEn ? "Play Recitation" : "Putar Murottal")}>
-              {isPlaying ? <Pause className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-            </button>
-          </div>
-        ) : null}
+        {/* Qari selector + audio controls */}
+        <div className="flex items-center gap-1.5">
+          <select
+            aria-label={isEn ? "Select Qari" : "Pilih Qori Murottal"}
+            value={selectedQari}
+            onChange={(e) => onQariChange(e.target.value)}
+            className="max-w-44 px-2.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-xs font-medium cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
+            title={isEn ? "Choose Qari (Reciter)" : "Pilih Qori Murottal"}
+          >
+            {QARI_OPTIONS.map((q) => (
+              <option key={q.id} value={q.id}>{q.label}</option>
+            ))}
+          </select>
+
+          {/* Play/Pause */}
+          <button
+            onClick={onAudioToggle}
+            className={`p-2.5 rounded-xl border transition-all cursor-pointer ${isPlaying ? "bg-emerald-600 text-white border-emerald-600 shadow-md shadow-emerald-600/20" : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 border-slate-200 dark:border-slate-700"}`}
+            title={isPlaying ? (isEn ? "Pause" : "Jeda") : (isEn ? "Play" : "Putar")}
+          >
+            {isPlaying ? <Pause className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+          </button>
+
+          {/* Repeat mode: off → one → surah */}
+          <button
+            onClick={onRepeatToggle}
+            className={`p-2.5 rounded-xl border transition-all cursor-pointer text-xs font-bold ${
+              repeatMode === "off"
+                ? "bg-slate-100 dark:bg-slate-800 text-slate-400 border-slate-200 dark:border-slate-700"
+                : repeatMode === "one"
+                  ? "bg-blue-100 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border-blue-300 dark:border-blue-700"
+                  : "bg-purple-100 dark:bg-purple-950/60 text-purple-700 dark:text-purple-300 border-purple-300 dark:border-purple-700"
+            }`}
+            title={
+              repeatMode === "off"
+                ? (isEn ? "Repeat: Off" : "Ulangi: Mati")
+                : repeatMode === "one"
+                  ? (isEn ? "Repeat: 1 Verse" : "Ulangi: 1 Ayat")
+                  : (isEn ? "Repeat: Whole Surah" : "Ulangi: Seluruh Surah")
+            }
+          >
+            {repeatMode === "off" ? "🔁" : repeatMode === "one" ? "🔂" : "🔃"}
+          </button>
+
+          {/* Auto-play surah */}
+          <button
+            onClick={onAutoPlayToggle}
+            className={`p-2.5 rounded-xl border transition-all cursor-pointer ${
+              autoPlaySurah
+                ? "bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border-emerald-400 dark:border-emerald-600"
+                : "bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 border-slate-200 dark:border-slate-700"
+            }`}
+            title={autoPlaySurah ? (isEn ? "Stop Auto-play Surah" : "Hentikan Putar Otomatis Surah") : (isEn ? "Auto-play Surah (verse by verse)" : "Putar Otomatis Surah (ayat demi ayat)")}
+          >
+            ▶▶
+          </button>
+        </div>
 
         <button onClick={onTafsirToggle} className={`p-2.5 rounded-xl border transition-all cursor-pointer ${showTafsir ? "bg-emerald-600 text-white border-emerald-600 shadow-md shadow-emerald-600/20" : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 border-slate-200 dark:border-slate-700"}`} title={isEn ? "View Tafsir" : "Lihat Tafsir"}>
           <BookOpenText className="w-4 h-4" />
@@ -431,7 +476,15 @@ export default function QuranPage() {
   const [bookmarkedVerses, setBookmarkedVerses] = useState<QuranVerse[]>([]);
   const audioRef = useRef<HTMLAudioElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
-  const [selectedQari, setSelectedQari] = useState<string>(() => {
+  // --- Repeat & Auto-play ---
+  const [repeatMode, setRepeatMode] = useState<"off" | "one" | "surah">("off");
+  const [autoPlaySurah, setAutoPlaySurah] = useState(false);
+  const autoPlayRef = useRef(false);
+  const repeatModeRef = useRef<"off" | "one" | "surah">("off");
+  // keep refs in sync for use inside audio event handlers
+  useEffect(() => { autoPlayRef.current = autoPlaySurah; }, [autoPlaySurah]);
+  useEffect(() => { repeatModeRef.current = repeatMode; }, [repeatMode]);
+  const [selectedQariState, setSelectedQariState] = useState<string>(() => {
     if (typeof window === "undefined") return QARI_OPTIONS[0].id;
     try {
       const saved = localStorage.getItem(QARI_STORAGE_KEY);
@@ -441,12 +494,13 @@ export default function QuranPage() {
   });
 
   const handleQariChange = (qariId: string) => {
-    setSelectedQari(qariId);
+    setSelectedQariState(qariId);
     setIsPlaying(false);
-    try {
-      localStorage.setItem(QARI_STORAGE_KEY, qariId);
-    } catch {}
+    try { localStorage.setItem(QARI_STORAGE_KEY, qariId); } catch {}
   };
+  // Ref to hold fetchVerseAndPlay so it can be called from inside the audio useEffect
+  // without being a forward reference (declared after the effect)
+  const fetchVerseAndPlayRef = useRef<(s: number, a: number) => void>(() => {});
   const [tafsir, setTafsir] = useState<string | null>(null);
   const [tafsirLoading, setTafsirLoading] = useState(false);
   const [showTafsir, setShowTafsir] = useState(false);
@@ -511,20 +565,56 @@ export default function QuranPage() {
   }, [asbabRequestKey, isEn]);
 
   const audioUrl = result
-    ? buildQariAudioUrl(result.nomor_surah, result.nomor_ayat, selectedQari)
+    ? buildQariAudioUrl(result.nomor_surah, result.nomor_ayat, selectedQariState)
     : undefined;
+
+  // Refs for use inside audio event callbacks (avoid stale closure)
+  const surahRef = useRef(surah);
+  const ayatRef = useRef(ayat);
+  const selectedSurahInfoRef = useRef<{ num: number; name: string; verses: number } | undefined>(undefined);
+  useEffect(() => { surahRef.current = surah; }, [surah]);
+  useEffect(() => { ayatRef.current = ayat; }, [ayat]);
+
   useEffect(() => {
     if (!audioUrl) return;
     const audio = new Audio();
     audio.preload = "none";
     audio.src = audioUrl;
-    const stop = () => setIsPlaying(false);
-    audio.addEventListener("ended", stop);
-    audio.addEventListener("pause", stop);
+
+    const onEnded = () => {
+      const mode = repeatModeRef.current;
+      if (mode === "one") {
+        // repeat same ayat
+        audio.currentTime = 0;
+        audio.play().catch(() => setIsPlaying(false));
+        return;
+      }
+      if (mode === "surah" || autoPlayRef.current) {
+        // advance to next verse
+        const maxVerses = selectedSurahInfoRef.current?.verses ?? 1;
+        const nextAyat = ayatRef.current + 1;
+        if (nextAyat <= maxVerses) {
+          setAyat(nextAyat);
+          // fetchVerse will trigger audioUrl change → new Audio obj → auto-play
+          void fetchVerseAndPlayRef.current(surahRef.current, nextAyat);
+        } else {
+          // end of surah
+          setIsPlaying(false);
+          setAutoPlaySurah(false);
+        }
+        return;
+      }
+      setIsPlaying(false);
+    };
+
+    const onPause = () => { if (!autoPlayRef.current && repeatModeRef.current === "off") setIsPlaying(false); };
+
+    audio.addEventListener("ended", onEnded);
+    audio.addEventListener("pause", onPause);
     audioRef.current = audio;
     return () => {
-      audio.removeEventListener("ended", stop);
-      audio.removeEventListener("pause", stop);
+      audio.removeEventListener("ended", onEnded);
+      audio.removeEventListener("pause", onPause);
       audio.pause();
       audio.removeAttribute("src");
       audio.load();
@@ -533,6 +623,8 @@ export default function QuranPage() {
   }, [audioUrl]);
 
   const selectedSurahInfo = SURAH_LIST.find((s) => s.num === surah);
+  // keep ref in sync for audio callbacks
+  useEffect(() => { selectedSurahInfoRef.current = selectedSurahInfo; }, [selectedSurahInfo]);
   const filteredSurahs = filterSurahs(SURAH_LIST, searchQuery);
   const hasSelection = filteredSurahs.some(s => s.num === surah);
   const requestVersion = useRef(0);
@@ -555,13 +647,60 @@ export default function QuranPage() {
   const resetMediaState = () => {
     audioRef.current?.pause();
     setIsPlaying(false);
+    setAutoPlaySurah(false);
     setTafsir(null);
     setShowTafsir(false);
   };
 
+  const syncBookmarkState = (surahNumber: number, ayatNumber: number) => {
+    try {
+      const savedBookmarks: string[] = JSON.parse(localStorage.getItem("quran_bookmarks") || "[]");
+      setIsBookmarked(savedBookmarks.includes(`${surahNumber}:${ayatNumber}`));
+    } catch {
+      setIsBookmarked(false);
+    }
+  };
+
+  // fetchVerseAndPlay: fetch a verse then auto-play it (used by auto-play chain)
+  const fetchVerseAndPlay = async (targetSurah: number, targetAyat: number) => {
+    setAyat(targetAyat);
+    const version = ++requestVersion.current;
+    setLoading(true);
+    setLoadingAction("verse");
+    setResult(null);
+    setCopied(false);
+    setAsbabunNuzul(null);
+    setAsbabLoading(true);
+    setPageNotice(null);
+    try {
+      const verse = await loadVerseFromStaticData(targetSurah, targetAyat);
+      if (version !== requestVersion.current) return;
+      setResult(verse);
+      cacheVerse(verse);
+      syncBookmarkState(targetSurah, targetAyat);
+      // Audio useEffect will rebuild the audio object; play after a tick
+      setTimeout(() => {
+        audioRef.current?.play()
+          .then(() => setIsPlaying(true))
+          .catch(() => setIsPlaying(false));
+      }, 120);
+    } catch {
+      if (version !== requestVersion.current) return;
+      setIsPlaying(false);
+      setAutoPlaySurah(false);
+    } finally {
+      if (version === requestVersion.current) {
+        setLoading(false);
+        setLoadingAction(null);
+        setAsbabLoading(false);
+      }
+    }
+  };
+  useEffect(() => { fetchVerseAndPlayRef.current = fetchVerseAndPlay; });
+
   const toggleAudio = () => {
     const el = audioRef.current;
-    if (!el || !result?.audio) return;
+    if (!el || !result) return;
     if (typeof navigator !== "undefined" && !navigator.onLine) {
       Swal.fire({
         toast: true,
@@ -578,6 +717,31 @@ export default function QuranPage() {
       setIsPlaying(false);
     } else {
       el.play().then(() => setIsPlaying(true)).catch(() => setIsPlaying(false));
+    }
+  };
+
+  const toggleRepeat = () => {
+    setRepeatMode((prev) => {
+      const next = prev === "off" ? "one" : prev === "one" ? "surah" : "off";
+      return next;
+    });
+  };
+
+  const toggleAutoPlay = () => {
+    if (autoPlaySurah) {
+      setAutoPlaySurah(false);
+      audioRef.current?.pause();
+      setIsPlaying(false);
+      return;
+    }
+    if (!result) return;
+    setAutoPlaySurah(true);
+    setRepeatMode("off");
+    // Start playing current ayat if not already
+    if (!isPlaying) {
+      audioRef.current?.play()
+        .then(() => setIsPlaying(true))
+        .catch(() => setIsPlaying(false));
     }
   };
 
@@ -613,15 +777,6 @@ export default function QuranPage() {
       setTafsir(getCachedTafsir(surahNumber, ayatNumber) || (isEn ? "Unable to load tafsir. Check your connection and try again." : "Tafsir belum dapat dimuat. Periksa koneksi lalu coba lagi."));
     } finally {
       setTafsirLoading(false);
-    }
-  };
-
-  const syncBookmarkState = (surahNumber: number, ayatNumber: number) => {
-    try {
-      const savedBookmarks: string[] = JSON.parse(localStorage.getItem("quran_bookmarks") || "[]");
-      setIsBookmarked(savedBookmarks.includes(`${surahNumber}:${ayatNumber}`));
-    } catch {
-      setIsBookmarked(false);
     }
   };
 
@@ -1020,7 +1175,9 @@ export default function QuranPage() {
           <VerseToolbar
             result={result}
             isPlaying={isPlaying}
-            selectedQari={selectedQari}
+            selectedQari={selectedQariState}
+            repeatMode={repeatMode}
+            autoPlaySurah={autoPlaySurah}
             showTafsir={showTafsir}
             copied={copied}
             isBookmarked={isBookmarked}
@@ -1028,6 +1185,8 @@ export default function QuranPage() {
             onFontSizeChange={(change) => setFontSize((previous) => Math.min(3.5, Math.max(1.5, previous + change)))}
             onQariChange={handleQariChange}
             onAudioToggle={toggleAudio}
+            onRepeatToggle={toggleRepeat}
+            onAutoPlayToggle={toggleAutoPlay}
             onTafsirToggle={toggleTafsir}
             onCopy={copyVerse}
             onBookmarkToggle={toggleBookmark}
