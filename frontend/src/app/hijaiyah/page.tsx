@@ -483,7 +483,21 @@ export default function HijaiyahPage() {
       )}
 
       {/* Navigasi Terkait */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+        <Link
+          href="/iqro"
+          className="p-5 rounded-2xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/30 flex items-center justify-between group hover:border-emerald-500 transition-colors"
+        >
+          <div>
+            <h4 className="font-bold text-slate-900 dark:text-slate-100 group-hover:text-emerald-600 transition-colors">
+              {isEn ? "Practice Reading Iqro 1–6 →" : "Praktek Baca Iqro 1–6 →"}
+            </h4>
+            <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
+              {isEn ? "Step-by-step reading practice with audio & mic" : "Latihan baca bertahap dengan audio & uji suara"}
+            </p>
+          </div>
+          <ArrowRight className="w-5 h-5 text-emerald-600 group-hover:translate-x-1 transition-transform" />
+        </Link>
         <Link
           href="/tajweed"
           className="p-5 rounded-2xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/30 flex items-center justify-between group hover:border-emerald-500 transition-colors"

@@ -199,6 +199,12 @@ export default function LearningPage() {
           <span className="block text-xs uppercase tracking-wider text-emerald-200 mb-1">{t("belajar.hijaiyah.badge")}</span>
           {t("belajar.hijaiyah.cta")}
         </Link>
+        <Link href="/iqro" className="block rounded-2xl bg-linear-to-br from-teal-600 to-emerald-800 p-6 text-white font-semibold shadow-sm hover:scale-[1.01] transition-transform">
+          <span className="block text-xs uppercase tracking-wider text-emerald-200 mb-1">
+            {language === "en" ? "Reading Practice" : "Praktek Baca"}
+          </span>
+          {language === "en" ? "Iqro 1–6 Interactive" : "Praktek Baca Iqro 1–6"}
+        </Link>
         <Link href="/praktik-ibadah" className="block rounded-2xl bg-emerald-700 p-6 text-white font-semibold shadow-sm hover:scale-[1.01] transition-transform">
           <span className="block text-xs uppercase tracking-wider text-emerald-200 mb-1">{t("belajar.praktik.badge")}</span>
           {t("belajar.praktik.cta")}

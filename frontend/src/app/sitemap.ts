@@ -4,7 +4,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
 const ROUTES = [
   "/", "/quran", "/hadith", "/rujukan", "/matan", "/jadwal", "/dzikir", "/asmaul", "/doa", "/kiblat",
-  "/tajweed", "/balaghoh", "/belajar", "/tazkiyah", "/aqidah", "/fiqh", "/ushul-fiqh", "/musthalah-hadits",
+  "/tajweed", "/iqro", "/balaghoh", "/belajar", "/tazkiyah", "/aqidah", "/fiqh", "/ushul-fiqh", "/musthalah-hadits",
   "/peradaban", "/parenting", "/ulumul-quran", "/faraidh", "/adab-digital", "/muslimah", "/siyasah",
   "/fitnah-akhir-zaman", "/kisah-nabi", "/islam-nusantara", "/sahabat-surga", "/lingkungan", "/fiqh-dakwah",
   "/munakahat", "/muamalah", "/integritas", "/komparasi", "/sains", "/makanan-halal", "/medis", "/sirah",
