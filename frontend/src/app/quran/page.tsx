@@ -41,6 +41,22 @@ interface QuranVerse {
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
+const QARI_STORAGE_KEY = "quran_qari";
+const QARI_OPTIONS = [
+  { id: "Abdurrahman-as-Sudais", label: "Syaikh Abdurrahman As-Sudais" },
+  { id: "Yasser-Al-Dosari", label: "Syaikh Yasser Al-Dosari" },
+  { id: "Misyari-Rasyid-Al-Afasi", label: "Syaikh Misyari Rasyid Al-Afasy" },
+  { id: "Abdullah-Al-Juhany", label: "Syaikh Abdullah Al-Juhany" },
+  { id: "Abdul-Muhsin-Al-Qasim", label: "Syaikh Abdul Muhsin Al-Qasim" },
+  { id: "Ibrahim-Al-Dossari", label: "Syaikh Ibrahim Al-Dossari" },
+] as const;
+
+function buildQariAudioUrl(surahNum: number, ayatNum: number, qariId: string): string {
+  const s = String(surahNum).padStart(3, "0");
+  const a = String(ayatNum).padStart(3, "0");
+  return `https://cdn.equran.id/audio-partial/${qariId}/${s}${a}.mp3`;
+}
+
 type PageNotice = {
   message: string;
 };
@@ -313,11 +329,13 @@ function SurahReader({ verses, fontSize, isEn, onBack }: SurahReaderProps) {
 type VerseToolbarProps = {
   readonly result: QuranVerse;
   readonly isPlaying: boolean;
+  readonly selectedQari: string;
   readonly showTafsir: boolean;
   readonly copied: boolean;
   readonly isBookmarked: boolean;
   readonly isEn: boolean;
   readonly onFontSizeChange: (change: number) => void;
+  readonly onQariChange: (qariId: string) => void;
   readonly onAudioToggle: () => void;
   readonly onTafsirToggle: () => void;
   readonly onCopy: () => void;
@@ -327,11 +345,13 @@ type VerseToolbarProps = {
 function VerseToolbar({
   result,
   isPlaying,
+  selectedQari,
   showTafsir,
   copied,
   isBookmarked,
   isEn,
   onFontSizeChange,
+  onQariChange,
   onAudioToggle,
   onTafsirToggle,
   onCopy,
@@ -356,9 +376,24 @@ function VerseToolbar({
         </div>
 
         {result.audio ? (
-          <button onClick={onAudioToggle} className={`p-2.5 rounded-xl border transition-all cursor-pointer ${isPlaying ? "bg-emerald-600 text-white border-emerald-600 shadow-md shadow-emerald-600/20" : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 border-slate-200 dark:border-slate-700"}`} title={isPlaying ? (isEn ? "Pause Recitation" : "Jeda Murottal") : (isEn ? "Play Recitation" : "Putar Murottal")}>
-            {isPlaying ? <Pause className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-          </button>
+          <div className="flex items-center gap-1.5">
+            <select
+              aria-label={isEn ? "Select Qari" : "Pilih Qori Murottal"}
+              value={selectedQari}
+              onChange={(e) => onQariChange(e.target.value)}
+              className="max-w-44 px-2.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-xs font-medium cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
+              title={isEn ? "Choose Qari (Reciter)" : "Pilih Qori Murottal"}
+            >
+              {QARI_OPTIONS.map((q) => (
+                <option key={q.id} value={q.id}>
+                  {q.label}
+                </option>
+              ))}
+            </select>
+            <button onClick={onAudioToggle} className={`p-2.5 rounded-xl border transition-all cursor-pointer ${isPlaying ? "bg-emerald-600 text-white border-emerald-600 shadow-md shadow-emerald-600/20" : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 border-slate-200 dark:border-slate-700"}`} title={isPlaying ? (isEn ? "Pause Recitation" : "Jeda Murottal") : (isEn ? "Play Recitation" : "Putar Murottal")}>
+              {isPlaying ? <Pause className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+            </button>
+          </div>
         ) : null}
 
         <button onClick={onTafsirToggle} className={`p-2.5 rounded-xl border transition-all cursor-pointer ${showTafsir ? "bg-emerald-600 text-white border-emerald-600 shadow-md shadow-emerald-600/20" : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 border-slate-200 dark:border-slate-700"}`} title={isEn ? "View Tafsir" : "Lihat Tafsir"}>
@@ -396,6 +431,22 @@ export default function QuranPage() {
   const [bookmarkedVerses, setBookmarkedVerses] = useState<QuranVerse[]>([]);
   const audioRef = useRef<HTMLAudioElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
+  const [selectedQari, setSelectedQari] = useState<string>(() => {
+    if (typeof window === "undefined") return QARI_OPTIONS[0].id;
+    try {
+      const saved = localStorage.getItem(QARI_STORAGE_KEY);
+      if (saved && QARI_OPTIONS.some((q) => q.id === saved)) return saved;
+    } catch {}
+    return QARI_OPTIONS[0].id;
+  });
+
+  const handleQariChange = (qariId: string) => {
+    setSelectedQari(qariId);
+    setIsPlaying(false);
+    try {
+      localStorage.setItem(QARI_STORAGE_KEY, qariId);
+    } catch {}
+  };
   const [tafsir, setTafsir] = useState<string | null>(null);
   const [tafsirLoading, setTafsirLoading] = useState(false);
   const [showTafsir, setShowTafsir] = useState(false);
@@ -459,7 +510,9 @@ export default function QuranPage() {
     return () => { active = false; };
   }, [asbabRequestKey, isEn]);
 
-  const audioUrl = result?.audio;
+  const audioUrl = result
+    ? buildQariAudioUrl(result.nomor_surah, result.nomor_ayat, selectedQari)
+    : undefined;
   useEffect(() => {
     if (!audioUrl) return;
     const audio = new Audio();
@@ -967,11 +1020,13 @@ export default function QuranPage() {
           <VerseToolbar
             result={result}
             isPlaying={isPlaying}
+            selectedQari={selectedQari}
             showTafsir={showTafsir}
             copied={copied}
             isBookmarked={isBookmarked}
             isEn={isEn}
             onFontSizeChange={(change) => setFontSize((previous) => Math.min(3.5, Math.max(1.5, previous + change)))}
+            onQariChange={handleQariChange}
             onAudioToggle={toggleAudio}
             onTafsirToggle={toggleTafsir}
             onCopy={copyVerse}
