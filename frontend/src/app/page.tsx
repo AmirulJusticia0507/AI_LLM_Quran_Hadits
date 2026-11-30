@@ -27,6 +27,7 @@ import {
   Lightbulb,
   ArrowRight,
   ArrowUp,
+  ArrowDown,
   History,
   Plus,
   Download,
@@ -307,6 +308,7 @@ export default function ChatPage() {
   const [dismissOfflineBanner, setDismissOfflineBanner] = useState(false);
   const webLLM = useWebLLM();
   const [showScrollTop, setShowScrollTop] = useState(false);
+  const [showScrollBottom, setShowScrollBottom] = useState(false);
   const [showSessions, setShowSessions] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const chatContainerRef = useRef<HTMLDivElement>(null);
@@ -346,7 +348,8 @@ export default function ChatPage() {
   const handleScroll = useCallback(() => {
     if (chatContainerRef.current) {
       const { scrollTop, scrollHeight, clientHeight } = chatContainerRef.current;
-      setShowScrollTop(scrollHeight - scrollTop - clientHeight > 300);
+      setShowScrollTop(scrollTop > 200);
+      setShowScrollBottom(scrollHeight - scrollTop - clientHeight > 200);
     }
   }, []);
 
@@ -1365,16 +1368,32 @@ export default function ChatPage() {
         <div ref={messagesEndRef} />
       </div>
 
-      {/* Scroll to Top Button */}
-      {showScrollTop && (
-        <button
-          onClick={scrollToTop}
-          aria-label="Kembali ke atas"
-          title="Kembali ke atas"
-          className="fixed bottom-20 sm:bottom-28 right-4 sm:right-6 z-50 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-emerald-600 text-white shadow-lg shadow-emerald-600/30 flex items-center justify-center hover:bg-emerald-500 transition-all active:scale-95 cursor-pointer animate-in fade-in touch-manipulation"
-        >
-          <ArrowUp className="w-4 h-4 sm:w-4 sm:h-4" />
-        </button>
+      {/* Scroll Top / Bottom Buttons */}
+      {(showScrollTop || showScrollBottom) && (
+        <div className="fixed bottom-20 sm:bottom-28 right-4 sm:right-6 z-50 flex flex-col gap-2">
+          {showScrollTop && (
+            <button
+              type="button"
+              onClick={scrollToTop}
+              aria-label="Kembali ke atas"
+              title="Kembali ke atas"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-emerald-600 text-white shadow-lg shadow-emerald-600/30 flex items-center justify-center hover:bg-emerald-500 transition-all active:scale-95 cursor-pointer animate-in fade-in touch-manipulation"
+            >
+              <ArrowUp className="w-4 h-4 sm:w-4 sm:h-4" />
+            </button>
+          )}
+          {showScrollBottom && (
+            <button
+              type="button"
+              onClick={scrollToBottom}
+              aria-label="Ke bawah percakapan"
+              title="Ke bawah percakapan"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-emerald-600 text-white shadow-lg shadow-emerald-600/30 flex items-center justify-center hover:bg-emerald-500 transition-all active:scale-95 cursor-pointer animate-in fade-in touch-manipulation"
+            >
+              <ArrowDown className="w-4 h-4 sm:w-4 sm:h-4" />
+            </button>
+          )}
+        </div>
       )}
 
       {/* Input Form Bar */}
