@@ -7129,6 +7129,71 @@ export const lembagaIslamIndonesia: Course = {
   ]
 };
 
+export const manhajNuMuhammadiyah: Course = {
+  id: 'manhaj-nu-muhammadiyah',
+  title: 'Manhaj Keilmuan NU & Muhammadiyah',
+  description: 'Memahami metodologi beragama, Bahtsul Masail & amaliah Ahlussunnah Wal Jama\'ah NU serta manhaj Tajdid & Majelis Tarjih Muhammadiyah secara berimbang.',
+  note: 'Disusun untuk memperkaya wawasan umat tentang dua pilar organisasi Islam terbesar di Indonesia agar perbedaan furu\'iyyah disikapi dengan ilmu dan ukhuwah.',
+  lessons: [
+    {
+      id: 'manhaj-aswaja-nu',
+      title: 'Manhaj Ahlussunnah Wal Jama\'ah Nahdlatul Ulama (NU)',
+      category: 'Nahdlatul Ulama',
+      summary: 'NU merumuskan manhaj bermadzhab dalam aqidah, fiqih, dan tasawuf dengan prinsip tawasuth, tawazun, tasamuh, dan i\'tidal.',
+      points: [
+        'Tiga Pilar Keilmuan Aswaja NU: Aqidah mengikuti Imam Abu al-Hasan al-Asy\'ari dan Imam Abu Manshur al-Maturidi; Fiqih mengikuti salah satu dari empat madzhab mu\'tabar (Hanafi, Maliki, Syafi\'i, Hanbali); Tasawuf mengikuti Imam al-Junaid al-Baghdadi dan Imam al-Ghazali.',
+        'Prinsip Kemasyarakatan (Mabadi Khaira Ummah): Tawasuth (moderat), Tawazun (seimbang), Tasamuh (toleran), dan I\'tidal (tegak lurus pada keadilan).',
+        'Qanun Asasi KH. Hasyim Asy\'ari: Menekankan pentingnya persatuan ulama, menjaga sanad keilmuan pesantren, dan menolak perpecahan umat.',
+        'Kaidah Fiqih Pelestarian Budaya: "Al-muhafazhah \'ala al-qadim ash-shalih wal akhdzu bil jadid al-ashlah" (menjaga tradisi lama yang baik dan mengambil hal baru yang lebih maslahat).'
+      ],
+      practice: 'Pelajari struktur berpikir bermadzhab agar memahami bahwa pendapat fiqih di pesantren selalu berpijak pada rujukan kitab dan dalil ulama.',
+      source: { label: 'NU Online — Pengertian & Pilar Aswaja NU', href: 'https://islam.nu.or.id' }
+    },
+    {
+      id: 'bahtsul-masail-amaliah-nu',
+      title: 'Bahtsul Masail & Dasar Amaliah Pesantren',
+      category: 'Nahdlatul Ulama',
+      summary: 'Forum Bahtsul Masail menjawab persoalan kontemporer lewat metode qauli, ilhaqi, dan manhaji; tradisi amaliah berpijak pada dalil umum Al-Qur\'an & Hadits.',
+      points: [
+        'Tiga Metode Istinbath Bahtsul Masail NU: Qauli (merujuk langsung ibarat kitab madzhab), Ilhaqi (menyamakan kasus baru dengan padanan hukum di kitab), dan Manhaji (menerapkan kaidah ushul fiqih para imam madzhab).',
+        'Qunut Subuh & Ziarah Kubur: Qunut subuh berlandaskan riwayat hadits Anas bin Malik (HR. Ahmad/ad-Daruquthni) dan amalan madzhab Syafi\'i; ziarah kubur dianjurkan untuk mengingat akhirat (HR. Muslim no. 977).',
+        'Tahlilan, Yasinan & Istighosah: Merupakan wadah berkumpul membaca kalimat thayyibah (tahlil, tahmid, tasbih), Al-Qur\'an, shalawat, doa untuk ahli kubur, dan sedekah makanan.',
+        'Peringatan Maulid Nabi ﷺ: Dipandang sebagai ekspresi mahabbah (cinta) kepada Rasulullah ﷺ dan sarana dakwah sirah nabawiyah.'
+      ],
+      practice: 'Saat mengamalkan tradisi tahlil atau istighosah, niatkan murni untuk dzikir, doa, dan mempererat silaturahmi tetangga tanpa menganggap wajib hal yang sunnah.',
+      source: hadith(1002)
+    },
+    {
+      id: 'manhaj-tajdid-tarjih-muhammadiyah',
+      title: 'Manhaj Tajdid & Majelis Tarjih Muhammadiyah',
+      category: 'Muhammadiyah',
+      summary: 'Muhammadiyah mengusung gerakan dakwah Islam berkemajuan dengan tajdid (pembaruan) dan istinbath hukum Majelis Tarjih berbasis Al-Qur\'an dan Sunnah Maqbulah.',
+      points: [
+        'Semangat Tajdid KH. Ahmad Dahlan: Mengajak kembali langsung kepada Al-Qur\'an dan As-Sunnah as-Shahihah (pemurnian aqidah dan ibadah mahdhah) sekaligus memajukan pendidikan, kesehatan, dan amal sosial modern.',
+        'Metode Majelis Tarjih dan Tajdid: Menggunakan pendekatan Bayani (analisis teks Al-Qur\'an dan Hadits maqbul), Burhani (ilmu pengetahuan & rasionalitas), serta Irfani (ketulusan hati), dengan istinbath qiyasi dan istishlahi.',
+        'Prinsip dalam Ibadah & Muamalah: Dalam ibadah mahdhah berpegang pada tuntunan tegas Nabi ﷺ, sedangkan dalam muamalah duniawiyah terbuka luas selama tidak bertentangan dengan nash.',
+        'Kalender Hijriah Global & Hisab: Mengembangkan metode Hisab Hakiki Wujudul Hilal dan Kalender Hijriah Global Tunggal (KHGT) berbasis ilmu falak modern.'
+      ],
+      practice: 'Teladani etos amal usaha Muhammadiyah dalam mengelola pendidikan, layanan kesehatan, dan penanggulangan bencana secara profesional.',
+      source: { label: 'Tarjih Muhammadiyah — Manhaj Tarjih & Tajdid', href: 'https://tarjih.or.id' }
+    },
+    {
+      id: 'titik-temu-nu-muhammadiyah',
+      title: 'Titik Temu & Etika Menyikapi Perbedaan Furu\'iyyah',
+      category: 'Ukhuwah Islamiyah',
+      summary: 'NU dan Muhammadiyah sepakat pada pokok rukun iman, rukun Islam, dan NKRI; perbedaan teknis ibadah tidak boleh memutus shalat berjamaah dan persaudaraan.',
+      points: [
+        'Kesepakatan Ushul (Pokok Agama): Kedua organisasi berpegang pada Al-Qur\'an, Sunnah Nabi ﷺ, rukun iman yang enam, rukun Islam yang lima, serta kesepakatan ulama Ahlussunnah.',
+        'Contoh Perbedaan Furu\'iyyah yang Sah: Qunut subuh (sunnah ab\'ad di Syafi\'iyyah vs tidak qunut di mayoritas Tarjih), jumlah rakaat tarawih (20 rakaat vs 8 rakaat + 3 witir), dan awal bulan Hijriah (rukyatul hilal vs hisab).',
+        'Etika Shalat Berjamaah: Jika bermakmum kepada imam yang berbeda dalam masalah furu\'iyyah, tetap ikuti imam dengan lapang dada karena persatuan jamaah jauh lebih utama.',
+        'Kolaborasi Kemanusiaan: NU (LPBI/NU Care-LAZISNU) dan Muhammadiyah (MDMC/Lazismu) kerap bahu-membahu dalam misi sosial, kesehatan, dan kebencanaan.'
+      ],
+      practice: 'Jaga lisan di ruang nyata maupun media sosial; hindari mengolok-olok perbedaan amaliah furu\'iyyah antarwarga NU, Muhammadiyah, maupun ormas Islam lainnya.',
+      source: quran('49/10')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -7216,4 +7281,5 @@ export const courseLinks = [
   { href: '/fiqh-hari-raya', title: fiqhHariRaya.title, description: fiqhHariRaya.description },
   { href: '/adab-jalan-raya', title: adabJalanRaya.title, description: adabJalanRaya.description },
   { href: '/lembaga-islam-indonesia', title: lembagaIslamIndonesia.title, description: lembagaIslamIndonesia.description },
+  { href: '/manhaj-nu-muhammadiyah', title: manhajNuMuhammadiyah.title, description: manhajNuMuhammadiyah.description },
 ];
