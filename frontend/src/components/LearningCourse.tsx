@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { useState, useSyncExternalStore } from 'react';
+import { useMemo, useState, useSyncExternalStore } from 'react';
 import type { Course } from '@/data/learning';
 import NasabLessonCharts from '@/components/NasabLessonCharts';
 import HabaibIndonesiaChart from '@/components/HabaibIndonesiaChart';
@@ -30,6 +30,10 @@ export default function LearningCourse({ course }: { course: Course }) {
   const [category, setCategory] = useState('Semua');
   const [onlyPending, setOnlyPending] = useState(false);
   const [storageError, setStorageError] = useState(false);
+  const [quizIndex, setQuizIndex] = useState(0);
+  const [quizSelected, setQuizSelected] = useState<number | null>(null);
+  const [quizScore, setQuizScore] = useState(0);
+  const [quizFinished, setQuizFinished] = useState(false);
   const key = `alhikmah-learning-v1-${course.id}`;
   const raw = useSyncExternalStore(subscribe, () => {
     try { return localStorage.getItem(key) || '[]'; } catch { return '[]'; }
@@ -125,6 +129,53 @@ export default function LearningCourse({ course }: { course: Course }) {
     (!onlyPending || !completed.includes(l.id)) &&
     [l.title, l.summary, l.category, ...l.points, l.practice, l.source.label].join(' ').toLocaleLowerCase('id').includes(search)
   );
+
+  // Build deterministic mini-quiz questions from module lessons (up to 4 questions)
+  const quizQuestions = useMemo(() => {
+    if (course.lessons.length < 2) return [];
+    const maxQuestions = Math.min(4, course.lessons.length);
+    return course.lessons.slice(0, maxQuestions).map((lesson, idx) => {
+      const distractors = course.lessons
+        .filter((_, otherIdx) => otherIdx !== idx)
+        .slice(0, 3)
+        .map((other) => other.summary);
+      const rawOptions = [lesson.summary, ...distractors];
+      const shift = (idx * 2 + 1) % rawOptions.length;
+      const options = [...rawOptions.slice(shift), ...rawOptions.slice(0, shift)];
+      const correctIndex = options.indexOf(lesson.summary);
+      return {
+        lessonTitle: lesson.title,
+        options,
+        correctIndex,
+      };
+    });
+  }, [course.lessons]);
+
+  const currentQuestion = quizQuestions[quizIndex];
+
+  const handleSelectQuizOption = (optIdx: number) => {
+    if (quizSelected !== null || !currentQuestion) return;
+    setQuizSelected(optIdx);
+    if (optIdx === currentQuestion.correctIndex) {
+      setQuizScore((prev) => prev + 1);
+    }
+  };
+
+  const handleNextQuestion = () => {
+    if (quizIndex + 1 < quizQuestions.length) {
+      setQuizIndex((prev) => prev + 1);
+      setQuizSelected(null);
+    } else {
+      setQuizFinished(true);
+    }
+  };
+
+  const handleResetQuiz = () => {
+    setQuizIndex(0);
+    setQuizSelected(null);
+    setQuizScore(0);
+    setQuizFinished(false);
+  };
 
   return (
     <div className="max-w-5xl mx-auto px-4 py-8 space-y-6">
@@ -276,6 +327,115 @@ export default function LearningCourse({ course }: { course: Course }) {
           </div>
         )}
       </div>
+
+      {quizQuestions.length > 0 && (
+        <section
+          aria-label={en ? 'Module Comprehension Quiz' : 'Kuis Mini Pemahaman Modul'}
+          className="rounded-3xl border border-emerald-200 dark:border-emerald-900 bg-white dark:bg-slate-900 p-6 sm:p-8 space-y-4 shadow-xs"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+                {en ? 'Quick Comprehension Check' : 'Kuis Mini Pemahaman'}
+              </p>
+              <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+                {en ? 'Test Your Understanding of This Module' : 'Uji Pemahaman Materi Modul Ini'}
+              </h2>
+            </div>
+            <span className="text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">
+              {quizFinished
+                ? `${en ? 'Score' : 'Skor'}: ${quizScore}/${quizQuestions.length}`
+                : `${en ? 'Question' : 'Soal'} ${quizIndex + 1}/${quizQuestions.length}`}
+            </span>
+          </div>
+
+          {quizFinished ? (
+            <div className="rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 p-6 text-center space-y-3">
+              <p className="text-lg font-bold text-emerald-900 dark:text-emerald-100">
+                {quizScore === quizQuestions.length
+                  ? en
+                    ? 'MasyaAllah! Perfect score!'
+                    : 'MasyaAllah! Nilai sempurna!'
+                  : en
+                    ? `You answered ${quizScore} of ${quizQuestions.length} correctly.`
+                    : `Anda menjawab benar ${quizScore} dari ${quizQuestions.length} soal.`}
+              </p>
+              <button
+                type="button"
+                onClick={handleResetQuiz}
+                className="px-4 py-2 rounded-xl bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 transition-colors cursor-pointer"
+              >
+                {en ? 'Retake Quiz' : 'Ulangi Kuis'}
+              </button>
+            </div>
+          ) : currentQuestion ? (
+            <div className="space-y-4">
+              <p className="text-sm sm:text-base font-semibold text-slate-800 dark:text-slate-100">
+                {en
+                  ? `Which summary best describes "${currentQuestion.lessonTitle}"?`
+                  : `Manakah ringkasan inti yang paling tepat untuk materi "${currentQuestion.lessonTitle}"?`}
+              </p>
+              <div className="grid gap-2.5">
+                {currentQuestion.options.map((opt, optIdx) => {
+                  const isAnswered = quizSelected !== null;
+                  const isCorrect = optIdx === currentQuestion.correctIndex;
+                  const isPicked = optIdx === quizSelected;
+
+                  let btnClass =
+                    'bg-slate-50 dark:bg-slate-800/70 border-slate-200 dark:border-slate-700 hover:border-emerald-400 text-slate-700 dark:text-slate-200';
+                  if (isAnswered) {
+                    if (isCorrect) {
+                      btnClass =
+                        'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-500 text-emerald-900 dark:text-emerald-100 font-medium';
+                    } else if (isPicked) {
+                      btnClass =
+                        'bg-rose-50 dark:bg-rose-950/50 border-rose-400 text-rose-800 dark:text-rose-200';
+                    } else {
+                      btnClass =
+                        'bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-800 text-slate-400';
+                    }
+                  }
+
+                  return (
+                    <button
+                      key={optIdx}
+                      type="button"
+                      disabled={isAnswered}
+                      onClick={() => handleSelectQuizOption(optIdx)}
+                      className={`text-left rounded-2xl border p-4 text-sm leading-relaxed transition-all cursor-pointer disabled:cursor-default ${btnClass}`}
+                    >
+                      {opt}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {quizSelected !== null && (
+                <div className="flex items-center justify-between pt-2">
+                  <p className="text-xs font-semibold">
+                    {quizSelected === currentQuestion.correctIndex
+                      ? <span className="text-emerald-600 dark:text-emerald-400">{en ? '✓ Correct!' : '✓ Jawaban tepat!'}</span>
+                      : <span className="text-rose-600 dark:text-rose-400">{en ? '✗ Not quite — see the highlighted answer.' : '✗ Kurang tepat — perhatikan jawaban yang disorot hijau.'}</span>}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={handleNextQuestion}
+                    className="px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700 transition-colors cursor-pointer"
+                  >
+                    {quizIndex + 1 < quizQuestions.length
+                      ? en
+                        ? 'Next Question →'
+                        : 'Soal Berikutnya →'
+                      : en
+                        ? 'See Results'
+                        : 'Lihat Hasil'}
+                  </button>
+                </div>
+              )}
+            </div>
+          ) : null}
+        </section>
+      )}
     </div>
   );
 }

@@ -1,10 +1,40 @@
 "use client";
 
-import { useMemo, useState } from 'react';
+import { useMemo, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
-import { Search, X } from 'lucide-react';
+import { CheckCircle2, Search, X } from 'lucide-react';
 import { courseLinks } from '@/data/learning';
 import { useLanguage } from '@/context/LanguageContext';
+
+const subscribeProgress = (callback: () => void) => {
+  window.addEventListener('storage', callback);
+  window.addEventListener('learning-progress', callback);
+  return () => {
+    window.removeEventListener('storage', callback);
+    window.removeEventListener('learning-progress', callback);
+  };
+};
+
+const serverProgressSnapshot = () => '{}';
+
+function getProgressSnapshot(): string {
+  try {
+    const map: Record<string, number> = {};
+    for (const c of courseLinks) {
+      const slug = c.href.slice(1);
+      const raw = localStorage.getItem(`alhikmah-learning-v1-${slug}`);
+      if (raw) {
+        const parsed: unknown = JSON.parse(raw);
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          map[c.href] = parsed.length;
+        }
+      }
+    }
+    return JSON.stringify(map);
+  } catch {
+    return '{}';
+  }
+}
 
 type CategoryKey =
   | 'Semua'
@@ -26,19 +56,19 @@ const CATEGORIES: CategoryKey[] = [
 ];
 
 function getCourseCategory(href: string): CategoryKey {
-  if (['/aqidah', '/aqidah-ahlussunnah', '/tazkiyah', '/tadabbur-asmaul-husna', '/alam-ghaib', '/fitnah-akhir-zaman', '/komparasi', '/psikologi-islam'].includes(href)) {
+  if (['/aqidah', '/aqidah-ahlussunnah', '/tazkiyah', '/tadabbur-asmaul-husna', '/alam-ghaib', '/fitnah-akhir-zaman', '/komparasi', '/psikologi-islam', '/doa-para-nabi'].includes(href)) {
     return 'Aqidah & Hati';
   }
-  if (['/ulumul-quran', '/ilmu-tafsir', '/ilmu-qiraat', '/tajweed', '/metode-tahfidz', '/tadabbur-juz-amma', '/tadabbur-surat-pilihan', '/kisah-pilihan-quran', '/nahwu-dasar', '/sharaf-dasar', '/balaghoh', '/kaligrafi-islam', '/sains'].includes(href)) {
+  if (['/ulumul-quran', '/ilmu-tafsir', '/ilmu-qiraat', '/tajweed', '/iqro', '/asbabun-nuzul', '/kosakata-quran', '/otentisitas-wahyu', '/metode-tahfidz', '/tadabbur-juz-amma', '/tadabbur-surat-pilihan', '/kisah-pilihan-quran', '/nahwu-dasar', '/sharaf-dasar', '/balaghoh', '/kaligrafi-islam', '/sains'].includes(href)) {
     return 'Al-Qur\'an & Bahasa';
   }
-  if (['/fiqh', '/ushul-fiqh', '/fiqh-jamaah-sujud', '/fiqh-safar', '/fiqh-ramadan', '/fiqh-hari-raya', '/zakat-kontemporer', '/fiqh-haji-umrah', '/fiqh-qurban-aqiqah', '/jenazah-praktis', '/fiqh-pasien', '/fiqh-darah-wanita', '/fiqh-sumpah-kaffarah', '/fiqh-sembelihan-halal', '/makanan-halal', '/medis', '/ilmu-falak'].includes(href)) {
+  if (['/fiqh', '/ushul-fiqh', '/qawaid-fiqhiyyah', '/fiqh-thaharah', '/shalat-sunnah', '/fiqh-jamaah-sujud', '/fiqh-safar', '/fiqh-ramadan', '/fiqh-hari-raya', '/zakat-kontemporer', '/fiqh-haji-umrah', '/fiqh-qurban-aqiqah', '/jenazah-praktis', '/fiqh-pasien', '/fiqh-darah-wanita', '/fiqh-sumpah-kaffarah', '/fiqh-talak-iddah', '/fiqh-sembelihan-halal', '/makanan-halal', '/medis', '/ilmu-falak'].includes(href)) {
     return 'Fiqh & Ibadah';
   }
-  if (['/muamalah', '/ekonomi-syariah', '/wakaf', '/fiqh-properti-gadai', '/fiqh-ketenagakerjaan', '/fiqh-kontemporer', '/fiqh-jinayat-hudud', '/fiqh-sosial-kemanusiaan', '/siyasah', '/integritas', '/lingkungan', '/kepemimpinan-islami', '/lembaga-islam-indonesia'].includes(href)) {
+  if (['/muamalah', '/ekonomi-syariah', '/wakaf', '/fiqh-properti-gadai', '/fiqh-ketenagakerjaan', '/fiqh-kontemporer', '/fiqh-digital', '/fiqh-jinayat-hudud', '/fiqh-sosial-kemanusiaan', '/siyasah', '/integritas', '/lingkungan', '/kepemimpinan-islami', '/lembaga-islam-indonesia'].includes(href)) {
     return 'Muamalah & Sosial';
   }
-  if (['/sirah', '/kisah-nabi', '/sahabat-surga', '/khulafaur-rasyidin', '/sejarah-dinasti-islam', '/peradaban', '/imam-madzhab', '/ilmuwan-muslim', '/sejarah-pendidikan-islam', '/baitul-maqdis', '/masjid-bersejarah', '/islam-nusantara', '/musthalah-hadits', '/takhrij-hadits', '/ilmu-mantik-munazharah'].includes(href)) {
+  if (['/sirah', '/kisah-nabi', '/sahabat-surga', '/sahabiyah-teladan', '/khulafaur-rasyidin', '/generasi-tabiin', '/sejarah-dinasti-islam', '/peradaban', '/imam-madzhab', '/ilmuwan-muslim', '/sejarah-pendidikan-islam', '/baitul-maqdis', '/masjid-bersejarah', '/islam-nusantara', '/manhaj-nu-muhammadiyah', '/musthalah-hadits', '/takhrij-hadits', '/hadits-arbain', '/riyadhus-shalihin', '/ilmu-mantik-munazharah'].includes(href)) {
     return 'Sejarah & Tokoh';
   }
   return 'Keluarga & Adab';
@@ -49,6 +79,16 @@ export default function LearningPage() {
   const [descExpanded, setDescExpanded] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<CategoryKey>('Semua');
+  const progressRaw = useSyncExternalStore(subscribeProgress, getProgressSnapshot, serverProgressSnapshot);
+  const progressMap = useMemo<Record<string, number>>(() => {
+    try {
+      const parsed: unknown = JSON.parse(progressRaw);
+      return parsed && typeof parsed === 'object' ? (parsed as Record<string, number>) : {};
+    } catch {
+      return {};
+    }
+  }, [progressRaw]);
+  const startedModulesCount = Object.keys(progressMap).length;
 
   const filteredCourses = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -136,9 +176,24 @@ export default function LearningPage() {
           ))}
         </div>
 
-        <p className="text-xs text-slate-500 dark:text-slate-400">
-          Menampilkan <strong className="text-emerald-700 dark:text-emerald-400">{filteredCourses.length}</strong> dari {courseLinks.length} modul pembelajaran
-        </p>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="text-xs text-slate-500 dark:text-slate-400">
+            Menampilkan <strong className="text-emerald-700 dark:text-emerald-400">{filteredCourses.length}</strong> dari {courseLinks.length} modul pembelajaran
+          </p>
+          <p className="text-xs font-medium text-emerald-700 dark:text-emerald-400">
+            {language === 'en'
+              ? `Reading progress: ${startedModulesCount}/${courseLinks.length} modules started`
+              : `Progres belajar: ${startedModulesCount}/${courseLinks.length} modul telah dibaca`}
+          </p>
+        </div>
+        {startedModulesCount > 0 && (
+          <progress
+            aria-label={language === 'en' ? 'Overall learning progress' : 'Progres belajar keseluruhan'}
+            value={startedModulesCount}
+            max={courseLinks.length}
+            className="w-full h-1.5 accent-emerald-600 rounded-full"
+          />
+        )}
       </section>
 
       {filteredCourses.length > 0 ? (
@@ -153,9 +208,17 @@ export default function LearningPage() {
                 <span className="text-sm font-semibold text-emerald-600 dark:text-emerald-400">
                   {String(course.originalIndex).padStart(2, '0')}
                 </span>
-                <span className="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">
-                  {course.category}
-                </span>
+                <div className="flex items-center gap-1.5">
+                  {progressMap[course.href] ? (
+                    <span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-200">
+                      <CheckCircle2 className="w-3 h-3" />
+                      {progressMap[course.href]} {language === 'en' ? 'read' : 'dibaca'}
+                    </span>
+                  ) : null}
+                  <span className="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">
+                    {course.category}
+                  </span>
+                </div>
               </div>
               <h2 className="text-xl font-bold mt-4 mb-3">{course.title}</h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{course.description}</p>
