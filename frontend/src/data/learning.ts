@@ -7194,6 +7194,252 @@ export const manhajNuMuhammadiyah: Course = {
   ]
 };
 
+export const haditsArbain: Course = {
+  id: 'hadits-arbain',
+  title: 'Syarah Hadits Arba\'in Nawawi',
+  description: 'Kajian tematik 42 hadits pokok ajaran Islam karya Imam an-Nawawi: niat, rukun Islam & Iman, halal-haram, ukhuwah, dan akhlak mulia.',
+  note: 'Hadits Arba\'in an-Nawawiyah merupakan himpunan hadits-hadits jawami\'ul kalim (kalimat ringkas namun padat makna) yang menjadi poros ajaran Islam.',
+  lessons: [
+    {
+      id: 'arbain-niat-wahyu',
+      title: 'Hadits 1–4: Niat, Rukun Iman-Islam-Ihsan, & Takdir Penciptaan',
+      category: 'Fondasi Aqidah',
+      summary: 'Empat hadits pembuka yang menjadi pondasi keikhlasan niat, pilar agama (Hadits Jibril), dan kesadaran akan ketetapan Allah.',
+      points: [
+        'Hadits ke-1 (Niat — HR. Bukhari no. 1 & Muslim no. 1907): "Innamal a\'malu bin-niyyat" — sah dan bernilai pahalanya amal sangat bergantung pada niat yang ikhlas karena Allah.',
+        'Hadits ke-2 (Hadits Jibril — HR. Muslim no. 8): Menjelaskan tiga tingkatan agama secara utuh: Islam (syahadat, shalat, zakat, puasa, haji), Iman (6 rukun iman), dan Ihsan (beribadah seakan melihat Allah).',
+        'Hadits ke-4 (Proses Penciptaan & Takdir — HR. Bukhari & Muslim): Manusia melewati fase penciptaan 40 hari lalu ditiupkan ruh dan ditetapkan rezeki, ajal, amal, serta nasibnya; mendorong tawakal sekaligus ikhtiar hingga akhir hayat.',
+        'Hadits ke-5 (Menjaga Kemurnian Ibadah — HR. Bukhari & Muslim): Ibadah mahdhah harus memiliki tuntunan syariat dari Rasulullah ﷺ.'
+      ],
+      practice: 'Perbarui niat setiap pagi sebelum bekerja atau menuntut ilmu agar aktivitas duniawi bernilai ibadah di sisi Allah.',
+      source: hadith(1)
+    },
+    {
+      id: 'arbain-halal-nasihat',
+      title: 'Hadits 6–14: Halal-Haram, Kebersihan Hati, & Agama adalah Nasihat',
+      category: 'Syariat & Akhlak',
+      summary: 'Menjaga diri dari perkara syubhat, kesempurnaan iman dengan meninggalkan hal tidak bermanfaat, dan mencintai sesama Muslim.',
+      points: [
+        'Hadits ke-6 (Halal, Haram & Syubhat — HR. Bukhari no. 52 & Muslim): "Halal itu jelas dan haram itu jelas, di antara keduanya ada perkara syubhat." Di dalam tubuh ada segumpal daging (hati); jika baik, baiklah seluruh tubuh.',
+        'Hadits ke-7 (Agama adalah Nasihat — HR. Muslim no. 55): Nasihat/ketulusan bagi Allah, Kitab-Nya, Rasul-Nya, para pemimpin kaum Muslimin, dan umat Islam seluruhnya.',
+        'Hadits ke-12 (Meninggalkan yang Tidak Bermanfaat — HR. Tirmidzi no. 2317): Di antara tanda baiknya keislaman seseorang adalah meninggalkan hal-hal yang tidak berguna baginya.',
+        'Hadits ke-13 (Ukhuwah Iman — HR. Bukhari no. 13): Tidak sempurna iman seseorang hingga ia mencintai kebaikan untuk saudaranya sebagaimana ia mencintainya untuk dirinya sendiri.'
+      ],
+      practice: 'Latih diri menghindari perdebatan sia-sia dan konten tidak bermanfaat, serta biasakan mendoakan kebaikan bagi sesama Muslim.',
+      source: hadith(52)
+    },
+    {
+      id: 'arbain-taqwa-malu-istiqamah',
+      title: 'Hadits 15–28: Menjaga Lisan, Menahan Amarah, Taqwa & Istiqamah',
+      category: 'Tazkiyah & Adab',
+      summary: 'Pedoman praktis adab berbicara, pengendalian emosi, taqwa di mana saja, dan berpegang teguh pada Sunnah.',
+      points: [
+        'Hadits ke-15 (Adab Lisan & Tetangga — HR. Bukhari no. 6018): Barangsiapa beriman kepada Allah dan hari akhir, hendaklah berkata baik atau diam, serta memuliakan tetangga dan tamu.',
+        'Hadits ke-16 (Jangan Marah — HR. Bukhari no. 6116): Nasihat ringkas Nabi ﷺ kepada seorang sahabat: "La taghdhab" (jangan marah) yang diulang tiga kali sebagai kunci keselamatan diri.',
+        'Hadits ke-18 (Taqwa & Akhlak — HR. Tirmidzi no. 1987): Bertaqwalah di mana saja berada, iringi keburukan dengan kebaikan niscaya menghapusnya, dan pergaulilah manusia dengan akhlak mulia.',
+        'Hadits ke-21 (Iman & Istiqamah — HR. Muslim no. 38): "Katakanlah aku beriman kepada Allah, kemudian istiqamahlah!"'
+      ],
+      practice: 'Saat tersulut emosi, tahan ucapan sejenak, beristighfar, dan ubah posisi (duduk/berbaring) atau berwudhu.',
+      source: hadith(6018)
+    },
+    {
+      id: 'arbain-zuhud-harap',
+      title: 'Hadits 29–42: Pintu Kebaikan, Larangan Mudharat, Zuhud & Luasnya Ampunan',
+      category: 'Penyempurna Iman',
+      summary: 'Penutup Arba\'in Nawawi tentang menjaga hak sesama, zuhud terhadap dunia, dan keluasan rahmat serta ampunan Allah.',
+      points: [
+        'Hadits ke-32 (La Dharara wa la Dhirar — HR. Ibnu Majah): Kaidah emas syariat bahwa tidak boleh membahayakan diri sendiri dan tidak boleh menimpakan bahaya kepada orang lain.',
+        'Hadits ke-34 (Mengubah Kemungkaran — HR. Muslim no. 49): Dilakukan sesuai kapasitas: dengan tangan (wewenang), lisan (nasihat bijak), atau hati (selemah-lemah iman).',
+        'Hadits ke-35 (Persaudaraan Muslim — HR. Muslim no. 2564): Jangan saling dengki, saling membelakangi, dan jangan menzalimi; seorang Muslim adalah saudara bagi Muslim lainnya.',
+        'Hadits ke-42 (Luasnya Ampunan Allah — HR. Tirmidzi no. 3540): Hadits Qudsi bahwa selama hamba berdoa dan berharap tanpa menyekutukan Allah, Allah mengampuni dosa sebanyak apa pun.'
+      ],
+      practice: 'Jaga konsistensi istighfar harian dan jadikan prinsip tidak merugikan orang lain sebagai standar etika sosial maupun bisnis.',
+      source: { label: 'Sunnah.com — Koleksi Lengkap 42 Hadits Arba\'in Nawawi', href: 'https://sunnah.com/nawawi40' }
+    }
+  ]
+};
+
+export const qawaidFiqhiyyah: Course = {
+  id: 'qawaid-fiqhiyyah',
+  title: 'Qawaid Fiqhiyyah (Kaidah Pokok Fiqih)',
+  description: 'Memahami 5 kaidah induk fiqih (Al-Qawaid al-Kubra) yang merangkum ratusan cabang hukum Islam dalam kehidupan sehari-hari.',
+  note: 'Para ulama merumuskan kaidah fiqih untuk memudahkan umat memahami benang merah hukum syariat di berbagai bidang ibadah dan muamalah.',
+  lessons: [
+    {
+      id: 'kaidah-niat-keyakinan',
+      title: 'Kaidah 1 & 2: Al-Umuru bi Maqashidiha & Al-Yaqinu la Yuzalu bisy-Syakk',
+      category: 'Kaidah Induk',
+      summary: 'Setiap perkara dinilai sesuai maksud/niatnya, dan keyakinan yang mantap tidak dapat dikalahkan oleh keraguan.',
+      points: [
+        'Kaidah 1 — Al-Umuru bi Maqashidiha (Segala Perkara Tergantung Tujuannya): Membedakan adat dan ibadah (misal mandi biasa vs mandi wajib), serta menentukan sahnya akad muamalah berdasarkan substansi maksud.',
+        'Kaidah 2 — Al-Yaqinu la Yuzalu bisy-Syakk (Keyakinan Tidak Hilang oleh Keraguan): Jika seseorang yakin sudah berwudhu lalu ragu apakah batal, hukum asalnya ia masih suci (kecuali yakin batal).',
+        'Penerapan Shalat & Najis: Ragu jumlah rakaat shalat (3 atau 4) maka ambil yang paling yakin (3 rakaat) lalu tambah 1 rakaat dan sujud sahwi; air/pakaian pada asalnya suci hingga terbukti najis.',
+        'Penerapan Muamalah: Seseorang pada asalnya bebas dari tanggungan utang (bara\'atudz dzimmah) sampai ada bukti sah yang meyakinkan.'
+      ],
+      practice: 'Hindari was-was berlebihan dalam wudhu dan shalat dengan berpegang teguh pada hal yang paling Anda yakini.',
+      source: quran('10/36')
+    },
+    {
+      id: 'kaidah-kemudahan-mudharat',
+      title: 'Kaidah 3 & 4: Al-Masyaqqatu Tajlibut Taisir & Adh-Dhararu Yuzal',
+      category: 'Kaidah Kemudahan',
+      summary: 'Kesulitan yang nyata mendatangkan kemudahan (rukhsah), dan segala bentuk bahaya wajib dihilangkan.',
+      points: [
+        'Kaidah 3 — Al-Masyaqqatu Tajlibut Taisir (Kesulitan Mendatangkan Kemudahan): Menjadi dasar seluruh rukhsah syariat, seperti shalat sambil duduk saat sakit, jama\'-qashar saat safar, dan tayamum saat tiada air.',
+        'Batasan Kemudahan: Kesulitan yang dimaksud adalah masyaqqah di luar kebiasaan yang memberatkan, bukan sekadar rasa malas.',
+        'Kaidah 4 — Adh-Dhararu Yuzal (Kemudharatan Harus Dihilangkan): Mendahulukan pencegahan kerusakan daripada sekadar mengejar manfaat (dar\'ul mafasid muqaddam \'ala jalbil mashalih).',
+        'Penerapan Medis & Sosial: Bolehnya tindakan medis darurat menyelamatkan nyawa, serta kewajiban menjaga keselamatan lalu lintas dan lingkungan.'
+      ],
+      practice: 'Manfaatkan keringanan syariat saat benar-benar dalam kondisi safar atau sakit tanpa memberatkan diri secara berlebihan.',
+      source: quran('2/185')
+    },
+    {
+      id: 'kaidah-adat-kebiasaan',
+      title: 'Kaidah 5: Al-\'Adatu Muhakkamah (Adat Kebiasaan yang Baik)',
+      category: 'Kaidah Sosial & Muamalah',
+      summary: 'Tradisi atau kebiasaan masyarakat yang baik dan tidak bertentangan dengan nash dapat menjadi rujukan hukum muamalah.',
+      points: [
+        'Makna Al-\'Adatu Muhakkamah: Adat dan \'urf masyarakat yang berlaku luas serta tidak menghalalkan yang haram maupun mengharamkan yang halal diakui sebagai acuan hukum.',
+        'Penerapan dalam Jual Beli & Kerja: Standar ukuran barang, ongkos kirim, jam kerja wajar, dan kebiasaan pemberian nafkah rumah tangga merujuk pada \'urf yang layak (ma\'ruf).',
+        'Syarat Diterimanya Adat: Berlaku umum/dominan di masyarakat, sudah ada saat akad terjadi, dan tidak bertentangan dengan Al-Qur\'an, Sunnah, atau syarat sah akad.',
+        'Harmoni Islam & Budaya Lokal: Kaidah ini menjelaskan mengapa hukum Islam mampu membumi dan selaras dengan kearifan lokal Nusantara yang islami.'
+      ],
+      practice: 'Pastikan perjanjian kerja atau jual beli yang Anda buat tertulis jelas apabila ada kebiasaan lokal yang berpotensi ditafsirkan berbeda.',
+      source: quran('7/199')
+    }
+  ]
+};
+
+export const shalatSunnah: Course = {
+  id: 'shalat-sunnah',
+  title: 'Fiqh Shalat Sunnah & Amalan Harian',
+  description: 'Panduan lengkap niat, waktu, jumlah rakaat, serta keutamaan shalat Rawatib, Dhuha, Tahajjud, Witir, Istikharah, Taubat, dan dzikir harian.',
+  note: 'Shalat sunnah adalah penambal kekurangan shalat wajib sekaligus jalan mendekatkan diri kepada Allah hingga meraih kecintaan-Nya.',
+  lessons: [
+    {
+      id: 'sunnah-rawatib',
+      title: 'Shalat Sunnah Rawatib (12 Rakaat Penjaga Shalat Wajib)',
+      category: 'Shalat Sunnah Harian',
+      summary: 'Shalat sunnah yang mengiringi shalat fardhu lima waktu (qabliyah dan ba\'diyah) dengan keutamaan dibangunkan rumah di surga.',
+      points: [
+        'Rawatib Muakkad (12 Rakaat — HR. Muslim no. 728): 2 rakaat sebelum Subuh, 4 rakaat sebelum Dzuhur, 2 rakaat setelah Dzuhur, 2 rakaat setelah Maghrib, dan 2 rakaat setelah Isya.',
+        'Keutamaan Fajar (2 Rakaat Sebelum Subuh): "Dua rakaat shalat fajar lebih baik daripada dunia dan seisinya" (HR. Muslim no. 725).',
+        'Rawatib Ghairu Muakkad: Tambahan 2 rakaat sebelum Dzuhur (bila 4 rakaat ba\'diyah), 4 rakaat sebelum Ashar, 2 rakaat sebelum Maghrib, dan 2 rakaat sebelum Isya.',
+        'Anjuran Tempat: Diutamakan melaksanakan shalat sunnah Rawatib di rumah agar rumah bercahaya dengan ibadah (HR. Bukhari & Muslim).'
+      ],
+      practice: 'Mulailah menjaga minimal 2 rakaat sebelum Subuh setiap hari secara konsisten sebelum menambah Rawatib lainnya.',
+      source: { label: 'Sahih Muslim no. 728 (Keutamaan 12 Rakaat Rawatib)', href: 'https://sunnah.com/muslim:728' }
+    },
+    {
+      id: 'sunnah-dhuha-tahajjud-witir',
+      title: 'Shalat Dhuha, Tahajjud (Qiyamul Lail) & Witir',
+      category: 'Shalat Sunnah Utama',
+      summary: 'Tiga shalat sunnah paling utama: Dhuha di pagi hari sebagai sedekah sendi tubuh, serta Tahajjud dan Witir di keheningan malam.',
+      points: [
+        'Shalat Dhuha: Dikerjakan mulai matahari naik setinggi tombak (sekitar 15–20 menit setelah terbit) hingga menjelang Dzuhur; minimal 2 rakaat, umumnya 4–8 rakaat.',
+        'Keutamaan Dhuha (HR. Muslim no. 720): Mencukupi sedekah 360 persendian tubuh manusia setiap paginya.',
+        'Tahajjud / Qiyamul Lail: Dikerjakan setelah shalat Isya hingga sebelum fajar Subuh (paling utama sepertiga malam terakhir), dikerjakan 2 rakaat salam-2 rakaat salam.',
+        'Shalat Witir: Penutup shalat malam dengan bilangan ganjil (minimal 1 rakaat, umumnya 3 rakaat); dianjurkan sebelum tidur bila khawatir tidak terbangun malam.'
+      ],
+      practice: 'Biasakan shalat Dhuha 2 rakaat sebelum memulai pekerjaan dan tutup malam Anda dengan minimal 1 rakaat Witir.',
+      source: { label: 'Sahih Muslim no. 720 (Shalat Dhuha & Sedekah Persendian)', href: 'https://sunnah.com/muslim:720' }
+    },
+    {
+      id: 'sunnah-istikharah-hajat-taubat',
+      title: 'Shalat Istikharah, Hajat, Taubat & Tahiyatul Masjid',
+      category: 'Shalat Sunnah Khusus',
+      summary: 'Shalat sunnah saat menghadapi pilihan besar (Istikharah), memohon pertolongan (Hajat), memohon ampun (Taubat), dan menghormati masjid.',
+      points: [
+        'Shalat Istikharah (HR. Bukhari no. 1162): 2 rakaat saat bimbang memilih keputusan penting (pekerjaan, jodoh, usaha), lalu membaca doa Istikharah memohon dipilihkan yang terbaik.',
+        'Tahiyatul Masjid: 2 rakaat sebelum duduk setiap kali memasuki masjid (HR. Bukhari no. 444).',
+        'Shalat Taubat: 2 rakaat penuh penyesalan setelah tergelincir dosa, disusul istighfar dan tekad kuat meninggalkan maksiat (HR. Abu Dawud no. 1521).',
+        'Shalat Hajat: 2 rakaat memohon pertolongan Allah dalam kebutuhan mendesak dengan penuh kerendahan hati dan doa.'
+      ],
+      practice: 'Sebelum mengambil keputusan besar dalam hidup, lakukan musyawarah dengan ahli lalu mantapkan hati dengan shalat Istikharah 2 rakaat.',
+      source: hadith(1162)
+    },
+    {
+      id: 'dzikir-pagi-petang',
+      title: 'Dzikir Setelah Shalat & Dzikir Pagi–Petang (Al-Ma\'tsurat)',
+      category: 'Amalan Harian',
+      summary: 'Rangkaian dzikir ma\'tsur dari Nabi ﷺ seusai shalat fardhu serta di waktu pagi dan petang sebagai penjaga hati dan ketenangan jiwa.',
+      points: [
+        'Dzikir Setelah Shalat Fardhu: Istighfar 3x, Allahumma antas-salam..., Subhanallah 33x, Alhamdulillah 33x, Allahu Akbar 33x, digenapkan Laa ilaaha illallaah... (HR. Muslim no. 597), dan membaca Ayat Kursi.',
+        'Dzikir Pagi & Petang: Membaca Ayat Kursi, Al-Ikhlas, Al-Falaq, An-Nas (3x), Sayyidul Istighfar, serta "Bismillahilladzi la yadhurru ma\'asmihi syai\'un..." (3x).',
+        'Waktu Terbaik: Pagi antara Subuh hingga terbit matahari; petang antara Ashar hingga Maghrib (atau selepas Maghrib).',
+        'Manfaat Spiritual: Menumbuhkan ketenangan batin (QS. Ar-Ra\'d: 28), perlindungan dari gangguan, dan pengingat kehadiran Allah sepanjang hari.'
+      ],
+      practice: 'Sisihkan 5 menit seusai shalat Subuh dan Ashar untuk membaca dzikir pagi–petang secara rutin.',
+      source: { label: 'Sahih Muslim no. 597 (Dzikir Seusai Shalat Fardhu)', href: 'https://sunnah.com/muslim:597' }
+    }
+  ]
+};
+
+export const fiqhDigital: Course = {
+  id: 'fiqh-digital',
+  title: 'Fiqh Teknologi, AI & Transaksi Digital',
+  description: 'Kajian hukum Islam kontemporer seputar etika penggunaan Kecerdasan Buatan (AI), e-commerce, dropship, paylater, serta aset kripto dan saham syariah.',
+  note: 'Disusun berdasarkan prinsip muamalah syariah (kejelasan akad, bebas riba, gharar, dan maysir) serta fatwa DSN-MUI dan lembaga fiqih internasional.',
+  lessons: [
+    {
+      id: 'fiqh-etika-ai',
+      title: 'Etika Kecerdasan Buatan (AI), Deepfake & Hak Cipta Digital',
+      category: 'Teknologi & AI',
+      summary: 'AI adalah alat bantu yang mubah selama digunakan untuk maslahat; haram memanfaatkannya untuk penipuan, fitnah (deepfake), dan pelanggaran hak cipta.',
+      points: [
+        'Hukum Dasar AI sebagai Wasilah: Teknologi kecerdasan buatan hukum asalnya mubah (boleh) dan sangat dianjurkan bila membantu dakwah, pendidikan, medis, serta efisiensi kerja.',
+        'Larangan Deepfake & Manipulasi Suara/Wajah: Membuat video atau suara palsu untuk menipu, memfitnah, atau merusak kehormatan orang lain termasuk kebohongan dan kezaliman besar.',
+        'Kejujuran Akademik & Karya (Amanah Ilmiah): Mengaku karya buatan AI sepenuhnya sebagai hasil riset mandiri tanpa verifikasi atau menyalahi aturan institusi bertentangan dengan nilai amanah.',
+        'Perlindungan Privasi Data: Menyebarkan data pribadi orang lain tanpa izin melanggar prinsip kehormatan pribadi (hifzhul \'irdh) dalam Maqashid Syariah.'
+      ],
+      practice: 'Selalu verifikasi informasi agama maupun fatwa yang dihasilkan AI dengan merujuk langsung ke Al-Qur\'an, kitab hadits, atau ulama terpercaya.',
+      source: quran('49/6')
+    },
+    {
+      id: 'fiqh-ecommerce-dropship',
+      title: 'Hukum E-Commerce, Dropship, Affiliate & Cash on Delivery (COD)',
+      category: 'Muamalah Digital',
+      summary: 'Jual beli online sah jika spesifikasi barang jelas dan penjual berhak menjualnya; perhatikan syarat akad dropship dan affiliate agar bebas gharar.',
+      points: [
+        'Jual Beli Online (Akad Salam / Pesanan): Sah apabila deskripsi barang, foto asli, harga, dan estimasi pengiriman jelas sehingga tidak menipu pembeli.',
+        'Skema Dropship yang Halal: Penjual wajib memiliki izin resmi dari pemilik barang (sebagai wakil/agen/simsar), atau menggunakan akad salam dengan menyebutkan status pre-order/stok supplier secara jujur.',
+        'Pemasaran Affiliate: Boleh dan termasuk akad ju\'alah atau samsarah (komisi perantara) selama produknya halal, ulasannya jujur (tidak melebih-lebihkan cacat), dan besaran komisi disepakati.',
+        'Etika COD: Pembeli wajib amanah membayar barang yang telah dipesan; membatalkan sepihak saat kurir tiba tanpa uzur syar\'i menzalimi penjual dan kurir.'
+      ],
+      practice: 'Jika berjualan online atau menjadi affiliator, sampaikan kelebihan dan kekurangan produk secara jujur sesuai kondisi nyata.',
+      source: { label: 'Sahih Muslim no. 1513 (Larangan Jual Beli Gharar)', href: 'https://sunnah.com/muslim:1513' }
+    },
+    {
+      id: 'fiqh-paylater-fintech',
+      title: 'PayLater, Pinjaman Online (Pinjol), & Dompet Digital (E-Wallet)',
+      category: 'Fintech Syariah',
+      summary: 'Membedakan layanan pembayaran digital yang bebas riba dengan skema PayLater atau pinjaman online yang mengandung bunga dan denda berbunga.',
+      points: [
+        'E-Wallet (Dompet Digital): Hukumnya boleh (wadi\'ah / qardh / jasa pembayaran) selama saldo tidak diputar pada skema bunga ribawi yang disyaratkan di awal dan dipakai untuk transaksi halal.',
+        'PayLater & Pinjol Konvensional: Jika terdapat tambahan bunga atas utang atau denda keterlambatan yang menjadi pendapatan pemberi pinjaman (bukan dana sosial), maka termasuk riba yang diharamkan.',
+        'Pembiayaan Syariah Digital: Harus berbasis akad jual beli riil (murabahah) atau sewa (ijarah) yang transparan tanpa denda ribawi dan diawasi Dewan Pengawas Syariah (DPS).',
+        'Menghindari Gaya Hidup Konsumtif: Islam menganjurkan hidup sesuai kemampuan dan menjauhi lilitan utang yang tidak mendesak.'
+      ],
+      practice: 'Gunakan metode pembayaran tunai/debit atau layanan syariah resmi, dan hindari fitur PayLater berbunga untuk belanja konsumtif.',
+      source: quran('2/275')
+    },
+    {
+      id: 'fiqh-saham-kripto',
+      title: 'Investasi Saham Syariah & Tinjauan Fiqih Aset Kripto',
+      category: 'Aset Digital',
+      summary: 'Saham syariah memiliki kriteria sektor halal dan rasio keuangan syariah (DES/ISSI); aset kripto diperdebatkan ulama dengan syarat ketat bebas maysir.',
+      points: [
+        'Saham Syariah (Fatwa DSN-MUI No. 80 & 135): Halal diperjualbelikan bila emiten tidak bergerak di sektor haram (riba, judi, khamr, pornografi), total utang berbasis bunga <= 45% aset, dan pendapatan non-halal <= 10%.',
+        'Larangan Spekulasi (Maysir) di Pasar Modal: Transaksi goreng-menggoreng saham, insider trading, atau margin trading berbunga dilarang keras.',
+        'Tinjauan Aset Kripto: Sebagian lembaga (termasuk fatwa MUI) memandang kripto sebagai komoditas/aset hanya boleh diperdagangkan bila memiliki manfaat nyata (underlying/utility), jelas nilainya, legal, dan bebas spekulasi judi.',
+        'Kewajiban Zakat Investasi: Aset investasi halal yang mencapai nisab dan haul wajib dikeluarkan zakatnya sebesar 2,5%.'
+      ],
+      practice: 'Sebelum berinvestasi di instrumen digital, pastikan legalitasnya, pahami profil risikonya, dan periksa kesesuaiannya dengan Daftar Efek Syariah (DES).',
+      source: { label: 'DSN-MUI — Fatwa Pasar Modal & Transaksi Syariah', href: 'https://dsnmui.or.id' }
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -7282,4 +7528,8 @@ export const courseLinks = [
   { href: '/adab-jalan-raya', title: adabJalanRaya.title, description: adabJalanRaya.description },
   { href: '/lembaga-islam-indonesia', title: lembagaIslamIndonesia.title, description: lembagaIslamIndonesia.description },
   { href: '/manhaj-nu-muhammadiyah', title: manhajNuMuhammadiyah.title, description: manhajNuMuhammadiyah.description },
+  { href: '/hadits-arbain', title: haditsArbain.title, description: haditsArbain.description },
+  { href: '/qawaid-fiqhiyyah', title: qawaidFiqhiyyah.title, description: qawaidFiqhiyyah.description },
+  { href: '/shalat-sunnah', title: shalatSunnah.title, description: shalatSunnah.description },
+  { href: '/fiqh-digital', title: fiqhDigital.title, description: fiqhDigital.description },
 ];
