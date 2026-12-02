@@ -7644,6 +7644,261 @@ export const asbabunNuzul: Course = {
   ]
 };
 
+export const riyadhusShalihin: Course = {
+  id: 'riyadhus-shalihin',
+  title: 'Intisari Riyadhus Shalihin (Adab & Keutamaan Amal)',
+  description: 'Kajian bab-bab utama kitab Riyadhus Shalihin karya Imam an-Nawawi: ikhlas, sabar, jujur, muraqabah, tobat, dan adab keseharian Muslim.',
+  note: 'Riyadhus Shalihin ("Taman Orang-Orang Shalih") merupakan salah satu kitab hadits akhlak paling populer di dunia Islam yang merangkum ayat Al-Qur\'an dan hadits shahih per tema.',
+  lessons: [
+    {
+      id: 'riyadh-ikhlas-tobat-sabar',
+      title: 'Bab Ikhlas, Tobat & Kesabaran dalam Ujian',
+      category: 'Penyucian Jiwa',
+      summary: 'Tiga bab pembuka Riyadhus Shalihin yang menjadi syarat diterimanya amal, pembersihan dosa, dan keteguhan hati menghadapi ujian.',
+      points: [
+        'Bab Ikhlas & Menghadirkan Niat: Allah tidak melihat rupa dan harta, melainkan hati dan amal kalian (HR. Muslim no. 2564).',
+        'Bab Tobat: Syarat tobat atas dosa kepada Allah ada tiga—berhenti dari maksiat, menyesal mendalam, dan bertekad tidak mengulangi; bila terkait hak manusia ditambah mengembalikan hak atau meminta maaf.',
+        'Bab Sabar: Sabar mencakup sabar dalam ketaatan, sabar menjauhi maksiat, dan sabar saat tertimpa musibah pada benturan pertama (HR. Bukhari no. 1283).',
+        'Hadits Keajaiban Mukmin (HR. Muslim no. 2999): Semua urusannya baik; bila mendapat nikmat ia bersyukur, bila ditimpa kesulitan ia bersabar.'
+      ],
+      practice: 'Latih diri mengucap "Inna lillahi wa inna ilaihi raji\'un" pada detik pertama musibah dan biasakan istighfar sebelum tidur.',
+      source: { label: 'Sahih Muslim no. 2999 (Keajaiban Urusan Orang Beriman)', href: 'https://sunnah.com/muslim:2999' }
+    },
+    {
+      id: 'riyadh-jujur-muraqabah-yaqin',
+      title: 'Bab Kejujuran (Shidq), Muraqabah & Tawakal',
+      category: 'Karakter Mukmin',
+      summary: 'Kejujuran menuntun menuju surga, muraqabah menghadirkan kesadaran diawasi Allah saat sendirian, dan tawakal menguatkan ikhtiar.',
+      points: [
+        'Bab Jujur (HR. Bukhari no. 6094): Kejujuran mengantarkan pada kebaikan dan kebaikan mengantarkan ke surga; dusta mengantarkan pada kefasikan dan neraka.',
+        'Bab Muraqabah (Merasa Diawasi Allah): Kesadaran bahwa Allah Maha Mengetahui pandangan mata yang khianat dan isi dada yang tersembunyi (QS. Ghafir: 19).',
+        'Bab Tawakal (HR. Tirmidzi no. 2344): Seandainya bertawakal dengan sebenar-benarnya, Allah memberi rezeki sebagaimana burung yang pergi pagi dalam keadaan lapar dan pulang sore dalam keadaan kenyang.',
+        'Keseimbangan Ikhtiar & Pasrah: Burung tetap terbang mencari makan setiap pagi—tawakal bukan bermalas-malasan.'
+      ],
+      practice: 'Jaga konsistensi sikap amanah saat bekerja maupun belajar meski tidak ada atasan atau pengawas yang melihat.',
+      source: hadith(6094)
+    },
+    {
+      id: 'riyadh-amal-berkelanjutan',
+      title: 'Bab Istiqamah, Keutamaan Amal Sederhana & Menjaga Hak Sesama',
+      category: 'Konsistensi Amal',
+      summary: 'Amal yang paling dicintai Allah adalah yang rutin dilakukan walau sedikit, disertai menjaga kehormatan, memaafkan, dan gemar berinfak.',
+      points: [
+        'Amal Kontinu (HR. Bukhari no. 6464): "Amal yang paling dicintai Allah adalah yang terus-menerus dikerjakan meskipun sedikit."',
+        'Bab Amar Ma\'ruf Nahi Munkar dengan Hikmah: Mengajak kebaikan dengan kelembutan dan tidak mempermalukan saudara di depan umum.',
+        'Bab Memenuhi Janji & Menjaga Amanah: Menepati janji merupakan ciri utama mukmin sejati dan pembeda dari sifat munafik.',
+        'Bab Pemaaf & Tawadhu\': Tidaklah sedekah mengurangi harta, dan tidaklah Allah menambah bagi seorang hamba yang pemaaf melainkan kemuliaan (HR. Muslim no. 2588).'
+      ],
+      practice: 'Pilih satu ibadah sunnah ringan (misal membaca 10 ayat Al-Qur\'an atau sedekah subuh harian) lalu jaga konsistensinya sepanjang bulan.',
+      source: hadith(6464)
+    }
+  ]
+};
+
+export const kosakataQuran: Course = {
+  id: 'kosakata-quran',
+  title: 'Kosakata Kunci & Istilah Penting Al-Qur\'an',
+  description: 'Memahami makna presisi kata-kata kunci Al-Qur\'an seperti Taqwa, Ihsan, Fitnah, Sabr, Zulm, Amanah, dan Syukur agar tidak salah tafsir.',
+  note: 'Banyak kata serapan Arab dalam bahasa Indonesia mengalami pergeseran makna (seperti "fitnah" dan "amanah"). Memahami makna aslinya dalam Al-Qur\'an sangat membantu tadabbur.',
+  lessons: [
+    {
+      id: 'istilah-iman-taqwa-ihsan',
+      title: 'Makna Taqwa, Ihsan, Khusyu\' & Tawakal dalam Al-Qur\'an',
+      category: 'Istilah Spiritual',
+      summary: 'Memahami akar kata dan cakupan makna istilah-istilah inti penghambaan dalam Al-Qur\'an.',
+      points: [
+        'Taqwa (dari akar w-q-y / pelindung): Menjaga diri dari murka Allah dengan menjalankan perintah-Nya dan menjauhi larangan-Nya secara sadar.',
+        'Ihsan (berbuat sebaik mungkin): Melakukan ibadah dan amal sosial dengan mutu tertinggi karena menyadari pengawasan Allah (muraqabah).',
+        'Khusyu\' (tenang & tunduk): Bukan sekadar memejamkan mata atau menangis, melainkan ketenangan hati, fokus memahami bacaan, dan ketundukan jiwa di hadapan Allah.',
+        'Sabr (keteguhan & daya tahan): Bukan pasrah tanpa usaha, melainkan kemampuan menahan diri dan tetap teguh berjuang di jalan kebenaran.'
+      ],
+      practice: 'Saat membaca terjemahan Al-Qur\'an, perhatikan kata aslinya dalam bahasa Arab untuk menangkap nuansa makna yang lebih dalam.',
+      source: quran('2/2')
+    },
+    {
+      id: 'istilah-fitnah-zulm-fasad',
+      title: 'Pergeseran Makna: Fitnah, Zulm, Fasad & Kufur',
+      category: 'Nuansa Makna',
+      summary: 'Kata "fitnah" dalam Al-Qur\'an sering bermakna ujian atau penganiayaan aqidah, bukan semata tuduhan palsu seperti dalam bahasa Indonesia.',
+      points: [
+        'Fitnah dalam Al-Qur\'an: Bermakna ujian/cobaan hidup (QS. Al-Ankabut: 2), harta & anak sebagai ujian (QS. Al-Anfal: 28), atau penindasan terhadap orang beriman (QS. Al-Baqarah: 191)—sedangkan tuduhan palsu disebut buhtan atau ifk.',
+        'Zulm (Zalim): Akar maknanya "menempatkan sesuatu bukan pada tempatnya", mencakup syirik (zalim terbesar, QS. Luqman: 13), menzalimi diri sendiri, hingga menzalimi sesama.',
+        'Kufur: Akar maknanya "menutupi"; mencakup ingkar terhadap iman maupun kufur nikmat (tidak mensyukuri karunia Allah, QS. Ibrahim: 7).',
+        'Fasad: Kerusakan tatanan moral, sosial, maupun kerusakan ekologi alam akibat ulah tangan manusia (QS. Ar-Rum: 41).'
+      ],
+      practice: 'Hati-hati menerjemahkan ayat "wal-fitnatu asyaddu minal-qatl"—pahami konteksnya bahwa penindasan terhadap kebebasan beriman lebih kejam daripada pembunuhan.',
+      source: quran('29/2')
+    },
+    {
+      id: 'istilah-maruf-munkar-hikmah',
+      title: 'Ma\'ruf vs Munkar, Hikmah, Amanah & Rahmah',
+      category: 'Istilah Sosial',
+      summary: 'Standar kebaikan yang diakui fitrah dan syariat (ma\'ruf), kebijaksanaan (hikmah), serta kasih sayang (rahmah).',
+      points: [
+        'Al-Ma\'ruf: Kebaikan yang dikenal dan diterima baik oleh syariat maupun akal sehat serta hati nurani manusia; lawannya Al-Munkar (sesuatu yang diingkari keburukannya).',
+        'Al-Hikmah: Ketepatan dalam ucapan dan perbuatan—menempatkan sikap tegas atau lembut tepat pada tempat dan waktunya (QS. Al-Baqarah: 269).',
+        'Amanah: Segala tanggung jawab yang dipercayakan kepada manusia—dari menjaga ibadah, jabatan publik, rahasia, hingga kelestarian bumi.',
+        'Rahmah: Kasih sayang aktif yang melahirkan kepedulian, pengampunan, dan kemaslahatan bagi seluruh alam (QS. Al-Anbiya: 107).'
+      ],
+      practice: 'Jadikan nilai ma\'ruf, hikmah, dan rahmah sebagai tolok ukur saat berinteraksi di keluarga maupun komunitas kerja.',
+      source: quran('2/269')
+    }
+  ]
+};
+
+export const otentisitasWahyu: Course = {
+  id: 'otentisitas-wahyu',
+  title: 'Penjagaan Keotentikan Al-Qur\'an & Hadits',
+  description: 'Sejarah penulisan wahyu, pengumpulan mushaf Abu Bakar–Utsman RA, sistem sanad hadits, serta bukti ilmiah keaslian teks Al-Qur\'an sepanjang masa.',
+  note: 'Allah menjamin langsung penjagaan Al-Qur\'an (QS. Al-Hijr: 9) melalui kombinasi hafalan mutawatir jutaan penghafal dan catatan tertulis sejak masa Nabi ﷺ.',
+  lessons: [
+    {
+      id: 'penulisan-wahyu-nabi',
+      title: 'Penulisan Wahyu & Hafalan di Masa Rasulullah ﷺ',
+      category: 'Kodifikasi Al-Qur\'an',
+      summary: 'Setiap ayat yang turun langsung dihafal oleh para sahabat dan dicatat oleh para juru tulis wahyu di bawah pengawasan Nabi ﷺ.',
+      points: [
+        'Dua Lapis Penjagaan (Hafalan & Tulisan): Sejak awal turunnya wahyu, Nabi ﷺ melarang mencatat selain Al-Qur\'an pada lembaran yang sama dan menunjuk lebih dari 40 juru tulis wahyu (seperti Zaid bin Tsabit, Mu\'awiyah, Ubay bin Ka\'ab).',
+        'Penempatan Ayat & Surah: Nabi ﷺ secara langsung memerintahkan: "Letakkan ayat ini pada surah yang di dalamnya disebut ini" (tauqifi) serta menyimak hafalan bersama Malaikat Jibril setiap Ramadan.',
+        'Budaya Hafalan Kuat: Masyarakat Arab memiliki tradisi hafalan lisan yang tajam; ratusan sahabat (huffazh) menghafal Al-Qur\'an di luar kepala.',
+        'Bukti Manuskrip Awal: Manuskrip kuno seperti Mushaf Birmingham (berusia 568–645 M menurut uji radiokarbon) menunjukkan kesesuaian teks dengan mushaf modern.'
+      ],
+      practice: 'Bersyukurlah atas nikmat Al-Qur\'an yang terjaga sempurna dengan membaca dan menghafalkannya meski beberapa ayat setiap hari.',
+      source: quran('15/9')
+    },
+    {
+      id: 'mushaf-abu-bakar-utsman',
+      title: 'Pengumpulan Mushaf Abu Bakar RA & Penyeragaman Utsman RA',
+      category: 'Sejarah Mushaf',
+      summary: 'Mushaf dikumpulkan menjadi satu bundel di masa Abu Bakar RA pasca Perang Yamamah, lalu disalin menjadi Mushaf Imam oleh Utsman RA.',
+      points: [
+        'Jam\'ul Qur\'an Abu Bakar RA (12 H): Diusulkan oleh Umar bin Khattab RA setelah 70 penghafal Al-Qur\'an gugur di Perang Yamamah; Zaid bin Tsabit meneliti tiap ayat dengan syarat hafalan sekaligus dua saksi catatan tertulis dari masa Nabi ﷺ.',
+        'Mushaf Utsmani (25 H): Ketika Islam meluas ke luar Jazirah Arab dan muncul perbedaan logat bacaan, Khalifah Utsman RA memerintahkan penyalinan Mushaf Induk (Rasm Utsmani) dan mengirimkannya ke berbagai wilayah disertai guru qari\'.',
+        'Tanda Baca (Nuqath & Syakal): Pada masa Tabi\'in (Abu al-Aswad ad-Du\'ali dan al-Khalil bin Ahmad), ditambahkan titik huruf dan tanda harakat agar pembaca non-Arab tetap membaca dengan benar tanpa mengubah satu huruf pun.',
+        'Keseragaman Global: Hingga kini, Al-Qur\'an di seluruh dunia dari Barat hingga Timur memiliki 114 surah dan redaksi ayat yang persis sama.'
+      ],
+      practice: 'Pelajari adab memuliakan mushaf dan pahami bahwa perbedaan qira\'at mutawatir justru kekayaan sanad, bukan pertentangan teks.',
+      source: { label: 'Sahih al-Bukhari no. 4986 (Sejarah Pengumpulan Mushaf)', href: 'https://sunnah.com/bukhari:4986' }
+    },
+    {
+      id: 'sistem-sanad-hadits',
+      title: 'Keunikan Sistem Sanad & Kritik Rawi dalam Penjagaan Hadits',
+      category: 'Keaslian Hadits',
+      summary: 'Umat Islam memiliki ilmu sanad dan Jarh wa Ta\'dil yang memeriksa kredibilitas tiap perawi dari generasi ke generasi secara ketat.',
+      points: [
+        'Sanad sebagai Sistem Verifikasi Ilmiah: Imam Abdullah bin al-Mubarak berkata: "Sanad adalah bagian dari agama; seandainya bukan karena sanad, siapa saja bebas berkata sesukanya."',
+        'Catatan Hadits Sejak Masa Nabi ﷺ: Sebagian sahabat memiliki catatan pribadi seperti Ash-Shahifah ash-Shadiqah milik Abdullah bin \'Amr bin al-\'Ash RA dan catatan Abu Hurairah RA.',
+        'Kodifikasi Resmi & Kitab Shahih: Dimulai resmi pada masa Khalifah Umar bin Abdul Aziz (Imam az-Zuhri), hingga puncaknya lahir Shahih al-Bukhari dan Shahih Muslim dengan seleksi amat ketat.',
+        'Membantah Klaim Palsu: Berkat ilmu sanad dan ilal hadits, para ulama mampu memisahkan hadits shahih, hasan, dha\'if, dan maudhu\' (palsu) secara transparan.'
+      ],
+      practice: 'Biasakan mengecek derajat hadits (shahih/hasan/lemah) sebelum menyebarkan kutipan hadits di media sosial.',
+      source: { label: 'Sahih Muslim — Muqaddimah Pentingnya Sanad', href: 'https://sunnah.com/muslim' }
+    }
+  ]
+};
+
+export const fiqhTalakIddah: Course = {
+  id: 'fiqh-talak-iddah',
+  title: 'Fiqh Talak, Rujuk, Khulu\' & Masa Iddah',
+  description: 'Kajian hukum keluarga Islam saat rumah tangga berada di ujung perpisahan: tahapan ishlah, jenis talak, rujuk, khulu\', iddah, dan hak anak.',
+  note: 'Islam mendorong keutuhan rumah tangga dan penyelesaian damai (ishlah), namun menetapkan aturan talak dan iddah yang adil agar hak suami, istri, dan anak tetap terlindungi.',
+  lessons: [
+    {
+      id: 'tahapan-ishlah-dan-talak',
+      title: 'Upaya Damai (Ishlah), Syarat Sah & Jenis-Jenis Talak',
+      category: 'Hukum Perceraian',
+      summary: 'Sebelum talak, syariat menganjurkan musyawarah dan penunjukan juru damai (hakam); talak pun terbagi menjadi Raj\'i dan Ba\'in.',
+      points: [
+        'Langkah Damai (QS. An-Nisa\': 35): Bila terjadi perselisihan berat (syiqaq), hadirkan juru damai (hakam) dari pihak keluarga suami dan istri untuk mencari jalan ishlah.',
+        'Talak Sunni vs Bid\'i: Talak yang sesuai tuntunan (Sunni) dijatuhkan saat istri dalam keadaan suci dan belum digauli pada masa suci tersebut; tidak menjatuhkan talak saat haid.',
+        'Talak Raj\'i (Talak 1 & 2): Suami masih berhak rujuk kembali dengan istrinya selama masih dalam masa iddah tanpa akad nikah baru.',
+        'Talak Ba\'in Shughra & Kubra: Ba\'in Shughra (misal habis masa iddah atau khulu\') hanya bisa kembali dengan akad & mahar baru; Ba\'in Kubra (talak 3) tidak boleh dinikahi lagi kecuali mantan istri menikah sah secara alami dengan orang lain dan bercerai.'
+      ],
+      practice: 'Jangan mudah mengucapkan kata talak saat emosi; di Indonesia sesuai hukum positif (KHI/UU Perkawinan), ikrar talak yang sah secara administratif dan melindungi hak dilaksanakan di Pengadilan Agama.',
+      source: quran('2/229')
+    },
+    {
+      id: 'khulu-fasakh-rujuk',
+      title: 'Khulu\' (Gugat Cerai Istri), Fasakh & Ketentuan Rujuk',
+      category: 'Hak Istri & Suami',
+      summary: 'Istri memiliki hak mengajukan khulu\' atau fasakh bila terdapat alasan syar\'i yang membahayakan; rujuk bertujuan tulus memperbaiki keluarga.',
+      points: [
+        'Khulu\' (Istri Mengajukan Pisah): Diperbolehkan apabila istri tidak mampu menjalankan hak rumah tangga karena alasan mendasar, dengan mengembalikan mahar (iwadh) sesuai kesepakatan (HR. Bukhari no. 5273).',
+        'Fasakh (Pembatalan Nikah oleh Hakim): Terjadi karena cacat berat, hilangnya nafkah berkepanjangan, penganiayaan (KDRT), atau halangan syar\'i yang ditetapkan hakim.',
+        'Tata Cara Rujuk (QS. Al-Baqarah: 231): Rujuk pada masa iddah talak raj\'i harus diniatkan tulus untuk berbuat baik (imsak bi ma\'ruf), bukan untuk menyakiti atau menggantung nasib istri.',
+        'Kewajiban Saksi: Disunnahkan (dan wajib menurut sebagian ulama) menghadirkan dua saksi adil saat talak maupun rujuk agar jelas status hukumnya (QS. Ath-Thalaq: 2).'
+      ],
+      practice: 'Jika menghadapi konflik rumah tangga berat, libatkan konselor keluarga atau BP4/Pengadilan Agama sebelum mengambil keputusan final.',
+      source: { label: 'Sahih al-Bukhari no. 5273 (Kisah Khulu\' Istri Tsabit bin Qais)', href: 'https://sunnah.com/bukhari:5273' }
+    },
+    {
+      id: 'masa-iddah-hadhanah',
+      title: 'Masa Iddah, Ihdad & Hak Asuh serta Nafkah Anak (Hadhanah)',
+      category: 'Pasca Perceraian',
+      summary: 'Masa tunggu (iddah) memberi ruang refleksi dan memastikan kekosongan rahim; perceraian orang tua tidak memutus kewajiban nafkah ayah terhadap anak.',
+      points: [
+        'Durasi Iddah Talak (QS. Al-Baqarah: 228 & Ath-Thalaq: 4): Bagi wanita yang masih haid adalah 3 kali quru\' (suci/haid); bagi yang tidak haid/menopause adalah 3 bulan; bagi yang hamil adalah sampai melahirkan.',
+        'Iddah Wafat (QS. Al-Baqarah: 234): 4 bulan 10 hari (atau sampai melahirkan jika sedang hamil), disertai masa berkabung (ihdad).',
+        'Hak Tempat Tinggal & Nafkah Iddah: Selama masa iddah talak raj\'i, istri tetap berhak mendapat tempat tinggal dan nafkah layak dari suami (QS. Ath-Thalaq: 6).',
+        'Hadhanah & Nafkah Anak: Ibu lebih utama mengasuh anak yang belum mumayyiz (selama layak dan tidak menghalangi ayah); ayah tetap wajib menanggung seluruh biaya nafkah, pendidikan, dan kesehatan anak.'
+      ],
+      practice: 'Jaga komunikasi yang santun demi kesehatan mental anak apabila perpisahan tidak terhindarkan—mantan pasangan tetap terikat tanggung jawab sebagai orang tua.',
+      source: quran('65/1')
+    }
+  ]
+};
+
+export const sahabiyahTeladan: Course = {
+  id: 'sahabiyah-teladan',
+  title: 'Biografi Sahabiyah Teladan & Ummahatul Mukminin',
+  description: 'Meneladani keteguhan iman, kecerdasan ilmu, dan keberanian para sahabiyah agung: Khadijah RA, Aisyah RA, Fatimah RA, Asma\' binti Abu Bakar, dan Nusaybah RA.',
+  note: 'Para wanita di generasi sahabat memainkan peran sentral dalam penopang dakwah, periwayatan hadits, filantropi, hingga pengobatan di medan perjuangan.',
+  lessons: [
+    {
+      id: 'khadijah-aisyah-ummahatul-mukminin',
+      title: 'Khadijah al-Kubra RA & Aisyah ash-Shiddiqah RA',
+      category: 'Ummahatul Mukminin',
+      summary: 'Khadijah RA adalah manusia pertama yang beriman dan menopang dakwah dengan seluruh hartanya; Aisyah RA adalah guru besar hadits dan fiqih umat.',
+      points: [
+        'Khadijah binti Khuwailid RA: Pengusaha sukses nan terhormat yang menenangkan Nabi ﷺ saat wahyu pertama turun, beriman pertama kali, dan mengorbankan seluruh hartanya saat pemboikotan di Syi\'ib Abi Thalib; mendapat salam langsung dari Allah & Jibril (HR. Bukhari no. 3820).',
+        'Aisyah binti Abu Bakar RA: Salah satu dari tujuh sahabat terbanyak meriwayatkan hadits (2.210 hadits), menjadi rujukan utama para sahabat senior dalam fiqih ibadah, keluarga, kedokteran Arab, dan tafsir.',
+        'Keteladanan Kesederhanaan: Meski mampu, rumah tangga para Ummahatul Mukminin hidup bersahaja dan gemar bersedekah hingga tak tersisa di rumah mereka.',
+        'Ummu Salamah RA: Penasihat bijak Nabi ﷺ saat Perjanjian Hudaibiyah ketika para sahabat bimbang melepas ihram.'
+      ],
+      practice: 'Teladani semangat keilmuan Aisyah RA dan kedermawanan Khadijah RA dengan terus belajar agama serta mendukung dakwah.',
+      source: { label: 'Sahih al-Bukhari no. 3820 (Keutamaan Khadijah RA)', href: 'https://sunnah.com/bukhari:3820' }
+    },
+    {
+      id: 'fatimah-asma-binti-abu-bakar',
+      title: 'Fatimah az-Zahra RA & Asma\' binti Abu Bakar (Dzatun Nithaqain)',
+      category: 'Putri Teladan',
+      summary: 'Fatimah RA pemimpin wanita penghuni surga yang penuh kesabaran dan kasih; Asma\' RA pahlawan logistik Hijrah Nabi ﷺ.',
+      points: [
+        'Fatimah binti Muhammad ﷺ: Dijuluki Ummu Abiha karena perhatiannya yang luar biasa menjaga ayahandanya sejak kecil; hidup sederhana bersama Ali bin Abi Thalib RA dan diajarkan dzikir tasbih 33x, tahmid 33x, takbir 34x sebelum tidur (HR. Bukhari no. 3113).',
+        'Asma\' binti Abu Bakar RA: Membelah ikat pinggangnya menjadi dua untuk mengikat bekal makanan Nabi ﷺ dan ayahnya di Gua Tsur saat Hijrah—dijuluki Dzatun Nithaqain.',
+        'Keteguhan Asma\' di Masa Tua: Tetap teguh membela kebenaran hingga usia seratus tahun dan mendidik putranya Abdullah bin az-Zubair dengan kemuliaan jiwa.',
+        'Pesan Pendidikan Anak: Rumah tangga yang penuh kesabaran dan dzikir melahirkan generasi pemimpin yang tangguh.'
+      ],
+      practice: 'Amalkan dzikir Fatimah (Subhanallah 33x, Alhamdulillah 33x, Allahu Akbar 34x) setiap malam sebelum tidur.',
+      source: hadith(3113)
+    },
+    {
+      id: 'nusaybah-rufaidah-sumayyah',
+      title: 'Sumayyah RA, Nusaybah binti Ka\'ab & Rufaidah al-Aslamiyah',
+      category: 'Pahlawan & Perintis Profesi',
+      summary: 'Sumayyah syahidah pertama Islam, Nusaybah perisai Nabi ﷺ di Uhud, dan Rufaidah pelopor perawat serta rumah sakit lapangan pertama.',
+      points: [
+        'Sumayyah binti Khayyath RA (Ibunda \'Ammar bin Yasir): Syahidah pertama dalam sejarah Islam yang mempertahankan kalimat tauhid di bawah siksaan kejam Abu Jahal.',
+        'Nusaybah binti Ka\'ab (Ummu \'Umarah RA): Sahabiyah pemberani asal Anshar yang bertempur melindungi Nabi ﷺ di Perang Uhud hingga mendapat banyak luka, dan didoakan Nabi ﷺ menjadi pendamping di surga.',
+        'Rufaidah al-Aslamiyah RA: Pelopor keperawatan dan klinik medis lapangan pertama dalam sejarah Islam (Khaimah Rufaidah) di sisi Masjid Nabawi untuk merawat prajurit terluka.',
+        'Asy-Syifa\' binti Abdullah RA: Sahabiyah cendekiawan yang pandai membaca-menulis, ahli pengobatan kulit, serta pernah dipercaya Khalifah Umar RA mengawasi pasar Madinah.'
+      ],
+      practice: 'Sadari bahwa Islam memuliakan peran perempuan baik sebagai pendidik keluarga maupun kontributor ilmu, kesehatan, dan kemanusiaan di masyarakat.',
+      source: quran('33/35')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -7740,4 +7995,9 @@ export const courseLinks = [
   { href: '/generasi-tabiin', title: generasiTabiin.title, description: generasiTabiin.description },
   { href: '/doa-para-nabi', title: doaParaNabi.title, description: doaParaNabi.description },
   { href: '/asbabun-nuzul', title: asbabunNuzul.title, description: asbabunNuzul.description },
+  { href: '/riyadhus-shalihin', title: riyadhusShalihin.title, description: riyadhusShalihin.description },
+  { href: '/kosakata-quran', title: kosakataQuran.title, description: kosakataQuran.description },
+  { href: '/otentisitas-wahyu', title: otentisitasWahyu.title, description: otentisitasWahyu.description },
+  { href: '/fiqh-talak-iddah', title: fiqhTalakIddah.title, description: fiqhTalakIddah.description },
+  { href: '/sahabiyah-teladan', title: sahabiyahTeladan.title, description: sahabiyahTeladan.description },
 ];

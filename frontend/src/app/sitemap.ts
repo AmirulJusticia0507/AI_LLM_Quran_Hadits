@@ -24,7 +24,7 @@ const ROUTES = [
   "/fiqh-pasien", "/fiqh-sembelihan-halal", "/masjid-bersejarah", "/ilmu-mantik-munazharah",
   "/fiqh-jinayat-hudud", "/aqidah-ahlussunnah", "/fiqh-sosial-kemanusiaan", "/takhrij-hadits", "/manajemen-waktu-islami",
   "/ilmu-falak", "/fiqh-ketenagakerjaan", "/harmoni-rumah-tangga", "/sejarah-pendidikan-islam",
-  "/fiqh-hari-raya", "/adab-jalan-raya", "/lembaga-islam-indonesia", "/manhaj-nu-muhammadiyah", "/hadits-arbain", "/qawaid-fiqhiyyah", "/shalat-sunnah", "/fiqh-digital", "/fiqh-thaharah", "/generasi-tabiin", "/doa-para-nabi", "/asbabun-nuzul",
+  "/fiqh-hari-raya", "/adab-jalan-raya", "/lembaga-islam-indonesia", "/manhaj-nu-muhammadiyah", "/hadits-arbain", "/qawaid-fiqhiyyah", "/shalat-sunnah", "/fiqh-digital", "/fiqh-thaharah", "/generasi-tabiin", "/doa-para-nabi", "/asbabun-nuzul", "/riyadhus-shalihin", "/kosakata-quran", "/otentisitas-wahyu", "/fiqh-talak-iddah", "/sahabiyah-teladan",
   "/hijaiyah", "/praktik-ibadah", "/panduan-ibadah", "/silsilah-habaib", "/kamus-arab", "/about", "/help", "/masukan", "/privacy", "/terms"
 ];
 
