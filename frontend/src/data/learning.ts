@@ -7440,6 +7440,210 @@ export const fiqhDigital: Course = {
   ]
 };
 
+export const fiqhThaharah: Course = {
+  id: 'fiqh-thaharah',
+  title: 'Fiqh Thaharah Mendalam (Bersuci & Najis)',
+  description: 'Kajian rinci tentang pembagian air, klasifikasi najis dan cara menyucikannya, adab istinja\', wudhu, mandi wajib, hingga tayamum.',
+  note: 'Thaharah adalah kunci sahnya shalat ("Miftahush-shalah ath-thuhur"). Memahami fiqih bersuci mencegah keraguan (was-was) sekaligus menjaga kesempurnaan ibadah.',
+  lessons: [
+    {
+      id: 'pembagian-air-thaharah',
+      title: 'Pembagian Air dalam Fiqih: Mutlak, Musta\'mal & Mutanajjis',
+      category: 'Hukum Air',
+      summary: 'Tidak semua air boleh dipakai berwudhu; fiqih membedakan air suci menyucikan, air suci tidak menyucikan, dan air bernajis.',
+      points: [
+        'Air Mutlak (Thahir Muthahhir — Suci & Menyucikan): Air hujan, air laut, air sungai, air sumur, air mata air, salju, dan embun selama masih pada sifat asalnya (QS. Al-Furqan: 48).',
+        'Air Musta\'mal: Air sedikit (kurang dari 2 qullah / ±216 liter) yang sudah digunakan untuk mengangkat hadas wajib (seperti tetesan basuhan pertama wudhu/mandi wajib); menurut madzhab Syafi\'i tetap suci namun tidak dapat dipakai bersuci lagi.',
+        'Air Bercampur Benda Suci (seperti teh, kopi, air sabun): Bila berubah sifat hingga tidak lagi disebut air mutlak, maka suci tetapi tidak sah untuk wudhu.',
+        'Air Mutanajjis (Terkena Najis): Air kurang dari 2 qullah yang kejatuhan najis menjadi najis meskipun tidak berubah; air 2 qullah atau lebih hanya menjadi najis jika berubah rasa, warna, atau baunya (HR. Abu Dawud no. 67).'
+      ],
+      practice: 'Saat berwudhu dari gayung atau ember kecil, pastikan tangan sudah bersih dan jangan mencelupkan tangan berniat membasuh di dalam wadah agar air tidak menjadi musta\'mal.',
+      source: quran('25/48')
+    },
+    {
+      id: 'klasifikasi-najis',
+      title: 'Klasifikasi Najis & Cara Menyucikannya Secara Tepat',
+      category: 'Menyucikan Najis',
+      summary: 'Syariat membagi najis menjadi tiga tingkatan (Mukhaffafah, Mutawassithah, Mughallazhah) dengan tata cara pembersihan masing-masing.',
+      points: [
+        'Najis Mukhaffafah (Ringan): Air kencing bayi laki-laki yang belum makan/minum selain ASI; cukup dipercikkan air secara merata ke area yang terkena (HR. Bukhari no. 223 & Muslim no. 287).',
+        'Najis Mutawassithah (Sedang): Darah, nanah, muntah, kotoran manusia/hewan, bangkai, khamr. Disucikan dengan menghilangkan wujud, bau, rasa, dan warnanya lalu mengalirkan air bersih.',
+        'Najis Mughallazhah (Berat): Air liur/sentuhan basah anjing dan babi. Disucikan dengan membasuh 7 kali, salah satunya dicampur tanah/debu suci (HR. Muslim no. 279).',
+        'Najis Hukmiyah vs \'Ainiyah: Najis \'ainiyah masih tampak wujud/bau/warnanya; najis hukmiyah bekasnya sudah kering tak tampak—cukup dialiri air satu kali.'
+      ],
+      practice: 'Periksa kesucian pakaian dan tempat shalat secara wajar; ingat kaidah bahwa segala sesuatu hukum asalnya suci hingga ada bukti nyata terkena najis.',
+      source: { label: 'Sahih Muslim no. 279 (Tata Cara Menyucikan Najis Berat)', href: 'https://sunnah.com/muslim:279' }
+    },
+    {
+      id: 'istinja-wudhu-tayamum',
+      title: 'Istinja\', Rincian Batalnya Wudhu, Mandi Wajib & Tayamum',
+      category: 'Hadas Kecil & Besar',
+      summary: 'Menjaga kebersihan saat buang hajat (istinja\'), mengetahui pembatal wudhu, mandi janabah, serta keringanan tayamum.',
+      points: [
+        'Adab Buang Hajat & Istinja\': Tidak menghadap/membelakangi kiblat di tempat terbuka, menggunakan tangan kiri untuk membersihkan, tidak menyentuh kemaluan dengan tangan kanan, dan mencuci hingga hilang bau/bekasnya.',
+        'Pembatal Wudhu: Keluar sesuatu dari qubul atau dubur, tidur nyenyak hingga hilang kesadaran (kecuali tidur duduk yang mantap), hilang akal, serta bersentuhan kulit tanpa penghalang menurut sebagian madzhab (Syafi\'i).',
+        'Rukun Mandi Wajib (Janabah): Niat mengangkat hadas besar dan meratakan air ke seluruh tubuh termasuk sela rambut, lipatan kulit, serta berkumur/istinsyaq (HR. Bukhari no. 248).',
+        'Tayamum (QS. Al-Ma\'idah: 6): Pengganti wudhu dan mandi wajib saat tidak ada air atau sakit yang dilarang terkena air, dengan menepuk debu suci untuk mengusap wajah dan kedua tangan.'
+      ],
+      practice: 'Pastikan aliran air mandi wajib mengenai pangkal rambut dan lipatan tubuh, serta gunakan air secukupnya tanpa israf (berlebihan).',
+      source: quran('5/6')
+    }
+  ]
+};
+
+export const generasiTabiin: Course = {
+  id: 'generasi-tabiin',
+  title: 'Biografi Generasi Tabi\'in & Ulama Salaf',
+  description: 'Meneladani generasi terbaik setelah sahabat Nabi ﷺ: Umar bin Abdul Aziz, Hasan al-Bashri, Sa\'id bin al-Musayyib, Uwais al-Qarni, dan Sufyan ats-Tsauri.',
+  note: 'Rasulullah ﷺ bersabda: "Sebaik-baik manusia adalah generasiku (sahabat), kemudian generasi setelah mereka (tabi\'in), kemudian generasi setelah mereka (tabi\'ut tabi\'in)" (HR. Bukhari & Muslim).',
+  lessons: [
+    {
+      id: 'umar-bin-abdul-aziz',
+      title: 'Umar bin Abdul Aziz: Khalifah Kelima yang Mengembalikan Keadilan',
+      category: 'Pemimpin Teladan',
+      summary: 'Cicit Umar bin Khattab RA yang memulihkan baitul mal, menghentikan kezaliman, dan memelopori pembukuan hadits resmi negara.',
+      points: [
+        'Latar Belakang & Transformasi: Sebelum menjadi khalifah hidup bergelimang kemewahan sebagai gubernur Madinah; begitu dibaiat menjadi khalifah (99 H), beliau menyerahkan seluruh harta pribadi dan perhiasan istrinya ke baitul mal.',
+        'Reformasi Ekonomi & Keadilan: Membebaskan pajak zalim, memperbaiki kesejahteraan rakyat hingga sulit ditemukan penerima zakat di masanya.',
+        'Pelopor Kodifikasi Hadits (Tadwin al-Hadits): Memerintahkan Imam Ibnu Syihab az-Zuhri dan Abu Bakar bin Hazm untuk membukukan hadits Nabi ﷺ agar tidak punah seiring wafatnya para ulama.',
+        'Kepemimpinan Singkat Penuh Berkah: Memerintah hanya sekitar 2,5 tahun (99–101 H), namun dikenang sejarah sejajar dengan Khulafaur Rasyidin.'
+      ],
+      practice: 'Teladani integritas Umar bin Abdul Aziz dengan memisahkan secara tegas fasilitas pribadi dan amanah jabatan/pekerjaan.',
+      source: { label: 'Sahih al-Bukhari no. 3651 (Keutamaan Tiga Generasi Terbaik)', href: 'https://sunnah.com/bukhari:3651' }
+    },
+    {
+      id: 'hasan-al-bashri-uwais',
+      title: 'Hasan al-Bashri & Uwais al-Qarni: Kedalaman Hikmah & Birrul Walidain',
+      category: 'Ulama & Ahli Zuhud',
+      summary: 'Hasan al-Bashri dikenal sebagai juru nasihat paling fasih di Bashrah; Uwais al-Qarni dipuji langsung oleh Nabi ﷺ karena baktinya kepada ibunya.',
+      points: [
+        'Imam Hasan al-Bashri (21–110 H): Lahir di Madinah dan didoakan langsung oleh Umar bin Khattab RA; menjadi rujukan tafsir, hadits, serta nasihat penyucian jiwa di Bashrah.',
+        'Keberanian Menyampaikan Kebenaran: Menasihati penguasa Umayyah (seperti al-Hajjaj dan Umar bin Abdul Aziz) tanpa takut celaan, dengan bahasa hikmah yang menggetarkan hati.',
+        'Uwais al-Qarni: Seorang tabi\'in dari Yaman yang tidak sempat bertemu Nabi ﷺ karena merawat ibunya yang lumpuh, namun namanya disebut khusus oleh Rasulullah ﷺ kepada Umar dan Ali (HR. Muslim no. 2542).',
+        'Pesan Mulia: Kemuliaan di sisi Allah tidak diukur dari popularitas dunia, melainkan ketulusan bakti kepada orang tua dan kesucian hati.'
+      ],
+      practice: 'Prioritaskan bakti kepada orang tua di atas ambisi pribadi yang tidak mendesak, dan jaga kejujuran hati dalam beribadah.',
+      source: { label: 'Sahih Muslim no. 2542 (Kisah Uwais al-Qarni)', href: 'https://sunnah.com/muslim:2542' }
+    },
+    {
+      id: 'said-musayyib-sufyan-tsauri',
+      title: 'Sa\'id bin al-Musayyib & Sufyan ats-Tsauri: Penjaga Sunnah di Madinah & Kufah',
+      category: 'Imam Hadits & Fiqih',
+      summary: 'Sa\'id bin al-Musayyib merupakan pemimpin tujuh ahli fiqih Madinah (Fuqaha as-Sab\'ah); Sufyan ats-Tsauri dijuluki Amirul Mukminin fil Hadits.',
+      points: [
+        'Sa\'id bin al-Musayyib (15–94 H): Menantu Abu Hurairah RA; selama 40 tahun tidak pernah tertinggal takbiratul ihram berjamaah di Masjid Nabawi dan menolak menikahkan putrinya dengan putra khalifah demi menjaga kehormatan ilmu.',
+        'Fuqaha as-Sab\'ah (Tujuh Ahli Fiqih Madinah): Sa\'id bin al-Musayyib, \'Urwah bin az-Zubair, al-Qasim bin Muhammad, Kharijah, Sulaiman bin Yasar, \'Ubaidillah bin \'Abdillah, dan Abu Bakr bin \'Abdirrahman.',
+        'Imam Sufyan ats-Tsauri (97–161 H): Ahli hadits dan fiqih terkemuka dari Kufah yang menjaga independensi ulama dari godaan kekuasaan, serta menghafal puluhan ribu hadits.',
+        'Warisan Keilmuan: Dari madrasah para tabi\'in inilah lahir Imam Abu Hanifah, Imam Malik, Imam asy-Syafi\'i, dan Imam Ahmad bin Hanbal.'
+      ],
+      practice: 'Jaga shalat berjamaah di awal waktu dan biasakan memverifikasi ilmu agama kepada guru atau rujukan yang bersanad jelas.',
+      source: quran('9/100')
+    }
+  ]
+};
+
+export const doaParaNabi: Course = {
+  id: 'doa-para-nabi',
+  title: 'Tadabbur Doa-Doa Para Nabi dalam Al-Qur\'an',
+  description: 'Menggali makna, konteks ujian, serta kekuatan munajat para Nabi—dari Nabi Adam, Ibrahim, Musa, Yunus, Ayyub, hingga Zakariya AS.',
+  note: 'Doa-doa yang Allah abadikan dalam Al-Qur\'an merupakan untaian kalimat terbaik yang diajarkan langsung melalui wahyu untuk menghadapi berbagai fase kehidupan.',
+  lessons: [
+    {
+      id: 'doa-adam-nuh-ibrahim',
+      title: 'Doa Taubat Nabi Adam, Keselamatan Nabi Nuh & Keberkahan Nabi Ibrahim AS',
+      category: 'Doa Taubat & Keluarga',
+      summary: 'Munajat pengakuan dosa Nabi Adam (QS. Al-A\'raf: 23), kerendahan hati Nabi Nuh, serta doa keturunan shalih Nabi Ibrahim AS.',
+      points: [
+        'Doa Taubat Nabi Adam & Hawa (QS. Al-A\'raf: 23): "Rabbana zhalamna anfusana wa in lam taghfir lana wa tarhamna lanakunanna minal khasirin" — mengajarkan pengakuan jujur atas kesalahan tanpa menyalahkan pihak lain.',
+        'Doa Nabi Nuh Saat Ditolak Kaumnya (QS. Al-Qamar: 10): "Anni maghlubun fantashir" (Sungguh aku telah dikalahkan, maka tolonglah aku) — puncak kepasrahan setelah 950 tahun berdakwah.',
+        'Doa Keluarga Nabi Ibrahim AS (QS. Ibrahim: 40 & Al-Furqan: 74): "Rabbij\'alni muqimash-shalati wa min dzurriyyati..." — memohon keteguhan shalat dan generasi penerus yang shalih.',
+        'Doa Negeri Aman & Berkah (QS. Al-Baqarah: 126): Nabi Ibrahim mendoakan Makkah agar menjadi negeri yang aman dan dilimpahi rezeki bagi penduduknya.'
+      ],
+      practice: 'Jadikan doa QS. Al-A\'raf: 23 dan QS. Ibrahim: 40 sebagai wirid harian setelah shalat untuk taubat diri dan kebaikan keluarga.',
+      source: quran('7/23')
+    },
+    {
+      id: 'doa-musa-ayyub-yunus',
+      title: 'Doa Kelapangan Nabi Musa, Kesembuhan Nabi Ayyub & Kegelapan Nabi Yunus AS',
+      category: 'Doa Saat Ujian Berat',
+      summary: 'Doa saat menghadapi tugas berat (QS. Thaha: 25–28), sakit berkepanjangan (QS. Al-Anbiya: 83), dan krisis genting (QS. Al-Anbiya: 87).',
+      points: [
+        'Doa Nabi Musa Menghadapi Firaun (QS. Thaha: 25–28): "Rabbisyrah li shadri wa yassir li amri..." — memohon kelapangan dada, kemudahan urusan, dan kefasihan lisan sebelum berbicara di hadapan penguasa zalim.',
+        'Doa Nabi Musa Saat Terlunta-lunta (QS. Al-Qashash: 24): "Rabbi inni lima anzalta ilayya min khairin faqir" — doa memohon kebaikan dan rezeki setelah membantu dua putri Nabi Syu\'aib.',
+        'Doa Nabi Ayyub Saat Sakit Berat (QS. Al-Anbiya: 83): "Anni massaniyadh-dhurru wa anta arhamur-rahimin" — mengadu dengan penuh adab tanpa mengeluh sedikit pun.',
+        'Doa Nabi Yunus di Perut Ikan (QS. Al-Anbiya: 87): "La ilaha illa anta subhanaka inni kuntu minazh-zhalimin" — menggabungkan tauhid, tasbih, dan pengakuan diri.'
+      ],
+      practice: 'Bacalah doa Nabi Musa (QS. Thaha: 25–28) sebelum presentasi, wawancara, atau musyawarah penting, serta doa Nabi Yunus saat menghadapi kesulitan besar.',
+      source: quran('21/87')
+    },
+    {
+      id: 'doa-sulaiman-zakariya-yusuf',
+      title: 'Doa Syukur Nabi Sulaiman, Keturunan Nabi Zakariya & Akhir Husnul Khatimah',
+      category: 'Doa Syukur & Penutup Hidup',
+      summary: 'Menjaga hati agar tetap bersyukur di puncak kejayaan (QS. An-Naml: 19), bersabar menanti karunia (QS. Maryam: 4–6), dan doa wafat dalam Islam.',
+      points: [
+        'Doa Syukur Nabi Sulaiman AS (QS. An-Naml: 19): "Rabbi auzi\'ni an asykura ni\'matakallati an\'amta \'alayya..." — memohon bimbingan agar mampu mensyukuri nikmat dan beramal shalih saat memiliki kekuasaan besar.',
+        'Doa Nabi Zakariya di Usia Senja (QS. Ali \'Imran: 38 & Al-Anbiya: 89): "Rabbi la tadzarni fardan wa anta khairul waritsin" — tidak pernah berputus asa dari rahmat Allah meski secara medis mustahil.',
+        'Doa Nabi Yusuf di Puncak Kekuasaan (QS. Yusuf: 101): "Tawaffani musliman wa alhiqni bish-shalihin" — permintaan terpenting seorang mukmin adalah wafat dalam keadaan Islam dan dikumpulkan bersama orang shalih.',
+        'Doa Sapu Jagat (QS. Al-Baqarah: 201): Doa yang paling sering dibaca Rasulullah ﷺ memohon kebaikan dunia, kebaikan akhirat, dan perlindungan dari siksa neraka.'
+      ],
+      practice: 'Tutup setiap sesi doa dengan doa Nabi Yusuf (wafat dalam Islam) dan doa Sapu Jagat (QS. Al-Baqarah: 201).',
+      source: quran('12/101')
+    }
+  ]
+};
+
+export const asbabunNuzul: Course = {
+  id: 'asbabun-nuzul',
+  title: 'Asbabun Nuzul & Ayat-Ayat Hukum Pilihan',
+  description: 'Memahami latar belakang sejarah turunnya ayat Al-Qur\'an (Asbabun Nuzul) dan konteks pemahaman Ayat-Ayat Hukum (Ayatul Ahkam) secara tepat.',
+  note: 'Mengetahui sebab turunnya ayat adalah kunci memahami maksud syariat dengan benar dan terhindar dari penafsiran serampangan di luar konteks.',
+  lessons: [
+    {
+      id: 'hakikat-asbabun-nuzul',
+      title: 'Pengertian, Manfaat & Kaidah Asbabun Nuzul dalam Tafsir',
+      category: 'Metodologi Tafsir',
+      summary: 'Asbabun Nuzul mencatat peristiwa atau pertanyaan yang melatarbelakangi turunnya ayat, serta kaidah "keumuman lafal bukan kekhususan sebab".',
+      points: [
+        'Definisi Asbabun Nuzul: Peristiwa nyata atau pertanyaan di masa Nabi ﷺ yang langsung dijawab dengan turunnya satu atau beberapa ayat Al-Qur\'an (misal pertanyaan tentang ruh, haid, anak yatim, dan ghanimah).',
+        'Kaidah Emas Tafsir: "Al-\'ibrah bi \'umumil lafzhi la bi khushushis-sabab" — hukum ayat berlaku umum sesuai cakupan lafalnya, tidak terbatas pada tokoh yang menjadi sebab turunnya.',
+        'Menghindari Salah Paham: Tanpa Asbabun Nuzul, sebagian ayat tentang perang atau teguran kepada kaum tertentu bisa disalahpahami secara literal di luar konteks.',
+        'Kitab Rujukan Klasik: Asbabun Nuzul karya Imam al-Wahidi dan Lubabun Nuqul fi Asbabin Nuzul karya Imam Jalaluddin as-Suyuthi.'
+      ],
+      practice: 'Sebelum menafsirkan atau mengutip ayat yang bernada hukum/sosial, biasakan memeriksa Asbabun Nuzul-nya melalui tafsir mu\'tabar atau fitur Asbabun Nuzul di halaman /quran.',
+      source: quran('17/106')
+    },
+    {
+      id: 'asbabun-nuzul-ibadah-sosial',
+      title: 'Kisah Turunnya Ayat Terkenal: Kiblat, Pengharaman Khamr & Tabayyun',
+      category: 'Studi Kasus Ayat',
+      summary: 'Melihat hikmah bertahapnya syariat pada kasus pemindahan kiblat, pengharaman khamr dalam 4 fase, dan perintah klarifikasi berita (tabayyun).',
+      points: [
+        'Pemindahan Kiblat ke Ka\'bah (QS. Al-Baqarah: 144): Turun setelah Nabi ﷺ berdoa dan menengadah ke langit selama 16–17 bulan shalat menghadap Baitul Maqdis.',
+        'Pengharaman Khamr Bertahap: Mulai dari QS. An-Nahl: 67 (perbandingan rezeki baik vs memabukkan), QS. Al-Baqarah: 219 (dosanya lebih besar dari manfaatnya), QS. An-Nisa\': 43 (larangan shalat saat mabuk), hingga QS. Al-Ma\'idah: 90 (haram total).',
+        'Ayat Tabayyun (QS. Al-Hujurat: 6): Turun terkait laporan keliru al-Walid bin \'Uqbah tentang Bani al-Musthaliq, menjadi kaidah abadi verifikasi berita.',
+        'Ayat \'Abasa (QS. \'Abasa: 1–10): Teguran lembut Allah saat Nabi ﷺ memfokuskan dakwah kepada pembesar Quraisy dan kurang memperhatikan sahabat buta Abdullah bin Ummi Maktum.'
+      ],
+      practice: 'Teladani prinsip tadarruj (bertahap) dalam berdakwah dan mendidik keluarga serta disiplin tabayyun sebelum menyebarkan kabar.',
+      source: quran('2/144')
+    },
+    {
+      id: 'ayatul-ahkam-pilihan',
+      title: 'Memahami Ayat-Ayat Hukum (Ayatul Ahkam) Secara Proporsional',
+      category: 'Ayat Hukum',
+      summary: 'Al-Qur\'an memuat ratusan ayat hukum (ibadah, keluarga, muamalah, keadilan) yang penjelasannya diperinci oleh Sunnah Nabi ﷺ.',
+      points: [
+        'Peran Sunnah sebagai Penjelas (Bayan): Al-Qur\'an memerintahkan shalat, zakat, dan haji secara global, sedangkan tata cara teknisnya dijelaskan secara rinci oleh hadits Rasulullah ﷺ (QS. An-Nahl: 44).',
+        'Ayat Wudhu & Tayamum (QS. Al-Ma\'idah: 6): Menjadi landasan utama rukun wudhu dan kemudahan tayamum saat safar atau tidak ada air.',
+        'Ayat Pencatatan Utang (QS. Al-Baqarah: 282): Ayat terpanjang dalam Al-Qur\'an justru membahas kewajiban mencatat transaksi utang-piutang secara tertulis dan menghadirkan saksi.',
+        'Ayat Keadilan Hukum (QS. An-Nisa\': 58 & 135): Menegakkan keadilan secara objektif meski terhadap diri sendiri, orang tua, atau kerabat dekat.'
+      ],
+      practice: 'Terapkan perintah QS. Al-Baqarah: 282 dengan selalu mencatat perjanjian utang-piutang maupun kerja sama bisnis secara tertulis.',
+      source: quran('2/282')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -7532,4 +7736,8 @@ export const courseLinks = [
   { href: '/qawaid-fiqhiyyah', title: qawaidFiqhiyyah.title, description: qawaidFiqhiyyah.description },
   { href: '/shalat-sunnah', title: shalatSunnah.title, description: shalatSunnah.description },
   { href: '/fiqh-digital', title: fiqhDigital.title, description: fiqhDigital.description },
+  { href: '/fiqh-thaharah', title: fiqhThaharah.title, description: fiqhThaharah.description },
+  { href: '/generasi-tabiin', title: generasiTabiin.title, description: generasiTabiin.description },
+  { href: '/doa-para-nabi', title: doaParaNabi.title, description: doaParaNabi.description },
+  { href: '/asbabun-nuzul', title: asbabunNuzul.title, description: asbabunNuzul.description },
 ];
