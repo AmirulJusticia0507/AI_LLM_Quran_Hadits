@@ -1,0 +1,51 @@
+export interface HadithHighlight {
+  /** Exact excerpt from the Indonesian translation. */
+  excerpt: string;
+  /** Short reading note describing the excerpt's role in the hadith. */
+  purpose: string;
+}
+
+export const arbainHighlights: Record<number, HadithHighlight> = {
+  1: { excerpt: 'Amalan-amalan itu hanyalah tergantung pada niatnya.', purpose: 'Menegaskan bahwa niat menjadi dasar penilaian amal; hijrah dan amal lain dinilai sesuai tujuan pelakunya.' },
+  2: { excerpt: 'Engkau beribadah kepada Allah seolah-olah engkau melihat-Nya.', purpose: 'Merangkum ihsan: beribadah dengan kesadaran penuh bahwa Allah melihat hamba-Nya.' },
+  3: { excerpt: 'Islam itu dibangun di atas lima dasar:', purpose: 'Memperkenalkan lima rukun Islam sebagai fondasi utama praktik keislaman.' },
+  4: { excerpt: 'tentang rezekinya, amalannya, ajalnya dan (apakah) dia termasuk orang yang sengsara atau bahagia.', purpose: 'Menyebut empat perkara yang dicatat malaikat; bagian ini mengingatkan tentang takdir dan pentingnya akhir kehidupan.' },
+  5: { excerpt: 'Barangsiapa yang (memulai) mengada-adakan (sesuatu yang baru) dalam urusan (agama) kami ini yang bukan termasuk bagian darinya, maka amalan tersebut tertolak.', purpose: 'Menjadi patokan bahwa ibadah yang dinisbatkan kepada agama harus memiliki dasar tuntunan.' },
+  6: { excerpt: 'Barang siapa yang menjaga diri dari perkara-perkara samar tersebut, maka dia telah menjaga kesucian agama dan kehormatannya.', purpose: 'Menganjurkan kehati-hatian terhadap perkara syubhat agar agama dan kehormatan tetap terjaga.' },
+  7: { excerpt: 'Agama itu nasihat.', purpose: 'Merangkum kewajiban tulus menghendaki kebaikan bagi Allah, kitab-Nya, Rasul-Nya, pemimpin, dan kaum Muslimin.' },
+  8: { excerpt: 'Maka apabila mereka telah melakukan itu semua, maka mereka telah melindungi darah dan harta mereka dariku', purpose: 'Menjelaskan perlindungan jiwa dan harta dalam konteks hadits; rincian hukum dan penerapannya perlu dibaca bersama dalil lain serta penjelasan ulama.' },
+  9: { excerpt: 'Apa saja yang aku larang kalian darinya maka jauhilah, dan apa saja yang aku perintahkan kepada kalian maka kerjakanlah semampu kalian', purpose: 'Memberi pedoman menaati larangan dan menjalankan perintah sesuai kemampuan.' },
+  10: { excerpt: 'Sesungguhnya Allah Maha Baik dan tidak menerima kecuali yang baik.', purpose: 'Menegaskan bahwa amal dan doa berkaitan dengan kehalalan serta kebaikan yang diusahakan.' },
+  11: { excerpt: 'Tinggalkanlah sesuatu yang membuatmu ragu, dan kerjakanlah sesuatu yang tidak membuatmu ragu.', purpose: 'Mengarahkan seseorang memilih perkara yang jelas ketika menghadapi keraguan.' },
+  12: { excerpt: 'dia meninggalkan perkara yang tidak bermanfaat baginya.', purpose: 'Mengajarkan fokus pada hal yang bermanfaat bagi agama dan kehidupan.' },
+  13: { excerpt: 'sampai dia mencintai untuk saudaranya apa yang ia cintai untuk dirinya sendiri.', purpose: 'Menjadikan kepedulian dan menginginkan kebaikan bagi sesama sebagai tanda kesempurnaan iman.' },
+  14: { excerpt: 'Tidak halal darah seorang muslim (untuk ditumpahkan) kecuali karena salah satu dari 3 perkara:', purpose: 'Membahas pengecualian hukum yang disebut dalam riwayat; ini bukan pembenaran tindakan pribadi dan harus dipahami melalui otoritas hukum serta penjelasan ulama.' },
+  15: { excerpt: 'maka hendaknya dia berbicara yang baik atau (kalau tidak bisa hendaknya) dia diam.', purpose: 'Menjadi panduan praktis menjaga lisan, berdampingan dengan anjuran memuliakan tetangga dan tamu.' },
+  16: { excerpt: 'Janganlah engkau marah.', purpose: 'Nasihat untuk menahan amarah agar tidak mendorong ucapan atau tindakan yang merugikan.' },
+  17: { excerpt: 'Sesungguhnya Allah subhanahu wa ta’ala telah menetapkan perbuatan ihsan (baik) pada tiap-tiap sesuatu.', purpose: 'Menetapkan ihsan sebagai prinsip dalam semua urusan, termasuk saat menyembelih hewan.' },
+  18: { excerpt: 'Bertakwalah kepada Allah subhanahu wa ta’ala di manapun engkau berada.', purpose: 'Mengajarkan takwa yang konsisten, disertai segera melakukan kebaikan setelah kesalahan dan berakhlak baik kepada manusia.' },
+  19: { excerpt: 'Jagalah Allah, niscaya Dia akan menjagamu', purpose: 'Mengajak menjaga perintah dan larangan Allah serta bertawakal dengan memohon pertolongan kepada-Nya.' },
+  20: { excerpt: 'jika engkau tidak malu maka berbuatlah sesukamu.', purpose: 'Peringatan bahwa rasa malu yang benar mencegah keburukan; kalimat ini bukan izin untuk melakukan apa saja.' },
+  21: { excerpt: 'Katakanlah: “Aku beriman kepada Allah”, kemudian istiqamahlah.', purpose: 'Merangkum iman kepada Allah dan keteguhan untuk terus berada di atas ketaatan.' },
+  22: { excerpt: 'aku menghalalkan apa yang halal dan aku mengharamkan apa yang haram', purpose: 'Menjelaskan pertanyaan tentang mencukupkan diri pada kewajiban dan menjauhi larangan untuk memperoleh keselamatan.' },
+  23: { excerpt: 'Al Qur’an itu bisa menjadi hujjah bagimu atau hujjah atasmu.', purpose: 'Mengingatkan bahwa sikap terhadap Al-Qur’an menjadi bukti yang mendukung atau memberatkan seseorang.' },
+  24: { excerpt: 'Maka janganlah kalian saling menzhalimi.', purpose: 'Menjadi larangan utama dalam hadits qudsi ini; bagian selanjutnya menguraikan kebutuhan manusia kepada petunjuk dan pertolongan Allah.' },
+  25: { excerpt: 'Sesungguhnya setiap tasbih itu adalah sedekah, dan setiap takbir itu adalah sedekah, dan setiap tahmid itu adalah sedekah, dan setiap tahlil itu adalah sedekah', purpose: 'Menunjukkan bahwa sedekah tidak terbatas pada harta; dzikir dan berbagai amal baik juga bernilai sedekah.' },
+  26: { excerpt: 'Setiap persendian dari manusia itu ada sedekahnya pada setiap hari yang matahari terbit padanya.', purpose: 'Mengajak bersyukur atas tubuh melalui amal harian, termasuk menolong, berkata baik, dan menyingkirkan gangguan.' },
+  27: { excerpt: 'Kebaikan itu adalah akhlak yang baik', purpose: 'Memberi ukuran akhlak mulia dan mengingatkan agar memperhatikan kegelisahan batin saat menghadapi perkara yang meragukan.' },
+  28: { excerpt: 'Maka wajib atas kalian untuk berpegang teguh dengan sunnahku dan sunnah para khulafaur rasyidin yang mendapatkan petunjuk.', purpose: 'Mewasiatkan keteguhan pada Sunnah Nabi dan tuntunan Khulafaur Rasyidin ketika muncul perselisihan.' },
+  29: { excerpt: 'Tahanlah(jagalah) ini!', purpose: 'Menunjuk langsung pada lisan sebagai perkara yang perlu dijaga agar seseorang terhindar dari ucapan yang menjerumuskan.' },
+  30: { excerpt: 'Sesungguhnya Allah telah menetapkan berbagai kewajiban, maka janganlah kalian menyia-nyiakan kewajiban itu.', purpose: 'Merangkum kewajiban, batasan, larangan, dan perkara yang tidak dirinci sebagai rahmat.' },
+  31: { excerpt: 'Bersikaplah zuhud terhadap dunia, niscaya Allah subhanahu wa ta’ala akan mencintaimu', purpose: 'Mengajarkan sikap tidak terpaut berlebihan pada dunia dan tidak menginginkan milik orang lain.' },
+  32: { excerpt: 'Tidak boleh melakukan sesuatu yang berbahaya dan menimbulkan bahaya bagi orang lain.', purpose: 'Menjadi kaidah umum untuk mencegah tindakan yang mencelakakan diri maupun orang lain.' },
+  33: { excerpt: 'Akan tetapi bukti itu harus ditegakkan oleh orang yang menuntut dan sumpah itu wajib diberikan oleh orang yang mengingkari(tuduhan).', purpose: 'Menetapkan prinsip pembuktian dalam sengketa agar klaim atas hak dan harta tidak diputus hanya berdasarkan pengakuan.' },
+  34: { excerpt: 'Barang siapa di antara kalian yang melihat kemungkaran, hendaknya dia ubah dengan tangannya (kekuasaannya).', purpose: 'Mengajarkan tanggung jawab mencegah kemungkaran sesuai kemampuan dan kewenangan, lalu dengan nasihat atau pengingkaran hati.' },
+  35: { excerpt: 'Seorang muslim adalah saudara bagi muslim yang lain, sehingga dia tidak boleh menzhaliminya, menghinanya, mendustakannya dan merendahkannya.', purpose: 'Menetapkan hak persaudaraan Muslim dan larangan merusak kehormatan sesama.' },
+  36: { excerpt: 'Barangsiapa yang menghilangkan satu kesulitan seorang mukmin yang lain dari  kesulitannya di dunia, niscaya Allah akan menghilangkan darinya satu kesulitan pada hari kdiamat.', purpose: 'Memotivasi membantu orang lain; hadits ini juga menyebut keutamaan meringankan beban, menutup aib, dan mencari ilmu.' },
+  37: { excerpt: 'Barangsiapa yang berniat untuk mengerjakan amal kebaikan namun belum terlaksana, maka Allah akan catat baginya satu kebaikan yang sempurna.', purpose: 'Menunjukkan luasnya karunia Allah dalam pencatatan amal; niat baik tetap bernilai meski belum terlaksana.' },
+  38: { excerpt: 'Tidaklah seorang hamba–Ku mendekatkan diri kepada–Ku dengan sesuatu yang lebih  Aku cintai daripada hal–hal yang telah Aku wajibkan baginya.', purpose: 'Menegaskan bahwa amalan wajib menjadi prioritas utama dalam mendekatkan diri kepada Allah, sebelum amalan sunnah.' },
+  39: { excerpt: 'Sesungguhnya Allah membiarkan(mengampuni) kesalahan dari umatku akibat kekeliruan dan lupa serta keterpaksaan.', purpose: 'Menjelaskan adanya ampunan atas kekeliruan, lupa, dan keterpaksaan; rincian penerapannya dibahas dalam fikih.' },
+  40: { excerpt: 'Jadilah engkau di dunia ini seperti orang asing atau pengembara', purpose: 'Mengajak tidak menggantungkan diri pada dunia dan memanfaatkan kesehatan serta umur untuk beramal.' },
+  41: { excerpt: 'Tidaklah sempurna keimanan salah seorang di antara kalian hingga hawa nafsunya mau mengikuti apa yang aku bawa.', purpose: 'Pesannya adalah mendahulukan tuntunan Rasulullah atas keinginan pribadi. Catatan: kualitas sanad riwayat ini diperselisihkan; sumber terjemahan juga memuat kritik atas kelemahannya.' },
+  42: { excerpt: 'Wahai anak Adam seandainya engkau menghadap kepada–Ku dengan membawa dosa sepenuh bumi kemudian engkau berjumpa dengan–Ku dalam keadaan tidak menyekutukanKu dengan sesuatu apapun, niscaya Aku akan mendatangimu dengan ampunan sepenuh bumi pula.', purpose: 'Menumbuhkan harapan akan ampunan Allah; penutup hadits mengaitkan janji ini dengan wafat dalam keadaan tidak menyekutukan-Nya.' },
+};

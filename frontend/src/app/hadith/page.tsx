@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Swal from "sweetalert2";
 import Link from "next/link";
 import { KITAB } from "@/app/api/hadith/route";
+import { arbainHighlights } from "@/data/arbain-highlights";
 import { useLanguage } from "@/context/LanguageContext";
 import { 
   ScrollText, 
@@ -706,6 +707,7 @@ export default function HadithPage() {
             const { matan, explanation } = splitHadithTranslation(result.terjemahan);
             const matanParagraphs = splitParagraphs(matan);
             const explanationParagraphs = explanation ? splitParagraphs(explanation) : [];
+            const highlight = kitab === "arbain-nawawi" ? arbainHighlights[result.nomor] : undefined;
 
             return (
               <div className="space-y-4">
@@ -714,9 +716,41 @@ export default function HadithPage() {
                     {isEn ? "Indonesian Translation:" : "Terjemahan Hadits:"}
                   </span>
                   <div className="text-sm md:text-base text-slate-800 dark:text-slate-200 leading-relaxed font-normal bg-white dark:bg-slate-800/90 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 shadow-sm space-y-3">
-                    {matanParagraphs.map((para, idx) => (
-                      <p key={idx}>{para}</p>
-                    ))}
+                    {highlight && (
+                      <p className="rounded-xl bg-amber-50 dark:bg-amber-950/30 px-3 py-2 text-xs text-amber-900 dark:text-amber-200">
+                        {isEn
+                          ? "The underlined sentence is the selected key passage; the note explains its message."
+                          : "Garis bawah menandai kutipan inti; catatan di bawahnya menjelaskan pesan bagian tersebut."}
+                      </p>
+                    )}
+                    {matanParagraphs.map((para, idx) => {
+                      const excerptIndex = highlight ? para.indexOf(highlight.excerpt) : -1;
+                      const hasHighlight = Boolean(highlight) && excerptIndex >= 0;
+                      const before = hasHighlight ? para.slice(0, excerptIndex) : para;
+                      const after = hasHighlight && highlight ? para.slice(excerptIndex + highlight.excerpt.length) : "";
+
+                      return (
+                        <div key={idx}>
+                          <p>
+                            {before}
+                            {hasHighlight && highlight && (
+                              <span className="font-semibold underline decoration-amber-500 decoration-2 underline-offset-4">
+                                {highlight.excerpt}
+                              </span>
+                            )}
+                            {after}
+                          </p>
+                          {hasHighlight && highlight && (
+                            <aside className="mt-3 rounded-xl border border-amber-200 dark:border-amber-800/70 bg-amber-50/80 dark:bg-amber-950/30 p-3 text-sm">
+                              <p className="font-bold text-amber-900 dark:text-amber-200">
+                                {isEn ? "Why this passage matters" : "Pesan bagian ini"}
+                              </p>
+                              <p className="mt-1 text-amber-900/90 dark:text-amber-100/90">{highlight.purpose}</p>
+                            </aside>
+                          )}
+                        </div>
+                      );
+                    })}
                   </div>
                 </div>
 
