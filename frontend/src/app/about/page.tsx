@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { 
   Sparkles, 
@@ -152,6 +152,12 @@ export default function AboutPage() {
   const { language, t } = useLanguage();
 
   const isEn = language === "en";
+
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("tab") === "creator") {
+      setActiveTab("creator");
+    }
+  }, []);
 
   const tabs = [
     { id: "features", label: t("about.tabs.features"), icon: Sparkles },
@@ -359,7 +365,7 @@ export default function AboutPage() {
               </a>
             </div>
 
-            <div className="p-5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200/70 dark:border-emerald-800/60">
+            <div id="dukungan-developer" className="p-5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200/70 dark:border-emerald-800/60 scroll-mt-28">
               <h3 className="font-bold text-slate-900 dark:text-slate-100">{isEn ? "Support Development" : "Dukung Pengembangan"}</h3>
               <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
                 {isEn ? "Your support helps keep this project growing." : "Dukunganmu membantu pengembangan Al-Hikmah AI terus berjalan."}
@@ -375,8 +381,13 @@ export default function AboutPage() {
                   <button
                     type="button"
                     onClick={async () => {
-                      await navigator.clipboard.writeText(DONATION_INFO.accountNumber);
-                      setAccountCopied(true);
+                      try {
+                        await navigator.clipboard.writeText(DONATION_INFO.accountNumber);
+                        setAccountCopied(true);
+                        window.setTimeout(() => setAccountCopied(false), 2000);
+                      } catch {
+                        setAccountCopied(false);
+                      }
                     }}
                     className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 px-3 py-1.5 text-xs font-semibold text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
                   >

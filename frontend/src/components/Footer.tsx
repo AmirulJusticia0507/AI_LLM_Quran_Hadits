@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 export default function Footer() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   return (
     <footer className="mt-16 border-t border-slate-200/80 dark:border-slate-800/80 bg-white/50 dark:bg-slate-950/50 backdrop-blur-md transition-colors duration-300">
@@ -161,6 +161,13 @@ export default function Footer() {
               className="inline-block mb-3 text-xs font-semibold text-emerald-700 dark:text-emerald-300 hover:underline"
             >
               {t("footer.info.feedback")}
+            </Link>
+            <Link
+              href="/about?tab=creator"
+              className="flex items-center gap-1.5 mb-3 text-xs font-semibold text-emerald-700 dark:text-emerald-300 hover:underline"
+            >
+              <HeartHandshake className="w-3.5 h-3.5" />
+              {language === "en" ? "Support the Developer" : "Dukung Developer"}
             </Link>
             <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-3">
               {t("footer.info.disclaimer")}
