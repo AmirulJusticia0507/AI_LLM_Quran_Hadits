@@ -11,6 +11,7 @@ import {
   Search, 
   Copy, 
   Check, 
+  Share2,
   Bookmark, 
   BookmarkCheck, 
   Shuffle,
@@ -306,6 +307,29 @@ export default function HadithPage() {
     navigator.clipboard.writeText(textToCopy);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
+  };
+
+  const shareHadith = async () => {
+    if (!result) return;
+    const title = `${result.kitab} - ${isEn ? "Hadith No." : "Hadits No."} ${result.nomor}`;
+    const text = `${title}\n\n${result.teks_arab}\n\n${isEn ? "Translation" : "Terjemahan"}: ${result.terjemahan}`;
+    const url = `${window.location.origin}/hadith?kitab=${encodeURIComponent(kitab)}&nomor=${result.nomor}`;
+
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, text, url });
+        return;
+      } catch (error) {
+        if (error instanceof Error && error.name === "AbortError") return;
+      }
+    }
+
+    try {
+      await navigator.clipboard.writeText(`${text}\n\n${url}`);
+      await Swal.fire({ toast: true, position: "top-end", icon: "success", title: isEn ? "Hadith and link copied" : "Hadits dan tautan disalin", showConfirmButton: false, timer: 1800 });
+    } catch {
+      await Swal.fire({ icon: "error", title: isEn ? "Unable to share" : "Gagal membagikan", text: isEn ? "Your browser could not open sharing or copy the link." : "Browser tidak dapat membuka menu berbagi atau menyalin tautan." });
+    }
   };
 
   const toggleBookmark = () => {
@@ -699,6 +723,14 @@ export default function HadithPage() {
                 title={isEn ? "Copy Hadith Text" : "Salin Teks Hadits"}
               >
                 {copied ? <Check className="w-4 h-4 text-emerald-500" /> : <Copy className="w-4 h-4" />}
+              </button>
+
+              <button
+                onClick={shareHadith}
+                className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-emerald-600 border border-slate-200 dark:border-slate-700 transition-all cursor-pointer"
+                title={isEn ? "Share Hadith" : "Bagikan Hadits"}
+              >
+                <Share2 className="w-4 h-4" />
               </button>
 
               <button

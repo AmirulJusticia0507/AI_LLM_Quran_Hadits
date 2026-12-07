@@ -12,6 +12,7 @@ import {
   Copy,
   Pause,
   Search,
+  Share2,
   Volume2,
   WifiOff
 } from "lucide-react";
@@ -343,6 +344,7 @@ type VerseToolbarProps = {
   readonly onAutoPlayToggle: () => void;
   readonly onTafsirToggle: () => void;
   readonly onCopy: () => void;
+  readonly onShare: () => void;
   readonly onBookmarkToggle: () => void;
 };
 
@@ -363,6 +365,7 @@ function VerseToolbar({
   onAutoPlayToggle,
   onTafsirToggle,
   onCopy,
+  onShare,
   onBookmarkToggle,
 }: VerseToolbarProps) {
   return (
@@ -447,6 +450,10 @@ function VerseToolbar({
 
         <button onClick={onCopy} className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 border border-slate-200 dark:border-slate-700 transition-all cursor-pointer" title={isEn ? "Copy Verse" : "Salin Ayat"}>
           {copied ? <Check className="w-4 h-4 text-emerald-500" /> : <Copy className="w-4 h-4" />}
+        </button>
+
+        <button onClick={onShare} className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 border border-slate-200 dark:border-slate-700 transition-all cursor-pointer" title={isEn ? "Share Verse" : "Bagikan Ayat"}>
+          <Share2 className="w-4 h-4" />
         </button>
 
         <button onClick={onBookmarkToggle} className={`p-2.5 rounded-xl border transition-all cursor-pointer ${isBookmarked ? "bg-amber-500 text-white border-amber-600 shadow-md shadow-amber-500/20" : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:text-amber-500"}`} title={isEn ? "Save Bookmark" : "Simpan Bookmark"}>
@@ -875,6 +882,29 @@ export default function QuranPage() {
     setTimeout(() => setCopied(false), 2000);
   };
 
+  const shareVerse = async () => {
+    if (!result) return;
+    const title = `${result.surah} (${result.nomor_surah}:${result.nomor_ayat})`;
+    const text = `${title}\n\n${result.teks_arab}\n\n${isEn ? "Translation" : "Terjemahan"}: ${result.terjemahan}`;
+    const url = `${window.location.origin}/quran?surah=${result.nomor_surah}&ayat=${result.nomor_ayat}`;
+
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, text, url });
+        return;
+      } catch (error) {
+        if (error instanceof Error && error.name === "AbortError") return;
+      }
+    }
+
+    try {
+      await navigator.clipboard.writeText(`${text}\n\n${url}`);
+      await Swal.fire({ toast: true, position: "top-end", icon: "success", title: isEn ? "Verse and link copied" : "Ayat dan tautan disalin", showConfirmButton: false, timer: 1800 });
+    } catch {
+      await Swal.fire({ icon: "error", title: isEn ? "Unable to share" : "Gagal membagikan", text: isEn ? "Your browser could not open sharing or copy the link." : "Browser tidak dapat membuka menu berbagi atau menyalin tautan." });
+    }
+  };
+
   const toggleBookmark = () => {
     if (!result) return;
     const bookmarkKey = `${result.nomor_surah}:${result.nomor_ayat}`;
@@ -1189,6 +1219,7 @@ export default function QuranPage() {
             onAutoPlayToggle={toggleAutoPlay}
             onTafsirToggle={toggleTafsir}
             onCopy={copyVerse}
+            onShare={shareVerse}
             onBookmarkToggle={toggleBookmark}
           />
 
