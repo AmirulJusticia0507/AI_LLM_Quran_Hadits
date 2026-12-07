@@ -15,7 +15,9 @@ import {
   ArrowRight, 
   GitBranch, 
   Link2, 
-  MessageCircle 
+  MessageCircle,
+  Copy,
+  Check
 } from "lucide-react";
 
 interface Feature {
@@ -100,6 +102,12 @@ const CREATOR_INFO = {
   whatsapp: "https://wa.me/6282134402383",
 };
 
+const DONATION_INFO = {
+  bank: "Bank Jago",
+  accountName: "Amirul Putra Justicia",
+  accountNumber: "4889506089246742",
+};
+
 const AI_MODELS = [
   { 
     name: "GPT-5.6 Luna", 
@@ -140,6 +148,7 @@ const AI_MODELS = [
 
 export default function AboutPage() {
   const [activeTab, setActiveTab] = useState<"features" | "tech" | "ai" | "creator">("features");
+  const [accountCopied, setAccountCopied] = useState(false);
   const { language, t } = useLanguage();
 
   const isEn = language === "en";
@@ -348,6 +357,34 @@ export default function AboutPage() {
                 <span>WhatsApp</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </a>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200/70 dark:border-emerald-800/60">
+              <h3 className="font-bold text-slate-900 dark:text-slate-100">{isEn ? "Support Development" : "Dukung Pengembangan"}</h3>
+              <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                {isEn ? "Your support helps keep this project growing." : "Dukunganmu membantu pengembangan Al-Hikmah AI terus berjalan."}
+              </p>
+              <div className="mt-4 grid gap-1 text-sm">
+                <span className="text-slate-500 dark:text-slate-400">{isEn ? "Bank" : "Bank"}</span>
+                <strong className="text-slate-900 dark:text-slate-100">{DONATION_INFO.bank}</strong>
+                <span className="mt-2 text-slate-500 dark:text-slate-400">{isEn ? "Account name" : "Atas nama"}</span>
+                <strong className="text-slate-900 dark:text-slate-100">{DONATION_INFO.accountName}</strong>
+                <span className="mt-2 text-slate-500 dark:text-slate-400">{isEn ? "Account number" : "Nomor rekening"}</span>
+                <div className="flex flex-wrap items-center gap-3">
+                  <strong className="font-mono text-lg tracking-wide text-slate-900 dark:text-slate-100">{DONATION_INFO.accountNumber}</strong>
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      await navigator.clipboard.writeText(DONATION_INFO.accountNumber);
+                      setAccountCopied(true);
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-300 dark:border-emerald-700 px-3 py-1.5 text-xs font-semibold text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
+                  >
+                    {accountCopied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
+                    {accountCopied ? (isEn ? "Copied" : "Tersalin") : (isEn ? "Copy number" : "Salin nomor")}
+                  </button>
+                </div>
+              </div>
             </div>
 
             <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
