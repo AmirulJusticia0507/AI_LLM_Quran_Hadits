@@ -20,6 +20,7 @@ import { useEffect, useRef, useState } from "react";
 import Swal from "sweetalert2";
 import { useOnlineStatus } from "@/hooks/use-online-status";
 import { useLanguage } from "@/context/LanguageContext";
+import ReadingReminder from "@/components/ReadingReminder";
 import { loadQuranSurah, prepareOfflineQuran } from "@/lib/quran-offline-data";
 import {
   cacheAsbabunNuzul,
@@ -983,6 +984,7 @@ export default function QuranPage() {
 
   return (
     <div className="max-w-4xl mx-auto space-y-8">
+      <ReadingReminder />
       {/* Header Banner */}
       <div className="relative overflow-hidden rounded-3xl bg-linear-to-r from-emerald-800 via-teal-800 to-emerald-900 text-white p-6 md:p-8 shadow-xl shadow-emerald-900/10">
         <div className="absolute top-0 right-0 -mr-12 -mt-12 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
