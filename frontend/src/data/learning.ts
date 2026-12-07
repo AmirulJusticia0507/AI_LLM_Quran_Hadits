@@ -7927,7 +7927,7 @@ export const courseLinks = [
   { href: '/medis', title: medis.title, description: medis.description },
   { href: '/sirah', title: sirah.title, description: sirah.description },
   { href: '/tajweed', title: 'Ilmu Tajwid & Makhraj Huruf', description: '20 kaidah bacaan, 17 makhraj dalam 5 wilayah, serta latihan artikulasi huruf.' },
-  { href: '/iqro', title: 'Praktek Baca Iqro 1–6', description: 'Latihan membaca bertahap dari Iqro 1 hingga Iqro 6 dengan audio pelafalan dan uji suara.' },
+  { href: '/iqro', title: 'Praktik Baca Iqro 1–6', description: 'Latihan membaca bertahap dari Iqro 1 hingga Iqro 6 dengan audio pelafalan dan uji suara.' },
   { href: '/balaghoh', title: balaghoh.title, description: balaghoh.description },
   { href: '/alam-ghaib', title: alamGhaib.title, description: alamGhaib.description },
   { href: '/adab-ikhtilaf', title: adabIkhtilaf.title, description: adabIkhtilaf.description },

@@ -492,7 +492,7 @@ export const IQRO_VOLUMES: IqroVolume[] = [
       },
       {
         id: "iqro6-4",
-        title: "Pelajaran 4: Praktek Baca Ayat Al-Qur'an (Tartil)",
+        title: "Pelajaran 4: Praktik Baca Ayat Al-Qur'an (Tartil)",
         titleEn: "Lesson 4: Full Qur'an Verse Practice",
         tip: "Gabungkan seluruh kaidah mad, ghunnah, qalqalah, dan waqaf dengan tenang dan tartil.",
         tipEn: "Combine mad, ghunnah, qalqalah, and waqaf rules calmly and fluently.",

@@ -490,7 +490,7 @@ export default function HijaiyahPage() {
         >
           <div>
             <h4 className="font-bold text-slate-900 dark:text-slate-100 group-hover:text-emerald-600 transition-colors">
-              {isEn ? "Practice Reading Iqro 1–6 →" : "Praktek Baca Iqro 1–6 →"}
+              {isEn ? "Practice Reading Iqro 1–6 →" : "Praktik Baca Iqro 1–6 →"}
             </h4>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
               {isEn ? "Step-by-step reading practice with audio & mic" : "Latihan baca bertahap dengan audio & uji suara"}

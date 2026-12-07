@@ -324,7 +324,7 @@ export default function IqroPage() {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-700/60 text-xs font-semibold tracking-wider text-emerald-200">
             <BookOpen className="w-3.5 h-3.5 text-emerald-300" />
-            <span>{isEn ? "IQRO 1–6 PRACTICE" : "PRAKTEK BACA IQRO 1–6"}</span>
+            <span>{isEn ? "IQRO 1–6 PRACTICE" : "Praktik BACA IQRO 1–6"}</span>
           </div>
           <div className="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-emerald-100">
             {isEn
@@ -336,7 +336,7 @@ export default function IqroPage() {
         <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
           {isEn
             ? "Interactive Iqro 1–6 Reading Practice"
-            : "Praktek Baca Iqro 1 sampai 6 Interaktif"}
+            : "Praktik Baca Iqro 1 sampai 6 Interaktif"}
         </h1>
         <p className="text-emerald-100 text-sm sm:text-base leading-relaxed max-w-3xl">
           {isEn
@@ -633,7 +633,7 @@ export default function IqroPage() {
                     ) : (
                       <>
                         <Mic className="w-3.5 h-3.5" />
-                        <span>{isEn ? "Practice" : "Praktek"}</span>
+                        <span>{isEn ? "Practice" : "Praktik"}</span>
                       </>
                     )}
                   </button>
