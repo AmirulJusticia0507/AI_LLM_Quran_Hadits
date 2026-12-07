@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { 
   Sparkles, 
@@ -147,17 +147,17 @@ const AI_MODELS = [
 ];
 
 export default function AboutPage() {
-  const [activeTab, setActiveTab] = useState<"features" | "tech" | "ai" | "creator">("features");
+  const [activeTab, setActiveTab] = useState<"features" | "tech" | "ai" | "creator">(() =>
+    typeof window !== "undefined" && new URLSearchParams(window.location.search).get("tab") === "creator"
+      ? "creator"
+      : "features"
+  );
   const [accountCopied, setAccountCopied] = useState(false);
   const { language, t } = useLanguage();
 
   const isEn = language === "en";
 
-  useEffect(() => {
-    if (new URLSearchParams(window.location.search).get("tab") === "creator") {
-      setActiveTab("creator");
-    }
-  }, []);
+
 
   const tabs = [
     { id: "features", label: t("about.tabs.features"), icon: Sparkles },
