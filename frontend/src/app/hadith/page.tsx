@@ -14,8 +14,32 @@ import {
   BookmarkCheck, 
   Shuffle,
   ChevronLeft,
-  ChevronRight
+  ChevronRight,
+  BookOpen
 } from "lucide-react";
+
+function splitHadithTranslation(text: string): {
+  matan: string;
+  explanation: string | null;
+} {
+  const match = text.match(/\s*\bKeterangan\s*:\s*/i);
+  if (!match || match.index === undefined) {
+    return { matan: text.trim(), explanation: null };
+  }
+  const matan = text.slice(0, match.index).trim();
+  const explanation = text.slice(match.index + match[0].length).trim();
+  if (!matan || !explanation) {
+    return { matan: text.trim(), explanation: null };
+  }
+  return { matan, explanation };
+}
+
+function splitParagraphs(text: string): string[] {
+  return text
+    .split(/(?:\s*\u00a0\s*|\n{2,})/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+}
 
 interface HadithResult {
   status: string;
@@ -662,23 +686,56 @@ export default function HadithPage() {
             </p>
           </div>
 
-          {/* Translation */}
-          <div className="space-y-2">
-            <span className="text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider block">
-              {isEn ? "Indonesian Translation:" : "Terjemahan Bahasa Indonesia:"}
-            </span>
-            {result.terjemahan ? (
-              <p className="text-sm md:text-base text-slate-800 dark:text-slate-200 leading-relaxed font-normal bg-white dark:bg-slate-800/90 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 shadow-sm">
-                {result.terjemahan}
-              </p>
-            ) : (
-              <p className="text-sm text-slate-500 dark:text-slate-400 italic">
-                {isEn
-                  ? "Translation not available from source for this narration."
-                  : "Terjemahan tidak tersedia pada sumber untuk riwayat ini."}
-              </p>
-            )}
-          </div>
+          {/* Translation & Explanation */}
+          {(() => {
+            if (!result.terjemahan) {
+              return (
+                <div className="space-y-2">
+                  <span className="text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider block">
+                    {isEn ? "Indonesian Translation:" : "Terjemahan Bahasa Indonesia:"}
+                  </span>
+                  <p className="text-sm text-slate-500 dark:text-slate-400 italic">
+                    {isEn
+                      ? "Translation not available from source for this narration."
+                      : "Terjemahan tidak tersedia pada sumber untuk riwayat ini."}
+                  </p>
+                </div>
+              );
+            }
+
+            const { matan, explanation } = splitHadithTranslation(result.terjemahan);
+            const matanParagraphs = splitParagraphs(matan);
+            const explanationParagraphs = explanation ? splitParagraphs(explanation) : [];
+
+            return (
+              <div className="space-y-4">
+                <div className="space-y-2">
+                  <span className="text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider block">
+                    {isEn ? "Indonesian Translation:" : "Terjemahan Hadits:"}
+                  </span>
+                  <div className="text-sm md:text-base text-slate-800 dark:text-slate-200 leading-relaxed font-normal bg-white dark:bg-slate-800/90 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 shadow-sm space-y-3">
+                    {matanParagraphs.map((para, idx) => (
+                      <p key={idx}>{para}</p>
+                    ))}
+                  </div>
+                </div>
+
+                {explanationParagraphs.length > 0 && (
+                  <div className="space-y-2">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 dark:text-emerald-300 uppercase tracking-wider">
+                      <BookOpen className="w-3.5 h-3.5" />
+                      {isEn ? "Explanation:" : "Penjelasan / Keterangan:"}
+                    </span>
+                    <div className="text-sm md:text-base text-slate-700 dark:text-slate-300 leading-relaxed font-normal bg-emerald-50/50 dark:bg-emerald-950/25 p-5 rounded-2xl border border-emerald-200/80 dark:border-emerald-800/60 shadow-sm space-y-3">
+                      {explanationParagraphs.map((para, idx) => (
+                        <p key={idx}>{para}</p>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            );
+          })()}
 
           {/* Prev/Next Navigation */}
           <div className="flex items-center justify-between pt-4 border-t border-slate-200/80 dark:border-slate-800/80">
