@@ -22,6 +22,8 @@ _INDO_NUMBER_RE = re.compile(
 )
 _ARAB_NUMBER_RE = re.compile(r"(?:^|\n)\s*(\d{1,5})\s*-\s+")
 _ARAB_CHAPTER_RE = re.compile(r"\d+\s*-\s*(باب|كتاب|كتَاب)[^\n\r<]*")
+_SAW_ATTACHED_RE = re.compile(r"([a-zA-Z])([sS]\.[aA]\.[wW]\.?)")
+_SAW_RE = re.compile(r"(?<![a-zA-Z'])(?:[sS]\.[aA]\.[wW]\.?|\bsaw\.?)(?![a-zA-Z'])")
 
 
 def _find_statement_end(sql: str, start: int) -> int:
@@ -140,6 +142,8 @@ def _strip_html(text: str) -> str:
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n\s+", "\n", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
+    text = _SAW_ATTACHED_RE.sub(r"\1 SAW", text)
+    text = _SAW_RE.sub("SAW", text)
     return text.strip()
 
 

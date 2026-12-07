@@ -8,9 +8,14 @@ files = [f for f in files if not os.path.basename(f).startswith('index')]
 
 hadith_dict = {}
 
+_SAW_ATTACHED_RE = re.compile(r"([a-zA-Z])([sS]\.[aA]\.[wW]\.?)")
+_SAW_RE = re.compile(r"(?<![a-zA-Z'])(?:[sS]\.[aA]\.[wW]\.?|\bsaw\.?)(?![a-zA-Z'])")
+
 def clean_text(s: str) -> str:
     s = re.sub(r'[\r\n\t]+', ' ', s)
     s = re.sub(r'\s{2,}', ' ', s)
+    s = _SAW_ATTACHED_RE.sub(r'\1 SAW', s)
+    s = _SAW_RE.sub('SAW', s)
     return s.strip()
 
 for fpath in files:
