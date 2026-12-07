@@ -12,6 +12,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.ArrowBack
@@ -50,9 +51,13 @@ fun HadithScreen() {
 
     val maxHadith = selectedKitab?.maxHadith ?: 7563
 
+    fun showToast(ctx: Context, msg: String) {
+        android.widget.Toast.makeText(ctx, msg, android.widget.Toast.LENGTH_SHORT).show()
+    }
+
     fun copyToClipboard(text: String, message: String) {
         val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-        clipboard.primaryClip = ClipData.newPlainText("Hadith", text)
+        clipboard.setPrimaryClip(ClipData.newPlainText("Hadith", text))
         showToast(context, message)
     }
 
@@ -69,10 +74,6 @@ ${res.terjemahan}"""
         context.startActivity(Intent.createChooser(intent, "Bagikan Hadits"))
     }
 
-    fun showToast(ctx: Context, msg: String) {
-        android.widget.Toast.makeText(ctx, msg, android.widget.Toast.LENGTH_SHORT).show()
-    }
-
     fun fetchHadith(targetNomor: Int) {
         loading = true
         error = null
@@ -81,7 +82,7 @@ ${res.terjemahan}"""
                 val res = ApiClient.api.getHadith(HadithRequest(kitab, targetNomor))
                 result = res
                 if (res.status == "error") {
-                    error = res.message
+                    error = "Hadits tidak ditemukan"
                 }
             } catch (e: Exception) {
                 error = "Error: ${e.message}"
@@ -132,8 +133,12 @@ ${res.terjemahan}"""
                         shape = RoundedCornerShape(12.dp)
                     )
                     if (selectedKitab != null) {
-                        Text("Maks: $maxHadith", fontSize = 12.sp, color = Gray500)
-                            .let { Text(text = it, modifier = Modifier.padding(start = 8.dp).align(Alignment.CenterVertically)) }
+                        Text(
+                            "Maks: $maxHadith",
+                            fontSize = 12.sp,
+                            color = Gray500,
+                            modifier = Modifier.padding(start = 8.dp).align(Alignment.CenterVertically)
+                        )
                     }
                 }
                 Spacer(modifier = Modifier.height(12.dp))
@@ -158,12 +163,12 @@ ${res.terjemahan}"""
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(12.dp),
-                colors = CardDefaults.cardColors(containerColor = Red50.copy(alpha = 0.1f))
+                colors = CardDefaults.cardColors(containerColor = Red500.copy(alpha = 0.1f))
             ) {
                 Row(modifier = Modifier.padding(12.dp)) {
-                    Icon(Icons.Default.Error, "Error", tint = Red500)
+                    Icon(Icons.Default.Warning, "Error", tint = Red500)
                     Spacer(modifier = Modifier.width(8.dp))
-                    Text(err, color = Red700, fontSize = 13.sp)
+                    Text(err, color = Red500, fontSize = 13.sp)
                 }
             }
             Spacer(modifier = Modifier.height(16.dp))
@@ -188,7 +193,7 @@ ${res.terjemahan}"""
                             }
                         },
                         enabled = res.nomor > 1 && !loading,
-                        colors = ButtonDefaults.tonalButtonColors(containerColor = Green100, contentColor = Green800)
+                        colors = ButtonDefaults.filledTonalButtonColors(containerColor = Green100, contentColor = Green800)
                     ) {
                         Row { Icon(Icons.Default.ArrowBack, ""); Spacer(Modifier.width(4.dp)); Text("Sebelumnya") }
                     }
@@ -201,7 +206,7 @@ ${res.terjemahan}"""
                             }
                         },
                         enabled = res.nomor < maxHadith && !loading,
-                        colors = ButtonDefaults.tonalButtonColors(containerColor = Green100, contentColor = Green800)
+                        colors = ButtonDefaults.filledTonalButtonColors(containerColor = Green100, contentColor = Green800)
                     ) {
                         Row { Text("Selanjutnya"); Spacer(Modifier.width(4.dp)); Icon(Icons.Default.ArrowForward, "") }
                     }

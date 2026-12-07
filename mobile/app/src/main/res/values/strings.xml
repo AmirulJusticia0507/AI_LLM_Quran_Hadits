@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Islamic AI</string>
+    <string name="tile_adhan_label">Alarm Adzan</string>
+    <string name="widget_name">Jadwal Sholat &amp; Ayat</string>
+    <string name="shortcut_prayer_short">Sholat</string>
+    <string name="shortcut_prayer_long">Jadwal Sholat &amp; Adzan</string>
+    <string name="shortcut_quran_short">Al-Qur\'an</string>
+    <string name="shortcut_quran_long">Baca Al-Qur\'an</string>
+    <string name="shortcut_hadith_short">Hadits</string>
+    <string name="shortcut_hadith_long">Cari Hadits</string>
+    <string name="shortcut_chat_short">Chat AI</string>
+    <string name="shortcut_chat_long">Tanya AI Islami</string>
 </resources>
