@@ -41,6 +41,52 @@ function splitParagraphs(text: string): string[] {
     .map((p) => p.trim())
     .filter(Boolean);
 }
+function firstCompleteSentence(text: string): string | null {
+  const normalized = text.replace(/\s+/g, " ").trim();
+  const end = normalized.search(/[.!?](?:[”"']|\s|$)/);
+  if (end < 0) return null;
+  return normalized.slice(0, end + 1).trim() || null;
+}
+
+function deriveHadithHighlight(kitab: string, result: HadithResult): { excerpt: string; purpose: string } | undefined {
+  if (kitab === "arbain-nawawi") return undefined;
+  const matan = result.terjemahan.split(/\s*\bKeterangan\s*:\s*/i, 1)[0]?.trim();
+  if (!matan) return undefined;
+  const quoted = matan.match(/[“"]\s*([^“”"]{24,}?)\s*[”"]/);
+  let excerpt = quoted?.[1]?.trim() || "";
+  if (!excerpt) {
+    const speeches = [...matan.matchAll(/\b(?:bersabda|menjawab|melarang|memerintahkan)\s*:?\s*/gi)];
+    for (const speech of speeches) {
+      if (speech.index === undefined) continue;
+      let response = matan.slice(speech.index + speech[0].length);
+      const nextSpeaker = response.search(/\s+(?=(?:Mereka|Orang itu|Orang-orang|Beliau|Maka beliau|Rasulullah|Nabi)\b[^.!?]{0,50}\b(?:berkata|bersabda|menjawab|bertanya))/i);
+      if (nextSpeaker > 0) response = response.slice(0, nextSpeaker).trim();
+      const sourceStart = response.search(/\s+(?:Diriwayatkan|Riwayat|HR\.|Muttafaq|Dikeluarkan|Hadits dikeluarkan|Menurut Imam|Derajat Hadits)\b/i);
+      if (sourceStart > 0) response = response.slice(0, sourceStart).trim();
+      const candidate = firstCompleteSentence(response) || (response.length <= 420 ? response : "");
+      if (candidate.length >= 24) { excerpt = candidate; break; }
+    }
+  }
+  if (!excerpt) {
+    const colon = matan.indexOf(":");
+    let passage = colon > 0 && colon < 260 ? matan.slice(colon + 1).trim() : matan;
+    const sourceStart = passage.search(/\s+(?:Diriwayatkan|Riwayat|HR\.|Muttafaq|Dikeluarkan|Hadits dikeluarkan|Menurut Imam|Derajat Hadits)\b/i);
+    if (sourceStart > 0) passage = passage.slice(0, sourceStart).trim();
+    excerpt = firstCompleteSentence(passage) || (passage.length <= 420 ? passage : "");
+  }
+  if (excerpt.length > 420) {
+    const sentence = firstCompleteSentence(excerpt);
+    if (sentence) excerpt = sentence;
+    else { const comma = excerpt.indexOf(","); excerpt = comma > 30 && comma <= 420 ? excerpt.slice(0, comma).trim() : ""; }
+  }
+  if (!excerpt || !matan.includes(excerpt)) return undefined;
+  const chapter = result.bab?.trim() || "";
+  const topic = chapter.length <= 180 && !/^(?:Dari |Anas |Abu |Aisyah )/i.test(chapter) ? chapter : "";
+  const purpose = topic
+    ? `Bab "${topic}" memberi konteks tema riwayat ini. Petikan yang digarisbawahi diambil dari matan; baca bersama seluruh riwayat dan keterangannya.`
+    : "Petikan yang digarisbawahi diambil dari matan sebagai pokok riwayat. Baca bersama teks lengkap dan konteksnya; catatan ini bukan penetapan hukum.";
+  return { excerpt, purpose };
+}
 
 interface HadithResult {
   status: string;
@@ -707,7 +753,8 @@ export default function HadithPage() {
             const { matan, explanation } = splitHadithTranslation(result.terjemahan);
             const matanParagraphs = splitParagraphs(matan);
             const explanationParagraphs = explanation ? splitParagraphs(explanation) : [];
-            const highlight = kitab === "arbain-nawawi" ? arbainHighlights[result.nomor] : undefined;
+            const curatedHighlight = kitab === "arbain-nawawi" ? arbainHighlights[result.nomor] : undefined;
+            const highlight = curatedHighlight || deriveHadithHighlight(kitab, result);
 
             return (
               <div className="space-y-4">
@@ -743,7 +790,9 @@ export default function HadithPage() {
                           {hasHighlight && highlight && (
                             <aside className="mt-3 rounded-xl border border-amber-200 dark:border-amber-800/70 bg-amber-50/80 dark:bg-amber-950/30 p-3 text-sm">
                               <p className="font-bold text-amber-900 dark:text-amber-200">
-                                {isEn ? "Why this passage matters" : "Pesan bagian ini"}
+                                {curatedHighlight
+                                  ? isEn ? "Why this passage matters" : "Pesan bagian ini"
+                                  : isEn ? "Chapter context" : "Konteks bab"}
                               </p>
                               <p className="mt-1 text-amber-900/90 dark:text-amber-100/90">{highlight.purpose}</p>
                             </aside>
