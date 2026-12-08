@@ -9185,6 +9185,198 @@ export const etikaJurnalistikRiset: Course = {
   ]
 };
 
+export const adabTakziahZiarah: Course = {
+  id: 'adab-takziah-ziarah',
+  title: 'Mendampingi Sakaratul Maut, Adab Takziah, & Ziarah Kubur',
+  description: 'Tuntunan mentalqin kalimat tauhid saat sakaratul maut, etika bertakziah dan meringankan beban keluarga duka, larangan meratap, serta adab ziarah kubur sesuai sunnah.',
+  note: 'Mengingat kematian dan menziarahi kubur melembutkan hati serta mengingatkan manusia akan akhirat tanpa melakukan hal yang menyelisihi tauhid (HR. Muslim no. 977).',
+  lessons: [
+    {
+      id: 'mendampingi-sakaratul-maut-talqin',
+      title: 'Mendampingi Sakaratul Maut & Menuntun Kalimat Tauhid (Talqin)',
+      category: 'Sakaratul Maut',
+      summary: 'Keluarga mendampingi orang yang mendekati ajal dengan ketenangan, doa kebaikan, dan tuntunan lembut kalimat "La ilaha illallah".',
+      points: [
+        'Menuntun dengan Lembut (HR. Muslim no. 916): "Talqinkanlah (tuntunlah) orang yang akan meninggal di antara kalian dengan ucapan La ilaha illallah"—ucapkan di dekatnya dengan pelan, jangan memaksa atau membentak saat ia lemah.',
+        'Menjaga Ucapan Baik di Sisi Orang Sakit Berat (HR. Muslim no. 919): Malaikat mengamini apa yang diucapkan keluarga di sisi orang yang sedang sekarat.',
+        'Menutup Mata & Mendoakan Saat Wafat (HR. Muslim no. 920): Ketika ruh telah berpisah, pejamkan kedua matanya dengan lembut dan doakan ampunan baginya.'
+      ],
+      practice: 'Pelajari cara menuntun talqin dengan lembut agar siap mendampingi orang tua atau kerabat di saat-saat paling kritis.',
+      source: { label: 'Sahih Muslim no. 916 (Talqin La ilaha illallah)', href: 'https://sunnah.com/muslim:916' }
+    },
+    {
+      id: 'adab-takziah-larangan-meratap',
+      title: 'Adab Takziah, Meringankan Keluarga Duka, & Larangan Meratap',
+      category: 'Adab Takziah',
+      summary: 'Takziah bertujuan menghibur hati keluarga yang berduka, mendoakan jenazah, serta membantu menyiapkan makanan bagi mereka.',
+      points: [
+        'Boleh Menangis, Dilarang Meratap (Niyahah) (HR. Bukhari no. 1304): Air mata kesedihan adalah bentuk kasih sayang yang wajar, sedangkan berteriak histeris, merobek pakaian, atau menyalahkan takdir diharamkan.',
+        'Membuatkan Makanan untuk Keluarga Duka (HR. Abu Dawud no. 3132): Nabi ﷺ menyuruh kerabat dan tetangga menyiapkan makanan bagi keluarga Ja\'far RA karena mereka sedang dilanda duka, bukan sebaliknya merepotkan keluarga mayit.',
+        'Ucapan Takziah Sunnah (HR. Bukhari no. 1284): "Inna lillahi ma akhadza, wa lahu ma a\'tha, wa kullu syai\'in \'indahu bi ajalin musamma, faltashbir waltahtasib."'
+      ],
+      practice: 'Saat bertakziah, bawakan bantuan makanan atau kebutuhan praktis tanpa membebani tuan rumah untuk menjamu.',
+      source: hadith(1284)
+    },
+    {
+      id: 'adab-ziarah-kubur-sunnah',
+      title: 'Adab Ziarah Kubur Sesuai Sunnah & Doa Ahli Kubur',
+      category: 'Ziarah Kubur',
+      summary: 'Ziarah kubur disyariatkan untuk mendoakan ahli kubur dan melembutkan hati, sambil menjaga adab tidak duduk di atas makam dan tidak meminta kepada penghuni kubur.',
+      points: [
+        'Hikmah Ziarah Kubur (HR. Muslim no. 977): Nabi ﷺ bersabda, "Berziarah kuburlah kalian, karena sesungguhnya ia mengingatkan kepada kematian."',
+        'Salam & Doa Saat Masuk Pemakaman (HR. Muslim no. 975): "Assalamu\'alaikum ahlad-diyari minal mu\'minin wal muslimin, wa inna insya Allahu bikum lahiqun, nas\'alullaha lana wa lakumul \'afiyah."',
+        'Adab di Area Pemakaman: Tidak menginjak atau duduk di atas kuburan (HR. Muslim no. 972), berdoa menghadap Allah untuk memohonkan ampunan bagi jenazah, dan tidak meminta hajat dunia kepada ahli kubur.'
+      ],
+      practice: 'Hafalkan doa masuk pemakaman dan jaga langkah agar tidak menginjak nisan atau gundukan makam saat berziarah.',
+      source: { label: 'Sahih Muslim no. 977 (Hikmah Ziarah Kubur)', href: 'https://sunnah.com/muslim:977' }
+    }
+  ]
+};
+
+export const fiqhYatimAdopsi: Course = {
+  id: 'fiqh-yatim-adopsi',
+  title: 'Fiqih Anak Yatim, Kafalah (Pengasuhan), & Adopsi dalam Islam',
+  description: 'Keutamaan menyantuni anak yatim, hukum kafalah vs adopsi yang menghilangkan nasab, batas mahram anak angkat, serta larangan memakan harta anak yatim.',
+  note: 'Islam sangat menganjurkan pengasuhan anak yatim dan anak terlantar (kafalah), namun melarang memutus nasab kandung anak tersebut (QS. Al-Ahzab: 4–5).',
+  lessons: [
+    {
+      id: 'kemuliaan-menyantuni-anak-yatim',
+      title: 'Keutamaan Mengasuh Anak Yatim & Larangan Memakan Hartanya',
+      category: 'Hak Anak Yatim',
+      summary: 'Pengasuh anak yatim dijanjikan kedekatan dengan Nabi ﷺ di surga, sementara menyalahgunakan harta anak yatim termasuk dosa besar yang membinasakan.',
+      points: [
+        'Kedekatan di Surga (HR. Bukhari no. 5304): Nabi ﷺ mengisyaratkan jari telunjuk dan jari tengahnya seraya bersabda bahwa penanggung anak yatim akan berdekatan dengannya di surga.',
+        'Siapa Anak Yatim? Anak yang belum baligh dan ayahnya telah wafat; setelah mencapai usia baligh dan dewasa, status yatimnya selesai secara hukum fiqih meski tetap dianjurkan dibantu hingga mandiri.',
+        'Dosa Besar Memakan Harta Yatim (QS. An-Nisa: 10): Wali yang mengelola harta peninggalan anak yatim wajib menjaganya secara amanah hingga anak tersebut dewasa dan cakap mengelola hartanya (QS. An-Nisa: 6).'
+      ],
+      practice: 'Sisihkan infaq rutin untuk pendidikan atau kebutuhan harian anak yatim di sekitar tempat tinggal Anda.',
+      source: hadith(5304)
+    },
+    {
+      id: 'kafalah-vs-adopsi-nasab',
+      title: 'Perbedaan Kafalah (Pengasuhan) dan Adopsi yang Mengubah Nasab',
+      category: 'Hukum Pengasuhan',
+      summary: 'Islam memuliakan pengangkatan anak sebagai bentuk kasih sayang dan perlindungan (kafalah), selama tetap menisbatkan nama anak kepada ayah kandungnya.',
+      points: [
+        'Kewajiban Menjaga Nasab (QS. Al-Ahzab: 5): "Panggilah mereka dengan nama bapak-bapak mereka"—diharamkan menghapus nama ayah kandung di akta atau menasabkan anak angkat seolah-olah anak biologis.',
+        'Transparansi Sejak Dini: Beri tahu anak angkat tentang asal-usulnya dengan bahasa penuh kasih sayang agar tidak menimbulkan guncangan identitas atau kekeliruan hukum waris dan perwalian nikah di masa depan.',
+        'Jika Tidak Diketahui Ayah Kandungnya: Al-Qur\'an membimbing agar mereka dipanggil sebagai saudara seagama dan maula (sahabat/keluarga asuh).'
+      ],
+      practice: 'Pastikan proses pengasuhan anak angkat mematuhi pencatatan asal-usul yang jujur sesuai hukum Islam dan administrasi negara.',
+      source: quran('33/5')
+    },
+    {
+      id: 'mahram-waris-wasiat-anak-angkat',
+      title: 'Batas Mahram, Perwalian Nikah, & Wasiat untuk Anak Angkat',
+      category: 'Rincian Hukum',
+      summary: 'Karena anak angkat bukan mahram secara otomatis setelah baligh, perlu pemahaman batas aurat, opsi penyusuan (radha\'ah) saat bayi, dan mekanisme hibah/wasiat.',
+      points: [
+        'Batas Mahram Setelah Baligh: Anak angkat tetap berstatus non-mahram terhadap orang tua angkat lawan jenis setelah baligh, kecuali jika disusui oleh ibu angkat minimal 5 kali susuan mengenyangkan saat usia di bawah 2 tahun (HR. Muslim no. 1452).',
+        'Perwalian Nikah Anak Angkat Perempuan: Wali nikahnya tetap ayah kandung (atau wali hakim jika tidak ada/tidak diketahui), bukan ayah angkat.',
+        'Hak Harta Melalui Hibah atau Wasiat: Anak angkat tidak mendapat bagian waris otomatis, namun orang tua angkat sangat dianjurkan memberinya hibah saat hidup atau wasiat wajibah maksimal 1/3 harta.'
+      ],
+      practice: 'Konsultasikan pembagian hibah atau wasiat untuk anak asuh dengan ustadz atau ahli faraidh agar terhindar dari sengketa.',
+      source: quran('4/8')
+    }
+  ]
+};
+
+export const fiqhKelautanNelayan: Course = {
+  id: 'fiqh-kelautan-nelayan',
+  title: 'Fiqih Kelautan, Nelayan, & Ibadah di Kapal Laut',
+  description: 'Kesucian air laut, kehalalan seluruh hewan laut, tata cara shalat dan arah kiblat di atas kapal yang berlayar, serta etika menjaga ekosistem samudera.',
+  note: 'Lautan adalah salah satu tanda kebesaran Allah yang halal air dan hewannya (HR. Abu Dawud no. 83) serta menjadi sumber rezeki bagi nelayan dan pelaut.',
+  lessons: [
+    {
+      id: 'kesucian-air-laut-hewan-laut',
+      title: 'Kesucian Air Laut & Kehalalan Hewan Laut Tanpa Sembelihan',
+      category: 'Fiqih Laut',
+      summary: 'Air laut suci mensucikan untuk wudhu dan mandi wajib, serta bangkai hewan laut halal dikonsumsi tanpa proses penyembelihan.',
+      points: [
+        'Air Laut Suci & Bangkainya Halal (HR. Abu Dawud no. 83): Ketika para sahabat bertanya tentang berwudhu dengan air laut saat berlayar, Nabi ﷺ bersabda bahwa airnya suci mensucikan dan bangkainya halal.',
+        'Hewan Laut Tidak Perlu Disembelih: Ikan, udang, cumi, kepiting laut (yang hidup murni di air), dan paus halal dimakan meski mati setelah ditangkap, selama tidak beracun atau membahayakan kesehatan.',
+        'Hewan Dua Alam (Amfibi): Dalam mazhab Syafi\'i, hewan yang hidup di darat dan air sekaligus seperti katak dan buaya tidak halal dikonsumsi.'
+      ],
+      practice: 'Manfaatkan kemudahan bersuci dengan air laut saat berada di pesisir atau di kapal tanpa ragu terhadap sahnya wudhu.',
+      source: { label: 'Sunan Abi Dawud no. 83 (Air Laut Suci & Bangkainya Halal)', href: 'https://sunnah.com/abudawud:83' }
+    },
+    {
+      id: 'shalat-kiblat-di-atas-kapal',
+      title: 'Shalat Wajib & Menentukan Arah Kiblat di Atas Kapal Berlayar',
+      category: 'Ibadah Pelaut',
+      summary: 'Pelaut dan penumpang kapal tetap mendirikan shalat berdiri jika mampu, menghadap kiblat saat takbiratul ihram, dan boleh menjama\'/qashar bila memenuhi syarat safar.',
+      points: [
+        'Menghadap Kiblat Saat Kapal Berubah Arah: Pelaut menghadap arah kiblat berdasarkan kompas saat memulai shalat; jika di tengah shalat kapal berbelok dan memungkinkan memutar badan ke kiblat, ia memutar tubuhnya, namun jika tidak mampu maka tetap melanjutkan shalat.',
+        'Shalat Berdiri vs Duduk di Gelombang Tinggi: Shalat fardhu tetap dikerjakan berdiri; jika ombak besar membuat tidak mampu berdiri dengan aman, boleh shalat sambil duduk.',
+        'Rukhsah Safar Pelaut: Pelayaran yang menempuh jarak safar (sekitar ≥ 81–88 km) membolehkan qashar dan jama\' selama masih berstatus musafir.'
+      ],
+      practice: 'Gunakan aplikasi kompas kiblat offline saat berlayar dan jaga waktu shalat dengan jadwal koordinat laut terkini.',
+      source: hadith(1117)
+    },
+    {
+      id: 'etika-nelayan-konservasi-samudera',
+      title: 'Amanah Nelayan, Rezeki Halal, & Menjaga Ekosistem Laut',
+      category: 'Ekologi Laut',
+      summary: 'Mencari rezeki di laut harus bebas dari pengeboman ikan, racun terumbu karang, dan pencemaran limbah yang merusak kehidupan laut.',
+      points: [
+        'Larangan Merusak Bumi & Lautan (QS. Ar-Rum: 41): Menggunakan bom ikan, potasium, atau pukat harimau yang merusak terumbu karang termasuk fasad (kerusakan) yang merugikan generasi nelayan berikutnya.',
+        'Menghindari Pembuangan Limbah ke Laut: Tidak membuang sampah plastik, oli, atau limbah kapal sembarangan ke samudera.',
+        'Tawakal & Doa Keselamatan Pelaut: Memulai pelayaran dengan membaca basmalah dan doa naik kendaraan (QS. Hud: 41 / QS. Az-Zukhruf: 13).'
+      ],
+      practice: 'Jangan membuang sampah ke sungai atau pantai karena seluruhnya bermuara dan merusak ekosistem laut.',
+      source: quran('30/41')
+    }
+  ]
+};
+
+export const perbandinganMazhabPraktis: Course = {
+  id: 'perbandingan-mazhab-praktis',
+  title: 'Perbandingan Praktis 4 Mazhab dalam Ibadah Harian',
+  description: 'Memahami contoh konkret perbedaan pendapat 4 mazhab (Hanafi, Maliki, Syafi\'i, Hanbali) dalam shalat dan wudhu agar luas wawasan dan saling menghormati.',
+  note: 'Perbedaan furu\' (cabang) di kalangan empat imam mazhab lahir dari kedalaman ijtihad atas dalil yang sah, bukan karena mengikuti hawa nafsu.',
+  lessons: [
+    {
+      id: 'perbedaan-wudhu-empat-mazhab',
+      title: 'Perbedaan Praktis Wudhu: Usap Kepala & Sentuhan Lawan Jenis',
+      category: 'Perbandingan Thaharah',
+      summary: 'Memahami mengapa ada Muslim yang mengusap seluruh kepala atau sebagian saja, dan mengapa sentuhan kulit membatalkan wudhu dalam satu mazhab tetapi tidak di mazhab lain.',
+      points: [
+        'Mengusap Kepala (QS. Al-Maidah: 6): Mazhab Syafi\'i membolehkan mengusap sebagian kecil kepala; mazhab Hanafi mensyaratkan minimal seperempat kepala; mazhab Maliki dan Hanbali mewajibkan mengusap seluruh kepala.',
+        'Menyentuh Kulit Lawan Jenis Non-Mahram: Mazhab Syafi\'i menilai sentuhan kulit langsung membatalkan wudhu (berdasarkan makna zahir "lamastumun-nisa"); mazhab Hanafi tidak membatalkan; mazhab Maliki dan Hanbali membatalkan hanya jika disertai syahwat.',
+        'Sikap Praktis Saat Umrah/Haji: Memahami variasi ini membantu jamaah tidak panik atau saling menyalahkan di masjid-masjid dunia.'
+      ],
+      practice: 'Ikuti satu mazhab secara konsisten dalam keseharian bersama guru, sambil menghargai saudara Muslim yang mengamalkan pendapat mazhab mu\'tabar lainnya.',
+      source: quran('5/6')
+    },
+    {
+      id: 'perbedaan-bacaan-shalat',
+      title: 'Perbedaan Praktis Shalat: Basmalah Al-Fatihah, Posisi Tangan, & Qunut',
+      category: 'Perbandingan Shalat',
+      summary: 'Mengetahui landasan hadits di balik perbedaan bacaan basmalah (jahr/sirr), posisi tangan saat berdiri, dan doa qunut pada shalat Subuh.',
+      points: [
+        'Membaca Basmalah di Awal Al-Fatihah: Mazhab Syafi\'i memandang basmalah bagian dari Al-Fatihah dan dibaca jahr saat shalat jahr; mazhab Hanbali membacanya sirr (pelan); mazhab Maliki tidak membacanya dalam shalat fardhu.',
+        'Qunut Shalat Subuh: Mazhab Syafi\'i dan Maliki (secara sirr sebelum rukuk) mensunnahkan qunut Subuh; mazhab Hanafi dan Hanbali memandang qunut hanya untuk shalat witir atau qunut nazilah saat umat ditimpa musibah besar.',
+        'Posisi Tangan Setelah Takbir: Mayoritas mazhab bersedekap di atas pusar atau dada, sementara sebagian riwayat dalam mazhab Maliki membolehkan meluruskan tangan (irsal).'
+      ],
+      practice: 'Saat menjadi makmum di masjid mana pun, ikuti gerakan imam (termasuk saat imam membaca qunut Subuh atau tidak) demi menjaga persatuan shaf.',
+      source: hadith(722)
+    },
+    {
+      id: 'adab-bermazhab-tanpa-fanatik',
+      title: 'Prinsip Bermazhab dengan Ilmiah & Tidak Fanatik Buta (Ta\'ashub)',
+      category: 'Manhaj Ikhtilaf',
+      summary: 'Kaidah "La inkara fi masa\'ilil ijtihad" melarang keras mengingkari atau membid\'ahkan pendapat yang memiliki sandaran ulama mazhab yang diakui.',
+      points: [
+        'Menghindari Talfiq yang Merusak Ibadah: Jangan mencampuradukkan keringanan berbagai mazhab dalam satu ibadah secara serampangan hingga tidak sah menurut mazhab mana pun.',
+        'Kaidah Persatuan Shaf: Masalah qunut, jumlah rakaat tarawih (8 vs 20 rakaat), atau menggerakkan jari saat tasyahud bukan ukuran iman seseorang.',
+        'Belajar dari Keteladanan Imam Syafi\'i: Ketika shalat Subuh di dekat makam Imam Abu Hanifah di Baghdad, Imam Syafi\'i tidak membaca qunut sebagai bentuk penghormatan kepada tuan rumah.'
+      ],
+      practice: 'Jadikan perbedaan praktik fiqih di masyarakat sebagai pengingat luasnya rahmat Islam, bukan bahan perdebatan di grup pesan atau masjid.',
+      source: quran('49/10')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -9311,4 +9503,8 @@ export const courseLinks = [
   { href: '/adab-bertamu-jamuan', title: adabBertamuJamuan.title, description: adabBertamuJamuan.description },
   { href: '/fiqh-pertanian-pangan', title: fiqhPertanianPangan.title, description: fiqhPertanianPangan.description },
   { href: '/etika-jurnalistik-riset', title: etikaJurnalistikRiset.title, description: etikaJurnalistikRiset.description },
+  { href: '/adab-takziah-ziarah', title: adabTakziahZiarah.title, description: adabTakziahZiarah.description },
+  { href: '/fiqh-yatim-adopsi', title: fiqhYatimAdopsi.title, description: fiqhYatimAdopsi.description },
+  { href: '/fiqh-kelautan-nelayan', title: fiqhKelautanNelayan.title, description: fiqhKelautanNelayan.description },
+  { href: '/perbandingan-mazhab-praktis', title: perbandinganMazhabPraktis.title, description: perbandinganMazhabPraktis.description },
 ];
