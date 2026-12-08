@@ -105,7 +105,7 @@ const CREATOR_INFO = {
 const DONATION_INFO = {
   bank: "Bank Jago",
   accountName: "Amirul Putra Justicia",
-  accountNumber: "4889506089246742",
+  accountNumber: "106317591654",
 };
 
 const AI_MODELS = [
