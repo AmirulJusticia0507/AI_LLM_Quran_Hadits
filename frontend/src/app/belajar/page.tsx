@@ -56,10 +56,10 @@ const CATEGORIES: CategoryKey[] = [
 ];
 
 function getCourseCategory(href: string): CategoryKey {
-  if (['/aqidah', '/aqidah-ahlussunnah', '/tazkiyah', '/kitab-nashaihul-ibad', '/tadabbur-asmaul-husna', '/alam-ghaib', '/fitnah-akhir-zaman', '/ruqyah-syariyyah', '/komparasi', '/psikologi-islam', '/doa-para-nabi'].includes(href)) {
+  if (['/aqidah', '/aqidah-ahlussunnah', '/kitab-aqidatul-awam', '/tazkiyah', '/kitab-nashaihul-ibad', '/tadabbur-asmaul-husna', '/alam-ghaib', '/fitnah-akhir-zaman', '/ruqyah-syariyyah', '/komparasi', '/psikologi-islam', '/doa-para-nabi'].includes(href)) {
     return 'Aqidah & Hati';
   }
-  if (['/ulumul-quran', '/ilmu-tafsir', '/ilmu-qiraat', '/tajweed', '/iqro', '/asbabun-nuzul', '/kosakata-quran', '/otentisitas-wahyu', '/metode-tahfidz', '/tadabbur-juz-amma', '/tadabbur-surat-pilihan', '/kisah-pilihan-quran', '/nahwu-dasar', '/sharaf-dasar', '/baca-kitab-kuning', '/balaghoh', '/kaligrafi-islam', '/sains'].includes(href)) {
+  if (['/ulumul-quran', '/ilmu-tafsir', '/ilmu-qiraat', '/tajweed', '/iqro', '/asbabun-nuzul', '/kosakata-quran', '/otentisitas-wahyu', '/metode-tahfidz', '/tadabbur-juz-amma', '/tadabbur-surat-pilihan', '/kisah-pilihan-quran', '/nahwu-dasar', '/kitab-al-ajurrumiyyah', '/sharaf-dasar', '/baca-kitab-kuning', '/balaghoh', '/kaligrafi-islam', '/sains'].includes(href)) {
     return 'Al-Qur\'an & Bahasa';
   }
   if (['/fiqh', '/kitab-safinatun-naja', '/kitab-matan-taqrib', '/ushul-fiqh', '/qawaid-fiqhiyyah', '/fiqh-thaharah', '/shalat-sunnah', '/shalat-jumat', '/khutbah-ied', '/shalat-khusus', '/fiqh-masjid', '/fiqh-kebencanaan', '/ibadah-lansia', '/fiqh-minoritas-perantau', '/fiqh-disabilitas', '/fiqh-satwa-peliharaan', '/fiqh-jamaah-sujud', '/fiqh-safar', '/fiqh-penerbangan-antariksa', '/fiqh-ramadan', '/fiqh-hari-raya', '/zakat-kontemporer', '/fiqh-haji-umrah', '/fiqh-qurban-aqiqah', '/jenazah-praktis', '/adab-takziah-ziarah', '/fiqh-kelautan-nelayan', '/perbandingan-mazhab-praktis', '/fiqh-pasien', '/fiqh-darah-wanita', '/fiqh-sumpah-kaffarah', '/fiqh-talak-iddah', '/fiqh-sembelihan-halal', '/makanan-halal', '/fiqh-kosmetik-obat', '/fiqh-pakaian-perhiasan', '/medis', '/ilmu-falak'].includes(href)) {

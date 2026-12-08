@@ -9617,6 +9617,102 @@ export const kitabNashaihulIbad: Course = {
   ]
 };
 
+export const kitabAqidatulAwam: Course = {
+  id: 'kitab-aqidatul-awam',
+  title: 'Kitab \'Aqidatul \'Awam (Nazham Tauhid Dasar 57 Bait)',
+  description: 'Ringkasan kitab nazham \'Aqidatul \'Awam karya Syekh Ahmad al-Marzuqi: 20 sifat wajib Allah, sifat rasul, 25 nabi, malaikat, kitab suci, dan kisah Isra Mi\'raj.',
+  note: '\'Aqidatul \'Awam disusun dalam bentuk syair (nazham) berbahasa Arab agar mudah dihafal oleh pelajar pemula dan masyarakat umum.',
+  lessons: [
+    {
+      id: 'aqidatul-awam-sifat-allah',
+      title: '20 Sifat Wajib, 20 Mustahil, & 1 Sifat Jaiz bagi Allah',
+      category: 'Ketuhanan',
+      summary: 'Bait-bait awal \'Aqidatul \'Awam merangkum sifat kesempurnaan Allah yang wajib diyakini setiap mukallaf beserta lawannya yang mustahil.',
+      points: [
+        'Sifat Nafsiyah & Salbiyah: Wujud (Ada), Qidam (Terdahulu tanpa awal), Baqa\' (Kekal), Mukhalafatu lil Hawaditsi (Berbeda dengan makhluk), Qiyamuhu binafsihi (Berdiri sendiri), dan Wahdaniyah (Esa).',
+        'Sifat Ma\'ani & Ma\'nawiyah: Qudrah (Kuasa), Iradah (Berkehendak), \'Ilmu (Mengetahui), Hayah (Hidup), Sama\' (Mendengar), Bashar (Melihat), dan Kalam (Berfirman) beserta sifat turunannya.',
+        'Sifat Jaiz Allah (1 Perkara): Berhak berbuat segala sesuatu yang mungkin atau meninggalkannya sesuai kehendak dan hikmah-Nya tanpa ada paksaan.'
+      ],
+      practice: 'Hafalkan 20 sifat wajib Allah beserta artinya secara bertahap agar semakin mantap mengenal keagungan Allah.',
+      source: quran('42/11')
+    },
+    {
+      id: 'aqidatul-awam-rasul-malaikat-kitab',
+      title: 'Sifat Wajib Rasul, 25 Nabi, 10 Malaikat, & 4 Kitab Suci',
+      category: 'Kenabian & Rukun Iman',
+      summary: 'Merangkum 4 sifat wajib para rasul, daftar 25 nabi yang wajib diketahui, 10 malaikat utama beserta tugasnya, dan 4 kitab samawi.',
+      points: [
+        'Empat Sifat Wajib & Mustahil Rasul: Shiddiq (jujur, mustahil dusta), Amanah (terpercaya, mustahil khianat), Tabligh (menyampaikan wahyu, mustahil menyembunyikan), dan Fathanah (cerdas, mustahil bodoh); serta sifat jaiz berupa sifat manusiawi yang tidak mengurangi martabat kenabian.',
+        '25 Nabi & Rasul serta 10 Malaikat: Mulai dari Nabi Adam AS hingga Nabi Muhammad ﷺ, serta malaikat Jibril, Mikail, Israfil, Izrail, Munkar, Nakir, Raqib, Atid, Malik, dan Ridwan.',
+        'Empat Kitab Suci Utama: Taurat (Musa AS), Zabur (Dawud AS), Injil (Isa AS), dan Al-Qur\'an (Muhammad ﷺ).'
+      ],
+      practice: 'Ajak anak atau adik di rumah menghafal 25 nama nabi dan 4 sifat wajib rasul melalui nyanyian/nazham yang menyenangkan.',
+      source: quran('2/285')
+    },
+    {
+      id: 'aqidatul-awam-keluarga-nabi-isra-miraj',
+      title: 'Nasab Mulia Nabi ﷺ, Keluarga, & Peristiwa Isra Mi\'raj',
+      category: 'Sirah & Penutup',
+      summary: 'Bait penutup \'Aqidatul \'Awam mengenalkan nasab ayah-ibu Nabi ﷺ, putra-putri beliau, Ummahatul Mukminin, serta kewajiban shalat 5 waktu dari Isra Mi\'raj.',
+      points: [
+        'Nasab & Kelahiran Nabi ﷺ: Ayahnya Abdullah bin Abdul Muthalib, ibunya Aminah az-Zuhriyah; lahir di Makkah pada Senin Rabi\'ul Awwal dan wafat di Madinah.',
+        'Putra-Putri Nabi ﷺ: Qasim, Abdullah (Thayyib/Thahir), Ibrahim, serta empat putri yaitu Zainab, Ruqayyah, Ummu Kultsum, dan Fatimah az-Zahra RA.',
+        'Isra Mi\'raj & Kewajiban Shalat: Perjalanan malam dari Masjidil Haram ke Masjidil Aqsa lalu naik ke Sidratul Muntaha di mana shalat lima waktu diwajibkan secara langsung.'
+      ],
+      practice: 'Kenali nama putra-putri Nabi ﷺ dan jaga shalat lima waktu sebagai oleh-oleh agung peristiwa Isra Mi\'raj.',
+      source: quran('17/1')
+    }
+  ]
+};
+
+export const kitabAlAjurrumiyyah: Course = {
+  id: 'kitab-al-ajurrumiyyah',
+  title: 'Kitab Matan Al-Ajurrumiyyah (Induk Ilmu Nahwu Pemula)',
+  description: 'Ringkasan terstruktur Matan Al-Ajurrumiyyah karya Imam Ibnu Ajurrum ash-Shanhaji: definisi kalam, tanda i\'rob, marfu\'at, manshubat, hingga makhfudhat.',
+  note: 'Al-Ajurrumiyyah adalah gerbang utama memahami tata bahasa Arab (nahwu) di pesantren sebelum membaca kitab-kitab fiqih dan tafsir berbahasa Arab.',
+  lessons: [
+    {
+      id: 'ajurrumiyyah-kalam-pembagian-kata',
+      title: 'Bab Kalam, Tiga Jenis Kata, & Tanda Pengenalnya',
+      category: 'Dasar Nahwu',
+      summary: 'Mendefinisikan kalam yang sempurna (lafadz, tersusun, berfaedah, berbahasa Arab) serta membedakan isim, fi\'il, dan harf lewat tanda khasnya.',
+      points: [
+        'Empat Syarat Kalam: Lafadz (diucapkan), Murakkab (tersusun minimal 2 kata), Mufid (memberi makna utuh), dan Wadha\' (sesuai kaidah bahasa Arab).',
+        'Tanda Isim (Kata Benda): Menerima khafadh/kasrah, tanwin, awalan Alif-Lam (ال), atau didahului huruf khafadh/jar (مثل: مِنْ، إِلَى، عَنْ، عَلَى، فِي).',
+        'Tanda Fi\'il & Harf: Fi\'il dikenali dengan قَدْ، سَـ، سَوْفَ، dan تَاء التَّأْنِيْث السَّاكِنَة; sedangkan harf adalah kata yang tidak layak menerima tanda isim maupun tanda fi\'il.'
+      ],
+      practice: 'Ambil satu ayat pendek dari Juz \'Amma lalu tandai mana kata yang menerima tanwin atau Alif-Lam sebagai isim.',
+      source: { label: 'QS. Yusuf: 2 (Bahasa Arab Al-Qur\'an)', href: 'https://quran.com/12/2' }
+    },
+    {
+      id: 'ajurrumiyyah-irob-tandanya',
+      title: 'Bab I\'rob: Rafa\', Nashab, Khafadh/Jar, & Jazm',
+      category: 'I\'rob',
+      summary: 'I\'rob adalah perubahan akhir kata karena perbedaan amil (kata yang memengaruhi) yang masuk, ditandai harakat asli maupun huruf pengganti.',
+      points: [
+        'Empat Macam I\'rob: Rafa\' (tanda asli dhammah), Nashab (tanda asli fathah), Khafadh/Jar (tanda asli kasrah — khusus isim), dan Jazm (tanda asli sukun — khusus fi\'il).',
+        'Tanda Pengganti (Far\'iyah): Isim tatsniyah (dua) menggunakan Alif saat rafa\' dan Ya\' saat nashab/jar; jamak mudzakkar salim menggunakan Wawu saat rafa\' dan Ya\' saat nashab/jar.',
+        'Isim Mu\'rab vs Mabni: Kata yang berubah akhirnya disebut mu\'rab, sedangkan yang tetap harakat akhirnya (seperti kata ganti هُوَ dan kata tunjuk هَذَا) disebut mabni.'
+      ],
+      practice: 'Latih membedakan dhammah, fathah, dan kasrah pada akhir kata dalam kalimat sederhana seperti "قَرَأَ مُحَمَّدٌ كِتَابًا فِي الْمَسْجِدِ".',
+      source: { label: 'Wikipedia — Al-Ajurrumiyah', href: 'https://id.wikipedia.org/wiki/Al-Ajurrumiyah' }
+    },
+    {
+      id: 'ajurrumiyyah-marfuat-manshubat-makhfudhat',
+      title: 'Ringkasan Marfu\'at, Manshubat, & Makhfudhat al-Asma\'',
+      category: 'Kedudukan Isim',
+      summary: 'Peta lengkap kedudukan isim dalam kalimat Arab: kapan isim dibaca rafa\' (subjek/predikat), nashab (objek/keterangan), atau jar (didahului huruf jar/idhafah).',
+      points: [
+        'Marfu\'at (Dibaca Rafa\', 7 Posisi Utama): Fa\'il (pelaku), Na\'ibul Fa\'il (pengganti pelaku), Mubtada\' (subjek kalimat nominal), Khabar (predikat), Isim Kana, Khabar Inna, dan Tabi\' (Na\'at, \'Athaf, Taukid, Badal).',
+        'Manshubat (Dibaca Nashab): Maf\'ul bihi (objek), Mashdar, Zharaf zaman/makan (keterangan waktu/tempat), Hal (keadaan), Tamyiz, Mustatsna, Isim La, Munada, Khabar Kana, dan Isim Inna.',
+        'Makhfudhat (Dibaca Kasrah/Jar, 3 Sebab): Didahului huruf jar, menjadi mudhaf ilaih dalam susunan idhafah (kata majemuk), atau mengikuti kata sebelumnya yang majrur.'
+      ],
+      practice: 'Gunakan peta 3 kelompok ini (Marfu\'at, Manshubat, Makhfudhat) sebagai panduan cepat saat mencoba membaca teks Arab gundul.',
+      source: quran('12/2')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -9752,4 +9848,6 @@ export const courseLinks = [
   { href: '/kitab-matan-taqrib', title: kitabMatanTaqrib.title, description: kitabMatanTaqrib.description },
   { href: '/kitab-talimul-mutaallim', title: kitabTalimulMutaallim.title, description: kitabTalimulMutaallim.description },
   { href: '/kitab-nashaihul-ibad', title: kitabNashaihulIbad.title, description: kitabNashaihulIbad.description },
+  { href: '/kitab-aqidatul-awam', title: kitabAqidatulAwam.title, description: kitabAqidatulAwam.description },
+  { href: '/kitab-al-ajurrumiyyah', title: kitabAlAjurrumiyyah.title, description: kitabAlAjurrumiyyah.description },
 ];
