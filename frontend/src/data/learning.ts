@@ -8001,6 +8001,85 @@ export const shalatJumat: Course = {
   ]
 };
 
+export const khutbahIed: Course = {
+  id: 'khutbah-ied',
+  title: 'Khutbah Idul Fitri & Idul Adha (Stok Tema 2027–2028)',
+  description: 'Panduan rukun & adab khutbah Hari Raya serta kerangka khutbah Idul Fitri dan Idul Adha (Idul Qurban) untuk 2 tahun ke depan agar materi mimbar tetap segar dan kontekstual.',
+  note: 'Khutbah Ied dilaksanakan setelah Shalat Ied dengan pembukaan takbir. Materi di bawah menyediakan panduan teknis dan 4 kerangka tema terpisah untuk 2027 (1448 H) dan 2028 (1449 H) agar khatib tidak mengulang tema yang sama setiap tahun.',
+  lessons: [
+    {
+      id: 'panduan-khutbah-ied',
+      title: 'Tata Cara, Rukun, & Adab Khutbah Hari Raya',
+      category: 'Panduan Khatib Ied',
+      summary: 'Berbeda dengan Shalat Jum\'at, khutbah Idul Fitri dan Idul Adha dilaksanakan setelah shalat, dibuka dengan takbir, dan berhukum sunnah yang sangat dianjurkan untuk disimak.',
+      points: [
+        'Waktu Pelaksanaan (HR. Bukhari no. 956): Nabi ﷺ melaksanakan Shalat Ied terlebih dahulu (2 rakaat tanpa adzan dan iqamah), kemudian berdiri menyampaikan khutbah kepada jamaah.',
+        'Pembukaan Takbir: Dalam tradisi fiqih Syafi\'i, khatib membuka khutbah pertama dengan 9 kali takbir berturut-turut dan khutbah kedua dengan 7 kali takbir sebelum hamdalah dan shalawat.',
+        'Rukun Khutbah Ied: Rukunnya sama dengan khutbah Jum\'at (hamdalah, shalawat, wasiat taqwa, bacaan ayat Al-Qur\'an, dan doa untuk kaum mukminin), disampaikan dengan bahasa yang hangat, menggembirakan, dan menyatukan umat.',
+        'Pesan Khusus Hari Raya: Pada Idul Fitri ditekankan penunaian zakat fitrah dan penyambungan silaturahim; pada Idul Adha ditekankan makna pengorbanan, ibadah qurban, dan syiar takbir Hari Tasyrik.'
+      ],
+      practice: 'Siapkan naskah khutbah Ied berdurasi 10–12 menit agar jamaah tetap fokus, terutama bila shalat dilaksanakan di lapangan terbuka.',
+      source: hadith(956)
+    },
+    {
+      id: 'khutbah-idul-fitri-2027',
+      title: 'Khutbah Idul Fitri 2027 (1448 H): Menjaga Fitrah & Silaturahim di Era Bising',
+      category: 'Idul Fitri 2027',
+      summary: 'Tema tahun pertama: membawa keberhasilan Ramadan ke 11 bulan berikutnya, membersihkan hati dari dendam, dan merawat silaturahim tanpa sekadar formalitas layar.',
+      points: [
+        'Makna Kembali ke Fitrah: Idul Fitri bukan hari kebebasan untuk kembali bermaksiat, melainkan titik awal menjaga kesucian hati, shalat berjamaah, dan kebiasaan tilawah yang telah dilatih selama Ramadan.',
+        'Memaafkan & Melunakkan Hati (QS. Ali Imran: 134): Momen Syawal adalah kesempatan meruntuhkan ego—memulai permohonan maaf lebih dulu kepada orang tua, pasangan, saudara, dan tetangga.',
+        'Silaturahim Melampaui Layar: Ucapan maaf lewat pesan singkat memang baik, namun menyapa langsung, mengunjungi orang tua/kerabat sepuh, dan memperbaiki hubungan yang renggang jauh lebih utama.',
+        'Penutup Khutbah II: Doa agar Allah menerima seluruh amal Ramadan (Taqabbalallahu minna wa minkum) dan meneguhkan istiqamah hingga bertemu Ramadan tahun depan.'
+      ],
+      practice: 'Gunakan tema ini untuk Idul Fitri 2027 dengan penekanan pada rekonsiliasi keluarga dan menjaga lisan setelah Ramadan.',
+      source: quran('3/134')
+    },
+    {
+      id: 'khutbah-idul-adha-2027',
+      title: 'Khutbah Idul Adha 2027 (1448 H): Qurban sebagai Solidaritas Sosial di Masa Sulit',
+      category: 'Idul Adha 2027',
+      summary: 'Tema tahun pertama: meneladani keikhlasan Nabi Ibrahim AS dengan menjadikan ibadah qurban sebagai wujud nyata kepedulian pangan dan empati bagi warga yang membutuhkan.',
+      points: [
+        'Esensi Taqwa, Bukan Sekadar Daging (QS. Al-Hajj: 37): Allah menegaskan bahwa bukan daging atau darah hewan qurban yang sampai kepada-Nya, melainkan ketaqwaan dan keikhlasan hati orang yang berqurban.',
+        'Menyembelih Sifat Ego & Serakah: Pengorbanan Nabi Ibrahim AS mengajarkan bahwa kecintaan kepada harta dan dunia tidak boleh mengalahkan ketaatan kepada perintah Allah.',
+        'Dimensi Sosial Idul Qurban: Di tengah tekanan ekonomi yang dirasakan sebagian masyarakat, pembagian daging qurban adalah jembatan kasih sayang agar tidak ada tetangga yang merasa terpinggirkan di hari raya.',
+        'Penutup Khutbah II: Doa keberkahan bagi para jamaah haji di Tanah Suci, para shohibul qurban, serta kelapangan rezeki bagi seluruh kaum Muslimin.'
+      ],
+      practice: 'Ajak panitia dan jamaah memastikan distribusi daging qurban tepat sasaran hingga ke warga rentan dan keluarga prasejahtera di sekitar masjid.',
+      source: quran('22/37')
+    },
+    {
+      id: 'khutbah-idul-fitri-2028',
+      title: 'Khutbah Idul Fitri 2028 (1449 H): Merawat Amal Sunnah & Kepedulian Pasca-Ramadan',
+      category: 'Idul Fitri 2028',
+      summary: 'Tema tahun kedua (anti-monoton): mengukur diterimanya amal Ramadan dari perubahan akhlak dan konsistensi kebaikan sosial setelah Syawal tiba.',
+      points: [
+        'Tanda Diterimanya Amal: Para ulama menjelaskan bahwa tanda diterimanya kebaikan adalah lahirnya kebaikan berikutnya—jangan biarkan masjid kembali sepi begitu takbir Idul Fitri usai.',
+        'Zakat Fitrah & Keadilan Sosial (HR. Abu Dawud no. 1609): Zakat fitrah mensucikan orang yang berpuasa sekaligus memastikan kaum dhuafa ikut merasakan kegembiraan di pagi hari raya.',
+        'Puasa Syawal sebagai Penguat Istiqamah: Mengajak jamaah melanjutkan momentum ibadah dengan puasa enam hari di bulan Syawal (HR. Muslim no. 1164) dan menjaga shalat tepat waktu.',
+        'Pesan Penutup: Bangun komunitas masjid yang saling peduli sepanjang tahun, bukan hanya hangat saat bulan suci.'
+      ],
+      practice: 'Simpan kerangka ini sebagai variasi khutbah Idul Fitri tahun kedua agar jamaah mendapat sudut pandang baru tentang istiqamah pasca-Ramadan.',
+      source: { label: 'Sahih Muslim no. 1164 (Keutamaan Puasa Syawal)', href: 'https://sunnah.com/muslim:1164' }
+    },
+    {
+      id: 'khutbah-idul-adha-2028',
+      title: 'Khutbah Idul Adha 2028 (1449 H): Dialog Keluarga Ibrahim & Amanah Generasi',
+      category: 'Idul Adha 2028',
+      summary: 'Tema tahun kedua (anti-monoton): membedah dialog lembut Nabi Ibrahim AS dan Nabi Ismail AS (QS. Ash-Shaffat: 102) sebagai model ketahanan keluarga dan pendidikan generasi beriman.',
+      points: [
+        'Komunikasi Penuh Kasih Orang Tua & Anak (QS. Ash-Shaffat: 102): Nabi Ibrahim AS tidak memaksakan perintah dengan kasar, melainkan mengajak putranya berdialog—dan Ismail AS menjawab dengan keteguhan iman yang lahir dari didikan penuh cinta.',
+        'Krisis Keteladanan di Akhir Zaman: Anak-anak hari ini tumbuh di tengah derasnya pengaruh layar dan pergaulan; mereka membutuhkan orang tua yang hadir mendengar, membimbing, dan memberi contoh nyata.',
+        'Belajar dari Ketabahan Siti Hajar: Perjuangan mencari air antara Shafa dan Marwah mengajarkan ikhtiar maksimal seorang ibu yang dipadukan dengan tawakal penuh kepada Allah.',
+        'Penutup Khutbah II: Doa memohon keturunan yang shalih (Qurrata A\'yun), rumah tangga yang sakinah, serta keteguhan iman menghadapi perubahan zaman.'
+      ],
+      practice: 'Jadikan dialog Ibrahim–Ismail AS sebagai inti khutbah Idul Adha tahun kedua untuk menyentuh hati para orang tua dan generasi muda di lapangan/masjid.',
+      source: quran('37/102')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -8103,4 +8182,5 @@ export const courseLinks = [
   { href: '/fiqh-talak-iddah', title: fiqhTalakIddah.title, description: fiqhTalakIddah.description },
   { href: '/sahabiyah-teladan', title: sahabiyahTeladan.title, description: sahabiyahTeladan.description },
   { href: '/shalat-jumat', title: shalatJumat.title, description: shalatJumat.description },
+  { href: '/khutbah-ied', title: khutbahIed.title, description: khutbahIed.description },
 ];
