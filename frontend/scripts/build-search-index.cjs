@@ -11,6 +11,7 @@ const pages = [
   ['/rujukan', 'Jelajah Rujukan', 'Telusuri koleksi sumber Al-Qur’an, hadits, doa, dan materi Al-Hikmah AI.', 'sumber dalil referensi rujukan verifikasi koleksi kitab'],
   ['/belajar', 'Pusat Belajar Islam', '85 modul interaktif (fiqh, aqidah, tafsir, sirah, tajwid, nahwu, sharaf, tahfidz, sejarah Islam, falak, mantik, sains, hadits) dan 15 alat bantu Islami.', 'pelajaran modul belajar'],
   ['/kamus-arab', 'Kamus Bahasa Arab', 'Kamus kosakata bahasa Arab Al-Qur’an, Hadits, dan istilah keislaman lengkap dengan harakat, transliterasi, akar kata, jenis kata, dan contoh ayat.', 'kamus arab kosakata mufrodat bahasa arab akar kata'],
+  ['/penyusun-khutbah', 'Penyusun Naskah Khutbah Jum’at & Ied', 'Alat bantu interaktif penyusun naskah khutbah Jum’at, Idul Fitri, dan Idul Adha siap baca dengan mode mimbar dan cetak PDF.', 'khutbah khotbah jumat idul fitri idul adha naskah khatib mimbar'],
   ['/kalkulator-zakat', 'Kalkulator Zakat Lengkap', 'Hitung zakat penghasilan, tabungan, emas, saham, dan zakat fitrah sesuai nisab.', 'zakat mal profesi fitrah nisab haul'],
   ['/kalkulator-waris', 'Kalkulator Waris (Faraidh)', 'Hitung pembagian harta waris Islam sesuai Al-Qur’an dan mazhab Syafi’i.', 'waris faraidh ahli waris harta'],
   ['/kuis-islam', 'Kuis Islam Harian', 'Uji wawasan keislaman dengan soal harian interaktif.', 'kuis quiz pertanyaan islam'],
