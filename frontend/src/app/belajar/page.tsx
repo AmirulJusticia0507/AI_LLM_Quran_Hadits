@@ -56,19 +56,19 @@ const CATEGORIES: CategoryKey[] = [
 ];
 
 function getCourseCategory(href: string): CategoryKey {
-  if (['/aqidah', '/aqidah-ahlussunnah', '/tazkiyah', '/tadabbur-asmaul-husna', '/alam-ghaib', '/fitnah-akhir-zaman', '/komparasi', '/psikologi-islam', '/doa-para-nabi'].includes(href)) {
+  if (['/aqidah', '/aqidah-ahlussunnah', '/tazkiyah', '/tadabbur-asmaul-husna', '/alam-ghaib', '/fitnah-akhir-zaman', '/ruqyah-syariyyah', '/komparasi', '/psikologi-islam', '/doa-para-nabi'].includes(href)) {
     return 'Aqidah & Hati';
   }
-  if (['/ulumul-quran', '/ilmu-tafsir', '/ilmu-qiraat', '/tajweed', '/iqro', '/asbabun-nuzul', '/kosakata-quran', '/otentisitas-wahyu', '/metode-tahfidz', '/tadabbur-juz-amma', '/tadabbur-surat-pilihan', '/kisah-pilihan-quran', '/nahwu-dasar', '/sharaf-dasar', '/balaghoh', '/kaligrafi-islam', '/sains'].includes(href)) {
+  if (['/ulumul-quran', '/ilmu-tafsir', '/ilmu-qiraat', '/tajweed', '/iqro', '/asbabun-nuzul', '/kosakata-quran', '/otentisitas-wahyu', '/metode-tahfidz', '/tadabbur-juz-amma', '/tadabbur-surat-pilihan', '/kisah-pilihan-quran', '/nahwu-dasar', '/sharaf-dasar', '/baca-kitab-kuning', '/balaghoh', '/kaligrafi-islam', '/sains'].includes(href)) {
     return 'Al-Qur\'an & Bahasa';
   }
-  if (['/fiqh', '/ushul-fiqh', '/qawaid-fiqhiyyah', '/fiqh-thaharah', '/shalat-sunnah', '/shalat-jumat', '/khutbah-ied', '/fiqh-jamaah-sujud', '/fiqh-safar', '/fiqh-ramadan', '/fiqh-hari-raya', '/zakat-kontemporer', '/fiqh-haji-umrah', '/fiqh-qurban-aqiqah', '/jenazah-praktis', '/fiqh-pasien', '/fiqh-darah-wanita', '/fiqh-sumpah-kaffarah', '/fiqh-talak-iddah', '/fiqh-sembelihan-halal', '/makanan-halal', '/medis', '/ilmu-falak'].includes(href)) {
+  if (['/fiqh', '/ushul-fiqh', '/qawaid-fiqhiyyah', '/fiqh-thaharah', '/shalat-sunnah', '/shalat-jumat', '/khutbah-ied', '/shalat-khusus', '/fiqh-masjid', '/fiqh-kebencanaan', '/ibadah-lansia', '/fiqh-jamaah-sujud', '/fiqh-safar', '/fiqh-ramadan', '/fiqh-hari-raya', '/zakat-kontemporer', '/fiqh-haji-umrah', '/fiqh-qurban-aqiqah', '/jenazah-praktis', '/fiqh-pasien', '/fiqh-darah-wanita', '/fiqh-sumpah-kaffarah', '/fiqh-talak-iddah', '/fiqh-sembelihan-halal', '/makanan-halal', '/medis', '/ilmu-falak'].includes(href)) {
     return 'Fiqh & Ibadah';
   }
-  if (['/muamalah', '/ekonomi-syariah', '/wakaf', '/fiqh-properti-gadai', '/fiqh-ketenagakerjaan', '/fiqh-kontemporer', '/fiqh-digital', '/fiqh-jinayat-hudud', '/fiqh-sosial-kemanusiaan', '/siyasah', '/integritas', '/lingkungan', '/kepemimpinan-islami', '/lembaga-islam-indonesia'].includes(href)) {
+  if (['/muamalah', '/ekonomi-syariah', '/wakaf', '/fiqh-properti-gadai', '/fiqh-ketenagakerjaan', '/fiqh-kontemporer', '/fiqh-digital', '/etika-ai-privasi', '/fiqh-jinayat-hudud', '/fiqh-sosial-kemanusiaan', '/siyasah', '/integritas', '/lingkungan', '/kepemimpinan-islami', '/lembaga-islam-indonesia'].includes(href)) {
     return 'Muamalah & Sosial';
   }
-  if (['/sirah', '/kisah-nabi', '/sahabat-surga', '/sahabiyah-teladan', '/khulafaur-rasyidin', '/generasi-tabiin', '/sejarah-dinasti-islam', '/peradaban', '/imam-madzhab', '/ilmuwan-muslim', '/sejarah-pendidikan-islam', '/baitul-maqdis', '/masjid-bersejarah', '/islam-nusantara', '/manhaj-nu-muhammadiyah', '/musthalah-hadits', '/takhrij-hadits', '/hadits-arbain', '/riyadhus-shalihin', '/ilmu-mantik-munazharah'].includes(href)) {
+  if (['/sirah', '/kisah-nabi', '/sahabat-surga', '/sahabiyah-teladan', '/khulafaur-rasyidin', '/generasi-tabiin', '/sejarah-dinasti-islam', '/peradaban', '/imam-madzhab', '/ilmuwan-muslim', '/sejarah-pendidikan-islam', '/baitul-maqdis', '/masjid-bersejarah', '/islam-nusantara', '/ulama-nusantara', '/manhaj-nu-muhammadiyah', '/musthalah-hadits', '/takhrij-hadits', '/hadits-arbain', '/riyadhus-shalihin', '/ilmu-mantik-munazharah'].includes(href)) {
     return 'Sejarah & Tokoh';
   }
   return 'Keluarga & Adab';

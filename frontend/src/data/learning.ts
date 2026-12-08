@@ -8080,6 +8080,487 @@ export const khutbahIed: Course = {
   ]
 };
 
+export const shalatKhusus: Course = {
+  id: 'shalat-khusus',
+  title: 'Shalat Gerhana, Istisqa\', & Shalat Khauf',
+  description: 'Panduan lengkap tata cara shalat saat fenomena alam dan kondisi darurat: Shalat Kusuf (matahari), Khusuf (bulan), Istisqa\' (meminta hujan), serta Shalat Khauf.',
+  note: 'Fenomena gerhana dan kekeringan bukan sekadar peristiwa alam atau mitos, melainkan momentum memperbanyak dzikir, istighfar, sedekah, dan kembali kepada Allah (HR. Bukhari no. 1044).',
+  lessons: [
+    {
+      id: 'shalat-gerhana-kusuf-khusuf',
+      title: 'Shalat Gerhana Matahari (Kusuf) & Bulan (Khusuf)',
+      category: 'Shalat Fenomena Alam',
+      summary: 'Shalat sunnah muakkad dua rakaat dengan dua kali berdiri dan dua kali rukuk di setiap rakaatnya, dilanjutkan dengan khutbah pengingat.',
+      points: [
+        'Bukan Karena Kematian atau Kelahiran Seseorang (HR. Bukhari no. 1044): Nabi ﷺ menegaskan bahwa matahari dan bulan adalah tanda kebesaran Allah; apabila terjadi gerhana, berdoalah, bertakbir, dirikan shalat, dan bersedekah.',
+        'Tata Cara 2 Rakaat, 4 Rukuk (HR. Bukhari no. 1046): Rakaat pertama membaca Al-Fatihah dan surah panjang secara jahr (atau sirr pada Kusuf menurut sebagian ulama), rukuk lama, bangkit iktidal, lalu membaca Al-Fatihah dan surah lagi (lebih pendek), rukuk kedua, iktidal, kemudian sujud dua kali. Rakaat kedua sama seperti rakaat pertama.',
+        'Khutbah Setelah Shalat: Imam menyampaikan khutbah singkat untuk mengajak jamaah bertaubat, beristighfar, dan meninggalkan khurafat/mitos seputar gerhana.'
+      ],
+      practice: 'Saat terjadi gerhana, hadirilah shalat gerhana berjamaah di masjid atau lakukan secara munfarid di rumah sambil memperbanyak istighfar dan sedekah.',
+      source: hadith(1044)
+    },
+    {
+      id: 'shalat-istisqa-minta-hujan',
+      title: 'Shalat Istisqa\' (Memohon Turunnya Hujan)',
+      category: 'Shalat Fenomena Alam',
+      summary: 'Shalat sunnah dua rakaat di tanah lapang dengan penuh kerendahan hati untuk memohon hujan saat kemarau panjang dan kekeringan.',
+      points: [
+        'Persiapan Sebelum Keluar (Anjuran Taubat): Ulama menganjurkan masyarakat memperbanyak istighfar, mengembalikan hak orang lain, bersedekah, dan berpuasa sebelum keluar menuju tanah lapang dengan pakaian sederhana.',
+        'Tata Cara Shalat & Khutbah (HR. Bukhari no. 1011): Dilakukan 2 rakaat seperti Shalat Ied (takbir 7x di rakaat pertama dan 5x di rakaat kedua) tanpa adzan dan iqamah, dilanjutkan khutbah yang berisi banyak istighfar dan doa memohon hujan.',
+        'Membalik Selendang (Tahwil ar-Rida\'): Di tengah khutbah saat menghadap kiblat, khatib membalik posisi selendang/sorban sebagai simbol pengharapan agar Allah mengubah keadaan sulit menjadi rahmat.'
+      ],
+      practice: 'Ketika musim kemarau berkepanjangan melanda, hidupkan doa istisqa\' dan perbanyak istighfar serta sedekah air bersih.',
+      source: hadith(1011)
+    },
+    {
+      id: 'shalat-khauf-kondisi-darurat',
+      title: 'Shalat Khauf & Shalat dalam Kondisi Darurat/Ancaman',
+      category: 'Shalat Darurat',
+      summary: 'Islam tetap menjaga kewajiban shalat lima waktu bahkan di situasi genting dan penuh ancaman dengan keringanan formasi dan gerakan sesuai kemampuan.',
+      points: [
+        'Landasan Qur\'ani (QS. An-Nisa: 102): Allah mensyariatkan Shalat Khauf secara bergantian agar satu kelompok tetap berjaga dan kelompok lain shalat di belakang imam.',
+        'Shalat Sambil Berjalan atau Berkendara (QS. Al-Baqarah: 239): Jika kondisi sangat genting sehingga tidak memungkinkan berdiri atau menghadap kiblat, shalat tetap dikerjakan semampunya (dengan isyarat kepala atau mata).',
+        'Prinsip Kemudahan: Tidak ada alasan meninggalkan shalat selama akal masih sadar; syariat menyesuaikan bentuk pelaksanaan dengan tingkat darurat.'
+      ],
+      practice: 'Pahami bahwa kewajiban shalat tidak gugur dalam kondisi darurat, melainkan mendapat keringanan tata cara sesuai keadaan.',
+      source: quran('4/102')
+    }
+  ]
+};
+
+export const fiqhMasjid: Course = {
+  id: 'fiqh-masjid',
+  title: 'Fiqih Masjid, I\'tikaf, & Tata Kelola DKM',
+  description: 'Adab memakmurkan masjid, syarat dan rukun i\'tikaf, hukum seputar harta & wakaf masjid, serta tata kelola DKM yang transparan dan ramah jamaah.',
+  note: 'Memakmurkan masjid bukan hanya membangun fisiknya, melainkan menghidupkan shalat, ilmu, dan kepedulian sosial dengan amanah (QS. At-Taubah: 18).',
+  lessons: [
+    {
+      id: 'adab-hukum-masjid',
+      title: 'Adab Masuk Masjid, Tahiyyatul Masjid, & Larangan Jual Beli',
+      category: 'Adab Masjid',
+      summary: 'Menjaga kehormatan rumah Allah dengan shalat Tahiyyatul Masjid, kebersihan fisik, ketenangan suara, dan menjaga area shalat dari transaksi komersial.',
+      points: [
+        'Shalat Tahiyyatul Masjid (HR. Bukhari no. 444): Sunnah melaksanakan dua rakaat sebelum duduk ketika memasuki masjid, bahkan saat khatib Jum\'at sedang berkhutbah (dilakukan secara ringkas).',
+        'Larangan Transaksi & Mengumumkan Barang Hilang di Ruang Shalat (HR. Muslim no. 568): Area utama masjid dikhususkan untuk dzikir, shalat, dan ilmu; kegiatan bazar atau jual beli ditempatkan di halaman luar.',
+        'Kebersihan & Kenyamanan: Hindari datang ke masjid dengan bau menyengat (seperti bawang mentah atau bau rokok) yang mengganggu kekhusyukan jamaah lain (HR. Bukhari no. 854).'
+      ],
+      practice: 'Biasakan shalat dua rakaat Tahiyyatul Masjid setiap kali masuk masjid dan pastikan ponsel dalam mode senyap.',
+      source: hadith(444)
+    },
+    {
+      id: 'fiqih-itikaf-masjid',
+      title: 'Fiqih I\'tikaf: Syarat, Rukun, & Hal yang Membatalkan',
+      category: 'Ibadah I\'tikaf',
+      summary: 'Berdiam diri di masjid dengan niat mendekatkan diri kepada Allah, baik sebentar maupun berhari-hari terutama di sepuluh malam terakhir Ramadan.',
+      points: [
+        'Rukun I\'tikaf (Mazhab Syafi\'i): Niat i\'tikaf dan berdiam diri di dalam masjid sekurang-kurangnya melebihi kadar tumakninah (sehingga berniat i\'tikaf setiap masuk masjid bernilai pahala).',
+        'I\'tikaf Sunnah di 10 Malam Terakhir Ramadan (HR. Bukhari no. 2026): Nabi ﷺ rutin beri\'tikaf pada sepuluh hari terakhir Ramadan hingga wafat.',
+        'Hal yang Membolehkan Keluar Masjid: Keluar untuk hajat manusiawi (buang air, wudhu, mandi wajib, mencari makan jika tidak ada pengantar) tidak membatalkan i\'tikaf; keluar tanpa keperluan syar\'i atau hubungan suami istri membatalkannya.'
+      ],
+      practice: 'Ucapkan niat i\'tikaf ("Nawaitul i\'tikafa fi hadzal masjidi lillahi ta\'ala") setiap kali masuk masjid untuk shalat atau mengikuti kajian.',
+      source: hadith(2026)
+    },
+    {
+      id: 'tata-kelola-dkm-amanah',
+      title: 'Amanah Harta Masjid & Tata Kelola DKM Ramah Jamaah',
+      category: 'Manajemen Masjid',
+      summary: 'Pengurus DKM memikul amanah publik atas dana infaq dan wakaf jamaah yang menuntut transparansi, akuntabilitas, serta keterbukaan bagi semua generasi.',
+      points: [
+        'Kejelasan Peruntukan Dana: Pisahkan pembukuan dana kas operasional masjid, dana yatim/dhuafa, dan dana pembangunan agar tidak tertukar akadnya.',
+        'Transparansi Laporan Keuangan: Mengumumkan saldo dan penggunaan dana secara berkala (papan informasi atau buletin masjid) membangun kepercayaan jamaah dan mencegah fitnah.',
+        'Masjid Ramah Anak, Lansia, & Musafir: Sediakan akses wudhu/toilet bersih, kursi shalat bagi lansia, ruang ramah anak dengan pembinaan lembut, serta jangan mengunci masjid di luar waktu shalat jika memungkinkan.'
+      ],
+      practice: 'Dukung pengurus masjid dengan ikut menjaga fasilitas dan menyalurkan infaq secara tertib sesuai peruntukannya.',
+      source: quran('9/18')
+    }
+  ]
+};
+
+export const fiqhKebencanaan: Course = {
+  id: 'fiqh-kebencanaan',
+  title: 'Fiqih Kebencanaan & Ibadah di Pengungsian',
+  description: 'Panduan rukhsah ibadah saat banjir, gempa, atau pengungsian: bersuci tanpa air, shalat darurat, penyelamatan nyawa, serta amanah penyaluran bantuan.',
+  note: 'Syariat Islam dibangun di atas prinsip mengangkat kesulitan (raf\'ul haraj) dan menjaga keselamatan jiwa (hifzhun nafs) sebagai prioritas utama saat bencana.',
+  lessons: [
+    {
+      id: 'prioritas-nyawa-darurat',
+      title: 'Prioritas Menyelamatkan Nyawa (Hifzhun Nafs) Saat Bencana',
+      category: 'Prinsip Darurat',
+      summary: 'Dalam kondisi ancaman gempa, banjir bandang, atau kebakaran, menyelamatkan jiwa diri dan sesama adalah kewajiban yang didahulukan.',
+      points: [
+        'Kaidah Syariat (QS. Al-Baqarah: 195): Jangan menjatuhkan diri ke dalam kebinasaan; menghentikan shalat sunnah atau bahkan membatalkan shalat wajib sementara demi menyelamatkan nyawa diri atau orang lain yang terancam bahaya adalah wajib.',
+        'Keselamatan di Masjid Saat Gempa: Bila gempa besar terjadi saat shalat berjamaah, segera hentikan shalat dan evakuasi ke area terbuka yang aman.',
+        'Menghindari Kepanikan & Hoaks Bencana: Cek informasi resmi dari otoritas berwenang (BMKG/BNPB) dan tidak menyebarkan kabar bohong yang memicu kepanikan pengungsi.'
+      ],
+      practice: 'Kenali jalur evakuasi di rumah dan masjid terdekat serta siapkan tas siaga bencana berisi dokumen penting, obat, dan perlengkapan ibadah ringkas.',
+      source: quran('2/195')
+    },
+    {
+      id: 'bersuci-shalat-pengungsian',
+      title: 'Tayamum, Wudhu Terbatas, & Shalat di Lokasi Pengungsian',
+      category: 'Rukhsah Ibadah',
+      summary: 'Panduan praktis bersuci dan mendirikan shalat ketika air bersih langka, pakaian terkena lumpur banjir, atau ruang pengungsian sempit.',
+      points: [
+        'Air Banjir & Keterbatasan Air Bersih: Air keruh akibat tanah/lumpur yang tidak tercampur najis tetap suci mensucikan, namun jika air bersih tidak tersedia atau sangat dibutuhkan untuk minum, gunakan tayamum dengan debu suci (QS. Al-Maidah: 6).',
+        'Shalat dengan Pakaian Seadanya: Bila pakaian terkena najis/lumpur dan tidak ada ganti sama sekali setelah berusaha membersihkan semampunya, tetap shalat menghormati waktu (faquidut thahurain).',
+        'Jama\' Saat Hujan Lebat/Banjir & Shalat Duduk: Dalam kondisi darurat pengungsian yang sulit, jamaah boleh menjama\' shalat (Zuhur-Ashar atau Maghrib-Isya) atau shalat duduk bila tempat tidak memungkinkan berdiri.'
+      ],
+      practice: 'Ajarkan anggota keluarga tata cara tayamum yang benar agar siap beribadah dalam kondisi darurat apa pun.',
+      source: quran('5/6')
+    },
+    {
+      id: 'amanah-relawan-bantuan',
+      title: 'Etika Relawan & Amanah Penyaluran Bantuan Kemanusiaan',
+      category: 'Kemanusiaan',
+      summary: 'Menolong korban bencana lintas suku dan agama adalah amal mulia yang harus dijaga dari penyelewengan, pencitraan berlebihan, dan penimbunan.',
+      points: [
+        'Menjaga Martabat Penyintas: Saat mendokumentasikan penyaluran bantuan untuk laporan donatur, jaga privasi dan kehormatan wajah korban agar tidak merendahkan mereka.',
+        'Amanah Donasi (QS. An-Nisa: 58): Bantuan yang dititipkan donatur wajib disalurkan sesuai kebutuhan mendesak penyintas tanpa dipotong secara tidak sah.',
+        'Kemanusiaan Universal: Bantuan darurat seperti pangan, air bersih, dan medis diberikan kepada setiap manusia yang terdampak tanpa diskriminasi.'
+      ],
+      practice: 'Salurkan bantuan bencana melalui lembaga terpercaya yang transparan dan sesuai daftar kebutuhan riil di posko pengungsian.',
+      source: quran('4/58')
+    }
+  ]
+};
+
+export const ruqyahSyariyyah: Course = {
+  id: 'ruqyah-syariyyah',
+  title: 'Ruqyah Syar\'iyyah & Benteng dari Klenik/Syirik',
+  description: 'Memahami ruqyah mandiri sesuai Al-Qur\'an dan Sunnah Nabi ﷺ, syarat sah ruqyah, serta membedakannya dari praktik perdukunan, jimat, dan pesugihan.',
+  note: 'Kesembuhan dan perlindungan datang semata dari Allah. Ruqyah syar\'iyyah adalah bentuk doa dan ikhtiar spiritual yang tidak bertentangan dengan pengobatan medis.',
+  lessons: [
+    {
+      id: 'syarat-ruqyah-syariyyah',
+      title: 'Pengertian & Tiga Syarat Sah Ruqyah Syar\'iyyah',
+      category: 'Landasan Ruqyah',
+      summary: 'Ruqyah adalah doa perlindungan menggunakan ayat Al-Qur\'an dan dzikir Nabi ﷺ; ia sah selama bebas dari unsur kesyirikan dan kalimat yang tidak dipahami.',
+      points: [
+        'Tiga Syarat Ruqyah (Kesepakatan Ulama, merujuk HR. Muslim no. 2200): (1) Menggunakan Kalamullah (Al-Qur\'an) atau nama/sifat Allah serta doa shahih dari Nabi ﷺ; (2) Menggunakan bahasa Arab atau bahasa yang jelas dipahami maknanya; (3) Meyakini bahwa ruqyah tidak memberi pengaruh sendiri melainkan dengan izin Allah.',
+        'Ruqyah Mandiri Lebih Utama: Setiap Muslim dapat meruqyah dirinya sendiri dan keluarganya tanpa harus bergantung pada orang lain.',
+        'Sinergi dengan Medis: Gangguan fisik atau psikologis tetap harus diperiksakan ke dokter/psikolog profesional, bukan serta-merta dianggap gangguan gaib.'
+      ],
+      practice: 'Biasakan membaca Al-Fatihah, Ayat Kursi, dan Al-Mu\'awwidzat (Al-Ikhlas, Al-Falaq, An-Nas) secara mandiri setiap pagi, petang, dan sebelum tidur.',
+      source: { label: 'Sahih Muslim no. 2200 (Kebolehan Ruqyah Tanpa Syirik)', href: 'https://sunnah.com/muslim:2200' }
+    },
+    {
+      id: 'tata-cara-ruqyah-mandiri',
+      title: 'Praktik Ruqyah Mandiri Sesuai Sunnah Nabi ﷺ',
+      category: 'Praktik Ruqyah',
+      summary: 'Langkah sederhana meruqyah diri sendiri atau anggota keluarga yang sakit dengan sentuhan, tiupan lembut, dan doa kesembuhan yang diajarkan Rasulullah ﷺ.',
+      points: [
+        'Membaca Al-Mu\'awwidzat Sebelum Tidur (HR. Bukhari no. 5017): Menyatukan kedua telapak tangan, membaca Al-Ikhlas, Al-Falaq, dan An-Nas, meniup lembut ke telapak tangan, lalu mengusapkan ke kepala, wajah, dan seluruh tubuh yang terjangkau sebanyak 3 kali.',
+        'Doa Mengusap Bagian Tubuh yang Sakit (HR. Muslim no. 2202): Meletakkan tangan di bagian tubuh yang sakit, membaca "Bismillah" 3 kali, lalu membaca "A\'udzu billahi wa qudratihi min syarri ma ajidu wa uhadziru" 7 kali.',
+        'Doa Menjenguk Orang Sakit (HR. Bukhari no. 5675): "Allahumma rabban-nasi adzhibil ba\'sa, isyfi antasy-syafi, la syifa\'a illa syifa\'uka, syifa\'an la yughadiru saqama."'
+      ],
+      practice: 'Ajarkan doa mengusap bagian tubuh yang sakit (HR. Muslim no. 2202) kepada seluruh anggota keluarga di rumah.',
+      source: hadith(5017)
+    },
+    {
+      id: 'waspada-dukun-jimat-klenik',
+      title: 'Membedakan Ruqyah Syar\'i dengan Dukun, Jimat, & Pesugihan',
+      category: 'Penjagaan Tauhid',
+      summary: 'Mengenali ciri-ciri praktik klenik terselubung agar tidak terjerumus dalam kesyirikan yang merusak aqidah meskipun pelakunya berpenampilan agamis.',
+      points: [
+        'Ciri Praktik Terlarang (Dukun/Paranormal): Meminta nama ibu kandung atau tanggal lahir untuk ramalan nasib, menyuruh menyembelih hewan dengan syarat aneh tanpa menyebut nama Allah, memberi jimat/rajah bertuliskan kode aneh, atau mengklaim bisa melihat masa depan (HR. Muslim no. 2230).',
+        'Bahaya Jimat & Penglaris: Menggantungkan keyakinan keselamatan atau kelarisan dagang pada benda mati merusak tauhid (tawakal hanya kepada Allah).',
+        'Solusi Ketika Terlanjur Memiliki Jimat: Bertaubat dengan sungguh-sungguh, melepaskan dan memusnahkan benda tersebut, serta menggantinya dengan doa, dzikir pagi-petang, dan ikhtiar halal.'
+      ],
+      practice: 'Bersihkan rumah dari benda-benda yang diyakini membawa tuah/keberuntungan dan gantungkan harapan hanya kepada Allah.',
+      source: { label: 'Sahih Muslim no. 2230 (Larangan Mendatangi Peramal)', href: 'https://sunnah.com/muslim:2230' }
+    }
+  ]
+};
+
+export const adabBertetangga: Course = {
+  id: 'adab-bertetangga',
+  title: 'Adab Bertetangga & Etika Bermasyarakat (Huququl Jar)',
+  description: 'Kewajiban memuliakan tetangga Muslim maupun non-Muslim, larangan menyakiti tetangga, serta etika hidup rukun di komplek, kos, dan apartemen.',
+  note: 'Salah satu tolok ukur keimanan seseorang adalah bagaimana ia memperlakukan tetangganya dengan aman, santun, dan penuh kepedulian (HR. Bukhari no. 6018).',
+  lessons: [
+    {
+      id: 'kedudukan-tetangga-islam',
+      title: 'Kedudukan Tetangga & Tiga Tingkatan Haknya',
+      category: 'Hak Tetangga',
+      summary: 'Jibril terus-menerus mewasiatkan hak tetangga kepada Nabi ﷺ hingga beliau mengira tetangga akan mendapat bagian warisan.',
+      points: [
+        'Iman & Memuliakan Tetangga (HR. Bukhari no. 6018): Barangsiapa beriman kepada Allah dan Hari Akhir, hendaklah ia berbuat baik kepada tetangganya dan tidak menyakitinya.',
+        'Tiga Kelompok Tetangga: Para ulama menjelaskan bahwa tetangga Muslim yang berkerabat memiliki 3 hak (Islam, kekerabatan, tetangga); tetangga Muslim memiliki 2 hak (Islam, tetangga); dan tetangga non-Muslim memiliki 1 hak (hak ketetanggaan yang wajib dihormati dan dibantu saat kesulitan).',
+        'Berbagi Makanan & Kebahagiaan (HR. Muslim no. 2625): Saat memasak makanan berkuah, perbanyak kuahnya untuk dibagi kepada tetangga sekitar sebagai pengikat kasih sayang.'
+      ],
+      practice: 'Sapa tetangga kanan-kiri rumah Anda pekan ini dan kirimkan makanan sederhana atau buah tangan tanpa menunggu momen khusus.',
+      source: hadith(6018)
+    },
+    {
+      id: 'larangan-menyakiti-tetangga',
+      title: 'Larangan Menyakiti Tetangga di Komplek, Kos, & Apartemen',
+      category: 'Etika Sosial',
+      summary: 'Ibadah sunnah yang banyak menjadi sia-sia jika lisan dan perbuatan masih mengganggu kenyamanan serta privasi tetangga sekitar.',
+      points: [
+        'Bentuk Gangguan Modern: Memutar musik/suara keras di jam istirahat, parkir kendaraan di depan garasi tetangga, membuang sampah atau asap bakaran ke arah rumah orang lain, dan membiarkan hewan peliharaan mengotori halaman tetangga.',
+        'Menjaga Privasi & Aurat Rumah: Tidak mengintip pekarangan atau jendela tetangga serta menjaga rahasia rumah tangga mereka jika terdengar tanpa sengaja.',
+        'Peringatan Keras Nabi ﷺ (HR. Bukhari no. 6016): "Demi Allah, tidak beriman orang yang tetangganya tidak merasa aman dari gangguannya."'
+      ],
+      practice: 'Evaluasi kebiasaan di rumah (parkir, volume suara, sampah, dan jam bertamu) agar tidak ada satu pun yang merugikan tetangga.',
+      source: hadith(6016)
+    },
+    {
+      id: 'gotong-royong-rekonsiliasi',
+      title: 'Gotong Royong & Menyelesaikan Konflik Tetangga',
+      category: 'Keharmonisan',
+      summary: 'Menjaga kerukunan lingkungan melalui musyawarah RT/RW, kerja bakti, dan menyelesaikan selisih paham dengan kepala dingin.',
+      points: [
+        'Menahan Diri & Tabayyun: Jika terjadi kesalahpahaman batas tanah, saluran air, atau renovasi rumah, sampaikan secara langsung dengan adab yang santun sebelum mengumbarnya di grup WhatsApp warga.',
+        'Menghadiri Undangan & Takziah: Ringankan langkah saat tetangga sakit, tertimpa musibah, atau mengadakan hajat kebaikan.',
+        'Membangun Lingkungan Aman: Berpartisipasi aktif dalam kegiatan kebersihan dan keamanan lingkungan sebagai wujud amal sosial.'
+      ],
+      practice: 'Aktiflah dalam minimal satu kegiatan sosial atau kerja bakti lingkungan tempat tinggal Anda bulan ini.',
+      source: quran('4/36')
+    }
+  ]
+};
+
+export const ibadahLansia: Course = {
+  id: 'ibadah-lansia',
+  title: 'Panduan Ibadah Lansia & Persiapan Husnul Khatimah',
+  description: 'Keringanan ibadah bagi orang tua lanjut usia (shalat duduk/berbaring, fidyah, tayamum), adab merawat lansia pikun, serta persiapan akhir hayat.',
+  note: 'Islam sangat memuliakan orang tua lanjut usia dengan memberikan kemudahan dalam beribadah tanpa mengurangi pahala amal mereka yang dahulu rutin dikerjakan.',
+  lessons: [
+    {
+      id: 'rukhsah-shalat-puasa-lansia',
+      title: 'Keringanan Shalat, Bersuci, & Puasa bagi Lansia',
+      category: 'Fiqih Lansia',
+      summary: 'Lansia yang lemah fisik tetap mendapat pahala penuh atas niat dan amal kebiasaan sehatnya, sambil mengambil keringanan shalat dan fidyah puasa.',
+      points: [
+        'Shalat Sesuai Kemampuan (HR. Bukhari no. 1117): Shalatlah berdiri; jika tidak mampu, duduk; jika tidak mampu, berbaring miring atau terlentang dengan isyarat kepala.',
+        'Penggunaan Kursi Shalat: Lansia yang mampu berdiri namun tidak kuat rukuk atau sujud boleh berdiri lalu duduk di kursi saat rukuk/sujud, dengan merapatkan kaki kursi di shaf tanpa mengganggu jamaah belakang.',
+        'Keringanan Puasa & Fidyah (QS. Al-Baqarah: 184): Lansia yang tidak mampu lagi berpuasa secara permanen tidak wajib mengqadha, cukup membayar fidyah memberi makan satu orang miskin untuk setiap hari yang ditinggalkan.'
+      ],
+      practice: 'Bantu orang tua atau kakek-nenek di rumah menyiapkan kursi shalat yang nyaman serta wadah tayamum jika kesulitan ke kamar mandi.',
+      source: hadith(1117)
+    },
+    {
+      id: 'merawat-orang-tua-pikun',
+      title: 'Adab Merawat Orang Tua Lanjut Usia & Kondisi Pikun',
+      category: 'Birrul Walidain',
+      summary: 'Menghadapi perubahan emosi dan daya ingat orang tua sepuh dengan kesabaran tingkat tinggi sebagai ladang surga bagi anak-anaknya.',
+      points: [
+        'Jangan Mengucapkan "Ah" (QS. Al-Isra: 23): Kesabaran sejati diuji ketika orang tua mengulang pertanyaan yang sama berkali-kali atau bersikap seperti anak kecil.',
+        'Hukum Ibadah Orang Tua yang Hilang Akal/Pikun Berat: Apabila daya ingat dan kesadaran sudah hilang total sehingga tidak lagi mengenal waktu dan shalat, kewajiban taklif gugur atasnya.',
+        'Membantu Kebersihan & Dzikir: Bimbing orang tua menjaga kebersihan tubuh/pakaian dan putarkan lantunan Al-Qur\'an atau tuntun dzikir singkat yang menenangkan hati.'
+      ],
+      practice: 'Jadwalkan waktu khusus bersama saudara untuk bergantian menemani, memijat, atau sekadar mendengarkan cerita orang tua sepuh.',
+      source: quran('17/23')
+    },
+    {
+      id: 'persiapan-husnul-khatimah',
+      title: 'Persiapan Ruhani & Duniawi Menuju Husnul Khatimah',
+      category: 'Akhir Hayat',
+      summary: 'Menyiapkan bekal akhirat dengan taubat, berbaik sangka kepada Allah, menyelesaikan hak sesama, serta mencatat wasiat/utang secara tertulis.',
+      points: [
+        'Berbaik Sangka kepada Allah (HR. Muslim no. 2877): Nabi ﷺ berpesan agar seorang Muslim tidak meninggal dunia melainkan dalam keadaan berbaik sangka kepada rahmat dan ampunan Allah.',
+        'Membereskan Hak Sesama & Catatan Utang: Sebelum usia semakin senja, catat seluruh aset, piutang, dan utang secara jelas agar tidak menjadi sengketa ahli waris.',
+        'Menjaga Dzikir & Wasiat Kebaikan: Perbanyak kalimat thayyibah (La ilaha illallah) dan tinggalkan wasiat ketaqwaan untuk anak cucu.'
+      ],
+      practice: 'Mulailah membuat catatan rapi tentang amanah, utang-piutang, dan wasiat kebaikan bersama keluarga.',
+      source: { label: 'Sahih Muslim no. 2877 (Husnudzan kepada Allah)', href: 'https://sunnah.com/muslim:2877' }
+    }
+  ]
+};
+
+export const fiqhPemuda: Course = {
+  id: 'fiqh-pemuda',
+  title: 'Fiqih Pemuda, Pergaulan, & Menjaga Kehormatan (Iffah)',
+  description: 'Panduan generasi muda Muslim dalam menjaga kehormatan diri, batas pergaulan lawan jenis, mengelola syahwat di era digital, dan produktivitas masa muda.',
+  note: 'Pemuda yang tumbuh dalam ketaatan kepada Allah termasuk salah satu dari tujuh golongan yang mendapat naungan-Nya di Hari Kiamat (HR. Bukhari no. 660).',
+  lessons: [
+    {
+      id: 'batas-pergaulan-iffah',
+      title: 'Batas Pergaulan Lawan Jenis & Menjaga Kehormatan (Iffah)',
+      category: 'Akhlak Pemuda',
+      summary: 'Islam memuliakan interaksi sosial yang bermartabat dengan melarang khalwat (berduaan) dan menjaga pandangan serta kesopanan komunikasi.',
+      points: [
+        'Menundukkan Pandangan & Menjaga Kemaluan (QS. An-Nur: 30–31): Berlaku baik di ruang fisik maupun di ruang digital (media sosial dan konten video).',
+        'Larangan Khalwat & Zina (QS. Al-Isra: 32): Menghindari berduaan di tempat sepi atau percakapan privat larut malam yang membangkitkan syahwat tanpa ikatan pernikahan.',
+        'Interaksi Profesional yang Sehat: Bekerja sama dalam studi, organisasi, atau pekerjaan tetap dibolehkan selama menjaga tujuan yang jelas, adab bicara, dan hijab interaksi.'
+      ],
+      practice: 'Terapkan aturan jelas dalam komunikasi pesan singkat dengan lawan jenis: fokus pada keperluan, to the point, dan hindari obrolan larut malam.',
+      source: quran('24/30')
+    },
+    {
+      id: 'mengelola-syahwat-era-digital',
+      title: 'Mengelola Gejolak Muda & Melepas Kecanduan Konten Buruk',
+      category: 'Pengendalian Diri',
+      summary: 'Strategi syar\'i dan psikologis bagi pemuda untuk menyalurkan energi masa muda secara positif serta memutus jerat pornografi digital.',
+      points: [
+        'Anjuran Menikah atau Berpuasa (HR. Bukhari no. 5066): Bagi yang mampu, segerakan menikah; bagi yang belum mampu, perbanyak puasa sunnah sebagai perisai syahwat.',
+        'Rekayasa Lingkungan Digital: Hapus pemicu di algoritma media sosial, hindari begadang sendirian dengan ponsel, dan aktifkan filter konten.',
+        'Pintu Taubat Selalu Terbuka: Jangan berputus asa bila pernah terjatuh; segera mandi/wudhu, shalat taubat, dan cari lingkungan pergaulan (circle) yang sehat.'
+      ],
+      practice: 'Ganti kebiasaan menggulir layar tanpa arah sebelum tidur dengan meletakkan ponsel di luar jangkauan tempat tidur.',
+      source: hadith(5066)
+    },
+    {
+      id: 'produktivitas-amanah-muda',
+      title: 'Masa Muda Sebelum Tua: Berkarya, Mandiri, & Bermanfaat',
+      category: 'Produktivitas',
+      summary: 'Menggunakan kekuatan fisik, kejernihan akal, dan waktu luang masa muda untuk menuntut ilmu, bekerja halal, dan berkontribusi bagi masyarakat.',
+      points: [
+        'Lima Perkara Sebelum Lima Perkara (HR. Hakim): Manfaatkan masa mudamu sebelum datang masa tuamu, dan waktu luangmu sebelum datang kesibukanmu.',
+        'Kemandirian Finansial Halal: Pemuda Muslim didorong mengasah keterampilan kerja atau wirausaha halal tanpa terjebak gaya hidup konsumtif demi pengakuan sosial.',
+        'Menjadi Pemuda Naungan Arsy (HR. Bukhari no. 660): Jadikan masjid dan majelis ilmu sebagai jangkar di tengah kesibukan kuliah atau karier.'
+      ],
+      practice: 'Tetapkan satu target keterampilan baru dan satu jadwal rutin olahraga serta kajian pekanan.',
+      source: hadith(660)
+    }
+  ]
+};
+
+export const etikaAiPrivasi: Course = {
+  id: 'etika-ai-privasi',
+  title: 'Etika AI, Deepfake, & Privasi Data dalam Islam',
+  description: 'Tinjauan fiqih kontemporer atas kecerdasan buatan (AI), larangan deepfake dan manipulasi suara/wajah, perlindungan privasi data, serta etika hak cipta.',
+  note: 'Teknologi adalah alat yang nilainya bergantung pada niat dan dampaknya. Maqasid Syariah menuntut perlindungan kehormatan (hifzhul \'irdh), akal, dan harta di ruang digital.',
+  lessons: [
+    {
+      id: 'hukum-ai-kejujuran-akademik',
+      title: 'Pemanfaatan AI, Amanah Ilmu, & Larangan Plagiarisme',
+      category: 'Etika AI',
+      summary: 'AI boleh digunakan sebagai alat bantu riset dan produktivitas, namun tidak boleh dipakai untuk menipu, memalsukan karya, atau menyebarkan fatwa tanpa verifikasi.',
+      points: [
+        'Amanah Ilmiah & Kejujuran: Mengakui karya yang murni dihasilkan AI sebagai kerja keras pribadi atau memalsukan data riset bertentangan dengan prinsip kejujuran Islam (QS. Al-Ahzab: 70).',
+        'AI Bukan Mufti Pengganti Ulama: Jawaban AI tentang agama wajib diverifikasi dengan Al-Qur\'an, hadits shahih, dan penjelasan ulama yang kompeten karena AI dapat berhalusinasi.',
+        'Hak Cipta & Karya Orang Lain: Menghormati lisensi dan hak kekayaan intelektual kreator agar tidak mengambil hak harta orang lain secara batil (QS. An-Nisa: 29).'
+      ],
+      practice: 'Gunakan AI sebagai asisten untuk meringkas atau mengecek ide, lalu selalu verifikasi dalil dan cantumkan sumber rujukan asli.',
+      source: quran('4/29')
+    },
+    {
+      id: 'haram-deepfake-manipulasi',
+      title: 'Bahaya Deepfake, Kloning Suara, & Fitnah Visual',
+      category: 'Keamanan Digital',
+      summary: 'Membuat atau menyebarkan rekayasa wajah dan suara (deepfake) untuk penipuan, pemerasan, atau merusak nama baik seseorang adalah dosa besar.',
+      points: [
+        'Dosa Kesaksian Palsu & Fitnah (QS. Al-Hajj: 30): Memalsukan ucapan atau wajah seseorang sehingga seolah-olah ia melakukan kemungkaran adalah bentuk qadzaf (tuduhan palsu) dan kebohongan berat.',
+        'Penipuan Berbasis AI: Menggunakan kloning suara untuk menipu keluarga korban atau transaksi bisnis termasuk memakan harta manusia secara haram.',
+        'Kewajiban Tabayyun Visual (QS. Al-Hujurat: 6): Di era AI generatif, foto dan rekaman suara saja tidak lagi cukup menjadi bukti mutlak tanpa verifikasi sumber terpercaya.'
+      ],
+      practice: 'Jangan pernah ikut menyebarkan video/rekaman kontroversial yang belum terkonfirmasi keasliannya, dan buat kata sandi keluarga untuk verifikasi darurat.',
+      source: quran('49/6')
+    },
+    {
+      id: 'privasi-data-amanah-siber',
+      title: 'Privasi Data Pribadi & Keamanan Siber (Hifzhul \'Irdh)',
+      category: 'Privasi Data',
+      summary: 'Data pribadi, riwayat percakapan, dan foto privat adalah bagian dari aurat serta amanah yang haram dibocorkan atau diperjualbelikan tanpa izin.',
+      points: [
+        'Larangan Tajassus (Memata-matai) (QS. Al-Hujurat: 12): Mengakses akun orang lain tanpa izin, menyebar tangkapan layar (screenshot) percakapan pribadi, atau melakukan doxxing termasuk melanggar privasi.',
+        'Amanah Pengelola Aplikasi/Data: Developer dan admin sistem wajib menjaga keamanan data pengguna (enkripsi, izin akses minimal) sebagai bentuk amanah.',
+        'Jejak Digital & Kesadaran Privasi: Berhati-hati membagikan data sensitif diri dan anak di ruang publik agar terhindar dari penyalahgunaan.'
+      ],
+      practice: 'Aktifkan autentikasi dua faktor (2FA) pada akun penting dan biasakan meminta izin sebelum mempublikasikan foto atau percakapan orang lain.',
+      source: quran('49/12')
+    }
+  ]
+};
+
+export const ulamaNusantara: Course = {
+  id: 'ulama-nusantara',
+  title: 'Biografi & Karya Ulama Besar Nusantara',
+  description: 'Mengenal kiprah keilmuan, karya monumental, serta perjuangan ulama Nusantara: Syekh Nawawi al-Bantani, Syekh Mahfudz at-Tarmasi, KH. Hasyim Asy\'ari, KH. Ahmad Dahlan, dan Buya Hamka.',
+  note: 'Ulama Nusantara tidak hanya mengajar di pesantren dan surau, tetapi juga menulis ratusan kitab berbahasa Arab dan Indonesia yang diakui di tingkat dunia Islam.',
+  lessons: [
+    {
+      id: 'nawawi-albantani-tarmasi',
+      title: 'Syekh Nawawi al-Bantani & Syekh Mahfudz at-Tarmasi',
+      category: 'Ulama Hijaz Asal Nusantara',
+      summary: 'Dua mahaguru Nusantara abad ke-19 yang mengajar di Masjidil Haram Makkah dan melahirkan karya tafsir, fiqih, dan hadits rujukan dunia.',
+      points: [
+        'Syekh Nawawi al-Bantani (1813–1897 M): Dijuluki Sayyid Ulama al-Hijaz; menulis lebih dari 100 kitab berbahasa Arab, termasuk Tafsir al-Munir (Marah Labid), Safinatun Naja (syarah Kasyifatus Saja), dan Nashaihul \'Ibad.',
+        'Syekh Mahfudz at-Tarmasi (1868–1920 M): Putra Pacitan yang menjadi pakar sanad hadits dan ushul fiqih terkemuka di Makkah, penulis Hasyiyah at-Tarmasi dan Manhaj Dzawin Nazhar.',
+        'Jejaring Keilmuan: Dari halaqah kedua ulama ini lahir para pendiri pesantren dan organisasi Islam besar di Indonesia.'
+      ],
+      practice: 'Kenali satu karya tulis ulama Nusantara (seperti Nashaihul \'Ibad atau Tafsir al-Munir) dan pelajari satu bab nasihatnya.',
+      source: { label: 'QS. Al-Mujadilah: 11 (Kemuliaan Ahli Ilmu)', href: 'https://quran.com/58/11' }
+    },
+    {
+      id: 'hasyim-asyari-ahmad-dahlan',
+      title: 'KH. Hasyim Asy\'ari & KH. Ahmad Dahlan: Ilmu, Pendidikan, & Persatuan',
+      category: 'Ulama Pergerakan',
+      summary: 'Dua sahabat seperguruan yang membangun gerakan pesantren, pendidikan modern, pelayanan sosial, dan perjuangan kemerdekaan Indonesia.',
+      points: [
+        'KH. Hasyim Asy\'ari (1871–1947 M): Pendiri Pesantren Tebuireng dan Rais Akbar Nahdlatul Ulama; penulis kitab Adabul \'Alim wal Muta\'allim serta pencetus Resolusi Jihad 1945 mempertahankan kemerdekaan.',
+        'KH. Ahmad Dahlan (1868–1923 M): Pendiri Muhammadiyah yang memelopori sekolah Islam modern, rumah sakit, dan panti asuhan berlandaskan spirit Surat Al-Ma\'un (beramal nyata bagi dhuafa).',
+        'Teladan Ukhuwah: Keduanya pernah berguru kepada ulama yang sama (seperti Syekh Ahmad Khatib al-Minangkabawi dan Kiai Sholeh Darat) serta saling menghormati di tengah perbedaan strategi dakwah.'
+      ],
+      practice: 'Teladani semangat KH. Ahmad Dahlan dalam mengamalkan QS. Al-Ma\'un serta adab keilmuan KH. Hasyim Asy\'ari dalam berorganisasi.',
+      source: quran('107/1-7')
+    },
+    {
+      id: 'buya-hamka-tafsir-akhlak',
+      title: 'Buya Hamka: Sastrawan, Mufassir Al-Azhar, & Keteladanan Akhlak',
+      category: 'Ulama Cendekiawan',
+      summary: 'Haji Abdul Malik Karim Amrullah (Buya Hamka) memadukan keluasan ilmu agama, sastra, tasawuf modern, dan keteguhan prinsip tanpa dendam pribadi.',
+      points: [
+        'Tafsir Al-Azhar: Ditulis sebagian besar saat berada di dalam tahanan, menjadi tafsir Al-Qur\'an lengkap 30 juz berbahasa Indonesia yang membumi dan kontekstual.',
+        'Tasawuf Modern: Mengajarkan bahwa tasawuf sejati bukanlah lari dari dunia, melainkan membersihkan hati sambil tetap berkarya dan peduli masyarakat.',
+        'Kelapangan Hati Tanpa Dendam: Meski pernah dipenjara tanpa proses hukum yang adil, Buya Hamka tetap bersedia menyalatkan jenazah tokoh yang memenjarakannya saat wafat.'
+      ],
+      practice: 'Baca satu kisah atau kutipan Tafsir Al-Azhar karya Buya Hamka dan teladani sikap memaafkan tanpa menyimpan dendam.',
+      source: quran('42/40')
+    }
+  ]
+};
+
+export const bacaKitabKuning: Course = {
+  id: 'baca-kitab-kuning',
+  title: 'Latihan Baca Kitab Kuning Terapan (Teks Gundul)',
+  description: 'Panduan langkah demi langkah membaca teks Arab tanpa harakat dengan menerapkan nahwu, sharaf, kamus akar kata, dan pola kalimat kitab turats.',
+  note: 'Membaca kitab gundul bukanlah bakat ajaib, melainkan keterampilan yang tumbuh dari penguasaan posisi kata (i\'rob), bentuk kata (shighah), dan pembiasaan kosakata.',
+  lessons: [
+    {
+      id: 'lima-langkah-baca-gundul',
+      title: 'Lima Langkah Praktis Mengurai Kalimat Tanpa Harakat',
+      category: 'Metode Baca',
+      summary: 'Urutan sistematis mengenali jenis kata (isim, fi\'il, harf), menentukan fungsi kalimat, lalu memberi harakat akhir yang tepat.',
+      points: [
+        'Langkah 1 — Pisahkan Partikel (Harf): Tandai kata penghubung dan huruf jar (في، على، من، إلى، أن، إنّ، لم) karena kata setelah huruf jar pasti berakhiran kasrah/majrur.',
+        'Langkah 2 — Tentukan Jenis Kalimat: Cek apakah kalimat diawali Isim (Jumlah Ismiyah: Mubtada\' + Khabar -> keduanya marfu\') atau diawali Fi\'il (Jumlah Fi\'iliyah: Fi\'il + Fa\'il marfu\' + Maf\'ul bihi manshub).',
+        'Langkah 3 — Kenali Pola Sharaf: Cari akar 3 huruf (tsulatsi) untuk mengetahui apakah kata itu pelaku (fa\'il: كاتب), objek (maf\'ul: مكتوب), atau mashdar.',
+        'Langkah 4 — Cek Kesesuaian Makna Konteks: Gunakan kamus Arab atau kosakata Al-Qur\'an untuk memastikan bacaan sesuai alur bahasan fiqih/akhlak.'
+      ],
+      practice: 'Ambil 2 baris teks dari Matan Taqrib atau Hadits Arba\'in tanpa harakat, lingkari huruf jar terlebih dahulu, lalu tebak harakat akhir isim setelahnya.',
+      source: { label: 'Kitab Matan Al-Ajurrumiyyah (Pengantar Nahwu)', href: 'https://id.wikipedia.org/wiki/Al-Ajurrumiyah' }
+    },
+    {
+      id: 'pola-kalimat-kitab-fiqih',
+      title: 'Pola Ungkapan Khas dalam Kitab Kuning Fiqih & Hadits',
+      category: 'Pola Kalimat',
+      summary: 'Mengenali frasa pembuka, syarat, dan pembagian bab yang paling sering muncul di kitab-kitab pesantren agar cepat menangkap struktur paragraf.',
+      points: [
+        'Frasa Pembuka & Syarat: Ungkapan seperti "اعلم أن..." (ketahuilah bahwa...), "فصل في..." (pasal tentang...), "ومن شروطه..." (dan di antara syaratnya...), "إلا أن..." (kecuali bahwa...).',
+        'Pola Bilangan & Rincian: "أركان الصلاة أربعة عشر" (rukun shalat ada 14) -> kata setelahnya biasanya berupa rincian berurutan dengan "الأول... والثاني...".',
+        'Pola Hukum: Kata "يجوز" (boleh), "يجب" (wajib), "يستحب / يسن" (sunnah), "يكره" (makruh), dan "يحرم / لا يصح" (haram/tidak sah) menjadi kunci memahami kesimpulan hukum.'
+      ],
+      practice: 'Hafalkan 10 ungkapan kunci kitab fiqih di atas lalu coba temukan dalam teks Arab matan hadits di menu /matan.',
+      source: { label: 'Menu Matan Hadits Al-Hikmah AI', href: 'https://quran.com/12/2' }
+    },
+    {
+      id: 'latihan-bertahap-kitab-dasar',
+      title: 'Rekomendasi Kitab Pemula & Strategi Latihan Harian',
+      category: 'Tahapan Belajar',
+      summary: 'Memilih kitab berkalimat pendek dan jelas sebagai batu loncatan sebelum membaca syarah yang panjang.',
+      points: [
+        'Tahap 1 (Kalimat Pendek): Mulailah dari Hadits Arba\'in Nawawi, Nashaihul \'Ibad, atau Matan Safinatun Naja yang kalimatnya ringkas.',
+        'Tahap 2 (Fiqih & Akhlak Menengah): Lanjutkan ke Matan Abi Syuja\' (Taqrib), Ta\'limul Muta\'allim, atau Riyadhus Shalihin.',
+        'Belajar Bersama Guru (Talaqqi): Tetap periksa hasil bacaan gundul Anda kepada ustadz/kiai karena satu perbedaan harakat dapat mengubah makna hukum.'
+      ],
+      practice: 'Sisihkan 10 menit sehari membaca satu paragraf pendek teks Arab lalu cek kebenaran harakatnya dengan versi berharakat.',
+      source: quran('12/2')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -8183,4 +8664,14 @@ export const courseLinks = [
   { href: '/sahabiyah-teladan', title: sahabiyahTeladan.title, description: sahabiyahTeladan.description },
   { href: '/shalat-jumat', title: shalatJumat.title, description: shalatJumat.description },
   { href: '/khutbah-ied', title: khutbahIed.title, description: khutbahIed.description },
+  { href: '/shalat-khusus', title: shalatKhusus.title, description: shalatKhusus.description },
+  { href: '/fiqh-masjid', title: fiqhMasjid.title, description: fiqhMasjid.description },
+  { href: '/fiqh-kebencanaan', title: fiqhKebencanaan.title, description: fiqhKebencanaan.description },
+  { href: '/ruqyah-syariyyah', title: ruqyahSyariyyah.title, description: ruqyahSyariyyah.description },
+  { href: '/adab-bertetangga', title: adabBertetangga.title, description: adabBertetangga.description },
+  { href: '/ibadah-lansia', title: ibadahLansia.title, description: ibadahLansia.description },
+  { href: '/fiqh-pemuda', title: fiqhPemuda.title, description: fiqhPemuda.description },
+  { href: '/etika-ai-privasi', title: etikaAiPrivasi.title, description: etikaAiPrivasi.description },
+  { href: '/ulama-nusantara', title: ulamaNusantara.title, description: ulamaNusantara.description },
+  { href: '/baca-kitab-kuning', title: bacaKitabKuning.title, description: bacaKitabKuning.description },
 ];
