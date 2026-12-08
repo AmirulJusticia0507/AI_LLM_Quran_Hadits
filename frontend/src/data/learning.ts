@@ -8561,6 +8561,342 @@ export const bacaKitabKuning: Course = {
   ]
 };
 
+export const fiqhMinoritasPerantau: Course = {
+  id: 'fiqh-minoritas-perantau',
+  title: 'Fiqih Perantau, Pekerja Migran, & Muslim Minoritas',
+  description: 'Panduan ibadah dan muamalah bagi Muslim yang bekerja atau belajar di negeri minoritas Muslim: makanan halal, shalat di tempat kerja, waktu shalat ekstrem, dan adab bermasyarakat.',
+  note: 'Syariat Islam bersifat universal dan mudah diamalkan di mana pun bumi Allah berada (QS. Al-Baqarah: 286). Rincian hukum minoritas (fiqhul aqalliyat) mengedepankan prinsip kemudahan dalam batas syar\'i.',
+  lessons: [
+    {
+      id: 'shalat-di-tempat-kerja-nonmuslim',
+      title: 'Shalat di Tempat Kerja, Kampus, & Wilayah 4 Musim',
+      category: 'Ibadah Perantau',
+      summary: 'Menjaga shalat lima waktu di lingkungan yang tidak memiliki mushalla serta memahami keringanan jamak atau perkiraan waktu shalat di negara empat musim.',
+      points: [
+        'Bumi adalah Masjid (HR. Bukhari no. 335): Seluruh permukaan bumi yang suci sah digunakan untuk shalat; gunakan sajadah lipat di ruang kosong, taman, atau sudut tenang yang diizinkan.',
+        'Negosiasi Waktu Istirahat & Shalat Jum\'at: Komunikasikan kebutuhan shalat 5–10 menit secara profesional kepada atasan atau dosen dengan tetap menjaga kinerja kerja yang unggul.',
+        'Wilayah Berwaktu Ekstrem (Lintang Tinggi): Di negara dengan siang atau malam sangat panjang saat musim panas/dingin, ikuti fatwa majelis ulama setempat atau perkirakan waktu shalat mengikuti kota terdekat yang waktunya normal (HR. Muslim no. 2937).'
+      ],
+      practice: 'Siapkan sajadah saku dan aplikasi kompas kiblat serta komunikasikan jadwal ibadah secara santun di lingkungan kerja atau kampus.',
+      source: hadith(335)
+    },
+    {
+      id: 'makanan-halal-negeri-minoritas',
+      title: 'Memilih Makanan Halal & Etika Jamuan di Negeri Minoritas',
+      category: 'Konsumsi Halal',
+      summary: 'Mengenali titik kritis bahan non-halal (babi, alkohol masak, sembelihan) dan bersikap bijak saat diundang makan oleh rekan non-Muslim.',
+      points: [
+        'Prinsip Dasar (QS. Al-Maidah: 3 & 5): Hindari daging babi, bangkai, darah, khamr/alkohol masak (mirin, wine), dan daging hewan darat yang disembelih tanpa menyebut nama Allah; sementara hewan laut pada dasarnya halal.',
+        'Memeriksa Label & Opsi Aman: Biasakan membaca daftar komposisi (ingredients) untuk bahan turunan seperti gelatin, lemak hewani (lard), dan emulsifier, atau pilih menu vegetarian/seafood yang jelas bebas alkohol.',
+        'Menolak dengan Santun: Ketika ditawari makanan atau minuman terlarang di jamuan kerja, tolak dengan senyum dan penjelasan singkat mengenai keyakinan tanpa menyinggung tuan rumah.'
+      ],
+      practice: 'Pelajari kode bahan makanan halal/haram di negara tujuan rantau Anda dan simpan daftar restoran halal terpercaya.',
+      source: quran('5/3')
+    },
+    {
+      id: 'identitas-akhlak-duta-islam',
+      title: 'Menjaga Identitas, Hukum Setempat, & Menjadi Teladan Islam',
+      category: 'Akhlak Perantau',
+      summary: 'Muslim perantau memikul amanah mematuhi hukum negara setempat yang tidak bertentangan dengan syariat serta menampilkan akhlak jujur dan ramah.',
+      points: [
+        'Mematuhi Perjanjian & Hukum Negara (QS. Al-Maidah: 1): Visa dan izin tinggal adalah akad perjanjian yang wajib dihormati; menaati aturan lalu lintas, pajak, dan ketertiban umum adalah bagian dari amanah.',
+        'Kejujuran & Etos Kerja sebagai Dakwah: Banyak masyarakat di negeri minoritas mengenal Islam bukan dari ceramah, melainkan dari kejujuran, kebersihan, dan kepedulian tetangga Muslimnya.',
+        'Menjaga Ikatan Komunitas: Terhubunglah dengan masjid atau komunitas mahasiswa/pekerja Muslim setempat agar tidak terisolasi secara spiritual.'
+      ],
+      practice: 'Jadilah pribadi yang paling disiplin, jujur, dan ramah di lingkungan rantau sehingga orang lain melihat keindahan akhlak Islam.',
+      source: quran('5/1')
+    }
+  ]
+};
+
+export const fiqhDisabilitas: Course = {
+  id: 'fiqh-disabilitas',
+  title: 'Fiqih Disabilitas & Aksesibilitas Ibadah',
+  description: 'Kemuliaan penyandang disabilitas dalam Islam, keringanan bersuci dan shalat sesuai kondisi fisik/sensorik, serta tanggung jawab masjid menyediakan akses ramah difabel.',
+  note: 'Allah tidak melihat bentuk fisik atau keterbatasan tubuh seseorang, melainkan hati dan ketakwaannya (HR. Muslim no. 2564).',
+  lessons: [
+    {
+      id: 'kemuliaan-difabel-dalam-islam',
+      title: 'Kedudukan Mulia Penyandang Disabilitas & Teladan Sahabat',
+      category: 'Prinsip Kemuliaan',
+      summary: 'Islam menolak stigma terhadap disabilitas; bahkan Al-Qur\'an menegur sikap kurang perhatian terhadap sahabat tunanetra Abdullah bin Ummi Maktum RA.',
+      points: [
+        'Teguran Al-Qur\'an dalam Surah \'Abasa (QS. \'Abasa: 1–10): Menunjukkan tingginya penghormatan Islam terhadap hak belajar dan martabat penyandang disabilitas; Abdullah bin Ummi Maktum RA kelak menjadi muadzin resmi Masjid Nabawi.',
+        'Standar Kemuliaan di Sisi Allah (HR. Muslim no. 2564): Keterbatasan penglihatan, pendengaran, atau gerak fisik bukan kekurangan iman, bahkan kesabaran menghadapinya bernilai pahala besar.',
+        'Larangan Merundung (QS. Al-Hujurat: 11): Haram hukumnya mengejek, memberi julukan merendahkan, atau menertawakan kondisi fisik seseorang.'
+      ],
+      practice: 'Hargai dan libatkan penyandang disabilitas secara setara dalam kegiatan keagamaan maupun sosial di lingkungan masjid.',
+      source: quran('80/1-10')
+    },
+    {
+      id: 'rukhsah-ibadah-disabilitas',
+      title: 'Keringanan Bersuci, Shalat, & Puasa bagi Penyandang Disabilitas',
+      category: 'Fiqih Ibadah',
+      summary: 'Penyesuaian tata cara wudhu, shalat, dan ibadah bagi tunanetra, tunarungu/wicara, serta pengguna kursi roda atau keterbatasan gerak.',
+      points: [
+        'Pengguna Kursi Roda & Keterbatasan Gerak: Wudhu dapat dibantu orang lain atau diganti tayamum jika tidak mampu menggunakan air; shalat dikerjakan sambil duduk di kursi roda dengan isyarat rukuk dan sujud sesuai kemampuan (HR. Bukhari no. 1117).',
+        'Tunanetra: Sah shalatnya menghadap arah kiblat berdasarkan petunjuk orang terpercaya atau kompas suara; menghafal surah pendek atau menyimak audio Al-Qur\'an tetap berpahala besar.',
+        'Tunarungu & Tunawicara: Bagi yang tidak mampu melafalkan bacaan secara lisan sejak lahir, niat dan penghayatan hati sudah mencukupi dalam shalat; khutbah Jum\'at dianjurkan menyediakan juru bahasa isyarat atau teks visual.'
+      ],
+      practice: 'Pelajari kebutuhan ibadah anggota keluarga atau jamaah difabel di sekitar Anda dan bantu fasilitasi tanpa bersikap menggurui.',
+      source: hadith(1117)
+    },
+    {
+      id: 'masjid-ramah-disabilitas',
+      title: 'Mewujudkan Masjid & Lingkungan Ramah Difabel',
+      category: 'Aksesibilitas',
+      summary: 'Pengurus masjid dan masyarakat berperan memastikan penyandang disabilitas dapat mengakses tempat wudhu, ruang shalat, dan kajian ilmu dengan aman.',
+      points: [
+        'Akses Fisik yang Aman: Menyediakan jalur landai (ramp) bagi kursi roda, pegangan tangan (handrail) di area wudhu/toilet, serta ruang shaf yang mudah dijangkau.',
+        'Akses Informasi & Kajian: Menyediakan juru bahasa isyarat (JBI), layar teks khutbah, atau Al-Qur\'an Braille bagi jamaah yang membutuhkan.',
+        'Adab Membantu: Tawarkan bantuan dengan sopan terlebih dahulu sebelum langsung mendorong kursi roda atau menarik tangan tunanetra.'
+      ],
+      practice: 'Usulkan kepada pengurus DKM setempat minimal satu perbaikan aksesibilitas sederhana di masjid (seperti ramp atau handrail toilet).',
+      source: quran('22/78')
+    }
+  ]
+};
+
+export const kesehatanOlahragaIslam: Course = {
+  id: 'kesehatan-olahraga-islam',
+  title: 'Olahraga, Kebugaran, & Gaya Hidup Sehat Nabi ﷺ',
+  description: 'Amanah menjaga kesehatan fisik, olahraga yang dianjurkan Nabi ﷺ, adab berpakaian saat berolahraga, hukum lomba berhadiah, dan pola makan seimbang.',
+  note: 'Mukmin yang kuat secara fisik, iman, dan mental lebih baik dan lebih dicintai Allah daripada mukmin yang lemah (HR. Muslim no. 2664).',
+  lessons: [
+    {
+      id: 'amanah-fisik-olahraga-nabi',
+      title: 'Tubuh sebagai Amanah & Olahraga yang Dianjurkan Nabi ﷺ',
+      category: 'Kebugaran Jasmani',
+      summary: 'Menjaga kesehatan dan kekuatan fisik adalah bagian dari syukur nikmat serta sarana agar ibadah dan pekerjaan dapat dilakukan dengan optimal.',
+      points: [
+        'Mukmin yang Kuat Lebih Dicintai (HR. Muslim no. 2664): Kekuatan fisik mendukung ketahanan shalat malam, puasa, bekerja halal, dan membantu sesama.',
+        'Teladan Aktivitas Fisik Rasulullah ﷺ: Nabi ﷺ berlomba lari bersama Aisyah RA (HR. Abu Dawud no. 2578), berjalan cepat, memanah, berkuda, serta menganjurkan berenang.',
+        'Hak Tubuh untuk Istirahat: Islam melarang memforsir tubuh tanpa istirahat karena tubuh memiliki hak atas dirimu (HR. Bukhari no. 1975).'
+      ],
+      practice: 'Jadwalkan olahraga teratur minimal 3 kali sepekan (jalan cepat, lari, renang, atau bersepeda) dengan niat menjaga amanah tubuh.',
+      source: { label: 'Sahih Muslim no. 2664 (Mukmin yang Kuat)', href: 'https://sunnah.com/muslim:2664' }
+    },
+    {
+      id: 'adab-aurat-lomba-olahraga',
+      title: 'Adab Menutup Aurat saat Olahraga & Hukum Lomba Berhadiah',
+      category: 'Etika Olahraga',
+      summary: 'Menjaga batasan aurat, menghindari waktu shalat terlewat saat berolahraga, serta membedakan hadiah kompetisi yang halal dengan unsur judi.',
+      points: [
+        'Menjaga Aurat & Waktu Shalat: Gunakan pakaian olahraga yang sopan dan menutup aurat (tidak menampakkan paha bagi laki-laki maupun lekuk aurat bagi perempuan di ruang publik), serta hentikan aktivitas saat adzan berkumandang.',
+        'Hukum Hadiah Lomba (Musabaqah): Hadiah yang berasal dari sponsor atau pihak ketiga mubah hukumnya; sedangkan hadiah yang dikumpulkan dari iuran peserta untuk diperebutkan berpotensi menyerupai judi (qimar) kecuali ada pihak penengah/sponsor.',
+        'Menghindari Sportivitas yang Melukai: Dilarang menyakiti lawan secara sengaja atau memukul wajah dalam olahraga kontak fisik (HR. Bukhari no. 2559).'
+      ],
+      practice: 'Pilih pakaian olahraga yang menutup aurat dengan nyaman dan jadikan aktivitas olahraga sebagai sarana mempererat ukhuwah.',
+      source: hadith(2559)
+    },
+    {
+      id: 'pola-makan-seimbang-sunnah',
+      title: 'Pola Makan Seimbang & Tidur Berkualitas Ala Sunnah',
+      category: 'Gaya Hidup Sehat',
+      summary: 'Menjaga porsi makan, kebersihan makanan (halalan thayyiban), dan pola tidur teratur agar terhindar dari penyakit akibat gaya hidup.',
+      points: [
+        'Prinsip Sepertiga Lambung (HR. Tirmidzi no. 2380): Cukup isi perut dengan sepertiga makanan, sepertiga minuman, dan sepertiga ruang untuk bernapas.',
+        'Makanan Halal dan Thayyib (QS. Al-Baqarah: 168): Tidak hanya halal secara hukum, tetapi juga bergizi, bersih, dan tidak berlebihan gula/lemak yang memicu penyakit.',
+        'Tidur Lebih Awal & Bangun Sebelum Subuh: Nabi ﷺ tidak menyukai begadang setelah Isya tanpa keperluan mendesak agar tubuh bugar untuk Qiyamul Lail dan Subuh (HR. Bukhari no. 568).'
+      ],
+      practice: 'Terapkan berhenti makan sebelum kekenyangan dan kurangi begadang yang tidak perlu.',
+      source: quran('2/168')
+    }
+  ]
+};
+
+export const seniBudayaIslam: Course = {
+  id: 'seni-budaya-islam',
+  title: 'Fiqih Seni, Sastra, & Budaya Lokal dalam Islam',
+  description: 'Kaidah keindahan dalam Islam, peran syair dan sastra dakwah, perbedaan pendapat ulama mengenai musik, serta adab melestarikan budaya tanpa unsur syirik.',
+  note: 'Allah Maha Indah dan mencintai keindahan (HR. Muslim no. 91). Islam merangkul budaya dan seni selama tidak bertentangan dengan tauhid dan akhlak.',
+  lessons: [
+    {
+      id: 'keindahan-seni-rupa-arsitektur',
+      title: 'Konsep Keindahan, Seni Rupa, & Arsitektur Islam',
+      category: 'Prinsip Seni',
+      summary: 'Islam mendorong kreativitas seni yang memuliakan ciptaan Allah, melahirkan tradisi kaligrafi, geometri, dan arsitektur masjid yang menenangkan.',
+      points: [
+        'Allah Mencintai Keindahan (HR. Muslim no. 91): Kebersihan, kerapian, dan karya seni yang indah adalah bagian dari fitrah manusia.',
+        'Rambu Seni Visual: Para ulama membatasi pembuatan patung makhluk bernyawa yang berpotensi diagungkan atau disembah, sehingga seni rupa Islam berkembang pesat pada kaligrafi, ornamen geometris, dan motif tumbuhan (arabesque).',
+        'Karya Seni yang Bermoral: Seni tidak boleh menjadi sarana menyebarkan pornografi, penghinaan agama, atau kesombongan.'
+      ],
+      practice: 'Apresiasi keindahan seni Islam melalui kaligrafi atau arsitektur masjid dan jaga agar karya kreatif tetap membawa pesan kebaikan.',
+      source: { label: 'Sahih Muslim no. 91 (Allah Maha Indah)', href: 'https://sunnah.com/muslim:91' }
+    },
+    {
+      id: 'sastra-dakwah-pandangan-musik',
+      title: 'Syair Dakwah & Perbedaan Pendapat Ulama tentang Musik',
+      category: 'Sastra & Musik',
+      summary: 'Memahami pujian Nabi ﷺ terhadap syair yang penuh hikmah serta bersikap bijak menyikapi perbedaan pendapat ulama klasik mengenai alat musik.',
+      points: [
+        'Syair yang Penuh Hikmah (HR. Bukhari no. 6145): Nabi ﷺ bersabda bahwa di antara syair ada yang mengandung hikmah; sahabat Hassan bin Tsabit RA membela dakwah melalui puisi.',
+        'Perbedaan Pendapat Ulama tentang Musik: Mayoritas ulama empat mazhab melarang alat musik yang identik dengan majelis kemaksiatan (merujuk HR. Bukhari no. 5590), sementara sebagian ulama lain (seperti Ibnu Hazm dan Imam al-Ghazali dengan syarat ketat) membolehkan musik selama liriknya baik, tidak disertai maksiat, dan tidak melalaikan kewajiban.',
+        'Adab Menyikapi Ikhtilaf: Fokus pada hal yang disepakati—jauhi lagu berlirik kotor, syirik, atau pemicu kelalaian, dan hormati saudara Muslim yang mengambil pendapat lebih berhati-hati.'
+      ],
+      practice: 'Pilih hiburan audio atau sastra yang menenangkan hati, beradab, dan tidak melalaikan waktu shalat.',
+      source: hadith(6145)
+    },
+    {
+      id: 'melestarikan-budaya-tanpa-syirik',
+      title: 'Adab Merawat Budaya Lokal Tanpa Unsur Syirik (\'Urf)',
+      category: 'Budaya & Tradisi',
+      summary: 'Kaidah "Al-\'Adah Muhakkamah" mengakui tradisi masyarakat yang baik sebagai bagian dari hukum dan dakwah selama dibersihkan dari keyakinan menyimpang.',
+      points: [
+        'Tradisi yang Baik Diterima (\'Urf Shahih): Pakaian adat yang sopan, kuliner daerah, bahasa lokal, dan gotong royong selamatan bernuansa sedekah adalah kekayaan budaya yang selaras dengan Islam.',
+        'Menyaring Unsur Terlarang: Tradisi yang mengandung sesajen untuk makhluk halus, ramalan nasib, atau pemborosan berlebih perlu diluruskan dengan hikmah dan keteladanan.',
+        'Jejak Dakwah Nusantara: Para ulama terdahulu berhasil membumikan Islam di Nusantara dengan merangkul budaya secara lembut tanpa kekerasan.'
+      ],
+      practice: 'Rawat tradisi silaturahim, sedekah makanan, dan sopan santun daerah setempat dengan niat semata-mata mencari ridha Allah.',
+      source: quran('7/199')
+    }
+  ]
+};
+
+export const fiqhSatwaPeliharaan: Course = {
+  id: 'fiqh-satwa-peliharaan',
+  title: 'Fiqih Hewan Peliharaan & Kesejahteraan Satwa',
+  description: 'Hukum memelihara hewan (kucing, burung, anjing penjaga), kewajiban memberi makan dan merawat, larangan menyiksa atau mengadu hewan, serta etika jual beli satwa.',
+  note: 'Kasih sayang kepada sesama makhluk hidup—bahkan seekor hewan yang kehausan—menjadi sebab turunnya ampunan Allah (HR. Bukhari no. 2466).',
+  lessons: [
+    {
+      id: 'hukum-memelihara-hewan',
+      title: 'Hukum Memelihara Kucing, Burung, & Anjing Penjaga',
+      category: 'Hukum Satwa',
+      summary: 'Memelihara hewan yang tidak membahayakan dibolehkan selama terpenuhi hak makan, minum, dan kandangnya; anjing hanya dibolehkan untuk kebutuhan khusus.',
+      points: [
+        'Kucing & Hewan Jinak (HR. Abu Dawud no. 75): Kucing adalah hewan yang suci (bukan najis) yang sering berkeliling di rumah; sahabat Abu Hurairah RA dikenal sangat menyayangi kucing.',
+        'Burung dalam Sangkar (HR. Bukhari no. 6129): Dibolehkan memelihara burung jika diberi makan, minum, tempat yang layak, dan tidak disiksa.',
+        'Ketentuan Memelihara Anjing (HR. Bukhari no. 2322): Dalam mazhab Syafi\'i dan jumhur, memelihara anjing tanpa keperluan syar\'i dilarang; dibolehkan hanya untuk menjaga ternak, kebun/rumah, atau berburu (dan tetap memperhatikan hukum najis mughallazhah air liurnya).'
+      ],
+      practice: 'Pastikan hewan peliharaan di rumah mendapat makan, minum, vaksin/perawatan kesehatan, dan ruang gerak yang layak.',
+      source: hadith(2322)
+    },
+    {
+      id: 'larangan-menyiksa-mengadu-satwa',
+      title: 'Larangan Menyiksa, Menelantarkan, & Mengadu Hewan',
+      category: 'Kesejahteraan Satwa',
+      summary: 'Islam menetapkan ancaman berat bagi siapa pun yang mengurung hewan hingga kelaparan atau menjadikannya sasaran tembak dan aduan.',
+      points: [
+        'Ancaman Mengurung Hewan Tanpa Makan (HR. Bukhari no. 3318): Nabi ﷺ menceritakan seorang wanita yang disiksa karena mengurung seekor kucing hingga mati kelaparan tanpa memberinya makan atau melepasnya mencari makan sendiri.',
+        'Ampunan Karena Menolong Hewan (HR. Bukhari no. 2466): Allah mengampuni dosa seseorang yang turun ke sumur untuk memberi minum anjing yang kehausan.',
+        'Haramnya Adu Hewan & Sasaran Tembak (HR. Muslim no. 1957): Mengadu ayam, anjing, atau menjadikan hewan hidup sebagai target panah/tembak termasuk kezaliman yang diharamkan.'
+      ],
+      practice: 'Sediakan wadah air bersih di halaman rumah untuk kucing liar atau burung yang singgah saat cuaca panas.',
+      source: hadith(2466)
+    },
+    {
+      id: 'sterilisasi-jual-beli-satwa',
+      title: 'Etika Jual Beli Hewan, Sterilisasi, & Hewan Liar',
+      category: 'Muamalah Satwa',
+      summary: 'Membahas hukum jual beli hewan peliharaan yang bermanfaat, pengendalian populasi lewat sterilisasi medis, serta larangan memburu satwa dilindungi.',
+      points: [
+        'Jual Beli Hewan Bermanfaat: Jual beli hewan ternak, ikan, burung, dan kucing peliharaan dibolehkan menurut jumhur ulama karena memiliki manfaat halal; sementara jual beli anjing dilarang dalam hadits shahih (HR. Bukhari no. 2237).',
+        'Sterilisasi untuk Kemaslahatan: Sebagian ulama kontemporer membolehkan sterilisasi hewan peliharaan (seperti kucing jalanan) oleh dokter hewan jika bertujuan mencegah penelantaran dan penyakit dengan tetap meminimalkan rasa sakit.',
+        'Konservasi Satwa Dilindungi: Tidak berburu satwa langka untuk kesenangan semata agar keseimbangan ekosistem tetap terjaga.'
+      ],
+      practice: 'Jika melihat hewan terlantar atau terluka di jalan, bantu evakuasi atau bawa ke klinik hewan terdekat sesuai kemampuan.',
+      source: hadith(3318)
+    }
+  ]
+};
+
+export const persiapanPranikah: Course = {
+  id: 'persiapan-pranikah',
+  title: 'Panduan Pra-Nikah (Ta\'aruf, Khitbah, & Kesiapan Diri)',
+  description: 'Langkah bijak sebelum melangkah ke akad nikah: kesiapan mental dan finansial, kriteria memilih pasangan, adab ta\'aruf dan khitbah, serta walimah sederhana.',
+  note: 'Pernikahan adalah perjanjian agung (mitsaqan ghalizhan). Persiapan ilmu dan akhlak sebelum akad jauh lebih penting daripada kemewahan pesta sehari.',
+  lessons: [
+    {
+      id: 'kesiapan-mental-ilmu-finansial',
+      title: 'Kesiapan Ilmu, Emosi, & Nafkah Sebelum Menikah',
+      category: 'Kesiapan Diri',
+      summary: 'Membangun fondasi pribadi sebelum mencari pasangan agar rumah tangga tidak dibangun di atas angan-angan semata.',
+      points: [
+        'Pemahaman Peran & Tanggung Jawab: Mempelajari fiqih dasar rumah tangga, komunikasi konflik yang sehat, serta kesiapan mengelola ego sebelum hidup serumah.',
+        'Kesiapan Nafkah (Ba\'ah) (HR. Bukhari no. 5066): Nabi ﷺ menganjurkan pemuda yang sudah memiliki kemampuan lahir-batin untuk menikah—kemampuan nafkah berarti memiliki penghasilan halal atau ikhtiar kerja yang jelas untuk memenuhi kebutuhan pokok.',
+        'Cek Kesehatan Pra-Nikah: Melakukan skrining kesehatan medis (seperti thalassemia, golongan darah, dan penyakit menular) merupakan bentuk ikhtiar menjaga keturunan.'
+      ],
+      practice: 'Susun anggaran kebutuhan bulanan pasca-nikah secara realistis dan selesaikan pelatihan/kursus pra-nikah sebelum melamar.',
+      source: hadith(5066)
+    },
+    {
+      id: 'kriteria-pasangan-taaruf-khitbah',
+      title: 'Kriteria Memilih Pasangan, Adab Ta\'aruf, & Khitbah',
+      category: 'Proses Menuju Nikah',
+      summary: 'Menimbang agama dan akhlak sebagai prioritas utama serta menjalani proses pengenalan (ta\'aruf) dan lamaran (khitbah) dengan terhormat.',
+      points: [
+        'Prioritas Agama & Akhlak (HR. Bukhari no. 5090): Harta, keturunan, dan rupa boleh dipertimbangkan, namun pilihlah yang baik agama dan akhlaknya agar rumah tangga penuh keberkahan.',
+        'Adab Ta\'aruf & Nazhor: Mengenal karakter, visi keluarga, dan riwayat kesehatan melalui perantara tepercaya atau didampingi wali—boleh melihat wajah dan telapak tangan calon saat khitbah tanpa khalwat (berduaan).',
+        'Khitbah Bukan Akad: Selama masih dalam masa lamaran (khitbah), keduanya tetap berstatus orang asing (ajnabi) yang wajib menjaga batas pergaulan hingga akad nikah sah terucap.'
+      ],
+      practice: 'Siapkan daftar pertanyaan visi hidup (ibadah, pengasuhan anak, keuangan, tempat tinggal) untuk didiskusikan saat ta\'aruf bersama wali.',
+      source: hadith(5090)
+    },
+    {
+      id: 'mahar-walimah-sederhana',
+      title: 'Mahar yang Memudahkan & Walimah Tanpa Utang Riba',
+      category: 'Persiapan Akad',
+      summary: 'Menghindari beban gengsi dan utang demi resepsi mewah dengan meneladani kesederhanaan mahar dan walimah Rasulullah ﷺ.',
+      points: [
+        'Keberkahan Mahar yang Ringan (HR. Ahmad): Sebaik-baik pernikahan adalah yang paling mudah dan tidak memberatkan pihak mana pun.',
+        'Walimah Sesuai Kemampuan (HR. Bukhari no. 2048): Nabi ﷺ bersabda kepada Abdurrahman bin Auf, "Adakanlah walimah meskipun hanya dengan seekor kambing"—mengutamakan syukur dan mengundang kerabat serta fakir miskin.',
+        'Larangan Berutang Riba untuk Pesta: Jangan mengawali rumah tangga dengan cicilan utang berbunga bertahun-tahun hanya demi memenuhi ekspektasi sosial.'
+      ],
+      practice: 'Sepakati konsep akad dan walimah yang sederhana, hangat, dan sesuai kemampuan dana tunai kedua keluarga.',
+      source: hadith(2048)
+    }
+  ]
+};
+
+export const duniaIslamModern: Course = {
+  id: 'dunia-islam-modern',
+  title: 'Peta & Sejarah Dunia Islam Modern',
+  description: 'Memahami perjalanan umat Islam pasca-kolonial hingga abad ke-21: kebangkitan di Timur Tengah, Asia Selatan, Afrika, Nusantara, serta dinamika minoritas Muslim di Barat.',
+  note: 'Memahami peta dunia Islam modern menumbuhkan kepedulian ukhuwah global, wawasan geopolitik yang seimbang, dan rasa syukur atas nikmat perdamaian di tanah air.',
+  lessons: [
+    {
+      id: 'pasca-kolonial-kebangkitan-islam',
+      title: 'Dampak Kolonialisme & Gelombang Kemerdekaan Negeri Muslim',
+      category: 'Sejarah Modern',
+      summary: 'Menelusuri bagaimana wilayah-wilayah Muslim bangkit dari penjajahan abad ke-19–20 dan membentuk negara-negara bangsa modern.',
+      points: [
+        'Runtuhnya Kekhalifahan Utsmaniyah (1924 M) & Batas Negara Baru: Wilayah dunia Islam terbagi menjadi puluhan negara bangsa dengan sistem hukum dan tantangan ekonomi yang beragam.',
+        'Gerakan Pembaruan Pendidikan & Sosial: Munculnya kesadaran memadukan ilmu agama dengan sains modern serta peran pesantren dan universitas seperti Al-Azhar dalam mencetak tokoh kemerdekaan.',
+        'Lahirnya Organisasi Kerja Sama Islam (OKI): Upaya negara-negara Muslim membangun solidaritas diplomatik, ekonomi, dan kemanusiaan di tingkat global.'
+      ],
+      practice: 'Pelajari sejarah kemerdekaan negeri-negeri Muslim agar lebih menghargai perjuangan para ulama dan pahlawan bangsa.',
+      source: quran('49/13')
+    },
+    {
+      id: 'keragaman-dunia-islam-global',
+      title: 'Wajah Umat Islam di Asia, Timur Tengah, Afrika, & Barat',
+      category: 'Peta Umat Global',
+      summary: 'Mayoritas umat Islam dunia saat ini tinggal di Asia (termasuk Indonesia, Pakistan, India, Bangladesh), dengan kontribusi budaya dan keilmuan yang sangat beragam.',
+      points: [
+        'Pusat Populasi di Asia & Afrika: Indonesia merupakan negara berpenduduk Muslim terbesar di dunia, disusul Asia Selatan (Pakistan, India, Bangladesh) serta negara-negara Afrika yang memiliki tradisi hafalan Al-Qur\'an sangat kuat.',
+        'Komunitas Muslim di Eropa & Amerika: Pertumbuhan masjid, lembaga halal, dan cendekiawan Muslim di Barat menunjukkan daya adaptasi Islam di tengah masyarakat majemuk.',
+        'Ukhuwah Melampaui Batas Suku & Bahasa (QS. Al-Hujurat: 13): Keragaman mazhab fiqih dan budaya antarbangsa Muslim adalah kekayaan yang perlu disikapi dengan saling mengenal.'
+      ],
+      practice: 'Kenali minimal tiga kontribusi positif komunitas Muslim di belahan dunia lain untuk memperluas wawasan ukhuwah.',
+      source: quran('3/103')
+    },
+    {
+      id: 'tantangan-kontemporer-umat',
+      title: 'Tantangan Kemanusiaan, Pendidikan, & Masa Depan Dunia Islam',
+      category: 'Refleksi Kontemporer',
+      summary: 'Mengenali tantangan nyata umat Islam hari ini—kesenjangan pendidikan, krisis pengungsi, islamofobia—dan peran generasi muda membangun peradaban.',
+      points: [
+        'Kesenjangan Literasi & Riset: Mengembalikan semangat iqra\' dan riset ilmiah agar negeri-negeri Muslim mandiri di bidang teknologi, pangan, dan kesehatan.',
+        'Solidaritas Kemanusiaan Global: Kepedulian nyata terhadap saudara yang tertimpa konflik atau krisis pangan di berbagai wilayah (termasuk Palestina, Yaman, dan pengungsi) melalui jalur resmi dan amanah.',
+        'Menghadapi Islamofobia dengan Akhlak & Karya: Menjawab prasangka buruk terhadap Islam melalui kontribusi sosial yang nyata, dialog cerdas, dan keteladanan damai.'
+      ],
+      practice: 'Dukung program pendidikan atau bantuan kemanusiaan global melalui lembaga resmi yang akuntabel serta terus tingkatkan kapasitas ilmu diri sendiri.',
+      source: quran('5/2')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -8674,4 +9010,11 @@ export const courseLinks = [
   { href: '/etika-ai-privasi', title: etikaAiPrivasi.title, description: etikaAiPrivasi.description },
   { href: '/ulama-nusantara', title: ulamaNusantara.title, description: ulamaNusantara.description },
   { href: '/baca-kitab-kuning', title: bacaKitabKuning.title, description: bacaKitabKuning.description },
+  { href: '/fiqh-minoritas-perantau', title: fiqhMinoritasPerantau.title, description: fiqhMinoritasPerantau.description },
+  { href: '/fiqh-disabilitas', title: fiqhDisabilitas.title, description: fiqhDisabilitas.description },
+  { href: '/kesehatan-olahraga-islam', title: kesehatanOlahragaIslam.title, description: kesehatanOlahragaIslam.description },
+  { href: '/seni-budaya-islam', title: seniBudayaIslam.title, description: seniBudayaIslam.description },
+  { href: '/fiqh-satwa-peliharaan', title: fiqhSatwaPeliharaan.title, description: fiqhSatwaPeliharaan.description },
+  { href: '/persiapan-pranikah', title: persiapanPranikah.title, description: persiapanPranikah.description },
+  { href: '/dunia-islam-modern', title: duniaIslamModern.title, description: duniaIslamModern.description },
 ];
