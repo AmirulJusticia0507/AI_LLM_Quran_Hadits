@@ -9425,6 +9425,198 @@ export const fiqhPenerbanganAntariksa: Course = {
   ]
 };
 
+export const kitabSafinatunNaja: Course = {
+  id: 'kitab-safinatun-naja',
+  title: 'Kitab Safinatun Naja (Fiqih Dasar Mazhab Syafi\'i)',
+  description: 'Ringkasan terstruktur kitab Safinatun Naja karya Syekh Salim bin Sumair al-Hadhrami: kaidah dasar Islam, bersuci, shalat, jenazah, hingga puasa.',
+  note: 'Safinatun Naja adalah kitab fiqih dasar mazhab Syafi\'i yang dipelajari secara luas di pesantren Nusantara. Ringkasan ini disajikan sebagai pengantar belajar bersama guru.',
+  lessons: [
+    {
+      id: 'safinah-dasar-islam-thaharah',
+      title: 'Fasal Awal: Rukun Islam, Iman, & Kaidah Dasar Bersuci',
+      category: 'Dasar & Thaharah',
+      summary: 'Membuka bahasan dengan lima rukun Islam, enam rukun iman, makna kalimat tauhid, tanda baligh, serta syarat istinja\' dan rukun wudhu.',
+      points: [
+        'Tanda-Tanda Baligh (3 Perkara): Sempurna umur 15 tahun Hijriah bagi laki-laki dan perempuan, keluar mani (ihtilam) bagi usia minimal 9 tahun, atau haid bagi perempuan usia minimal 9 tahun.',
+        'Rukun Wudhu (6 Perkara): Niat saat membasuh wajah, membasuh wajah, membasuh kedua tangan hingga siku, mengusap sebagian kepala, membasuh kedua kaki hingga mata kaki, dan tertib.',
+        'Jenis Najis (3 Tingkatan): Najis mughallazhah (anjing dan babi — dibasuh 7x salah satunya dengan tanah), najis mukhaffafah (kencing bayi laki-laki yang hanya minum ASI — cukup dipercikkan air), dan najis mutawassithah.'
+      ],
+      practice: 'Hafalkan 6 rukun wudhu dan 3 tingkatan najis dari Safinatun Naja beserta cara mensucikannya.',
+      source: quran('5/6')
+    },
+    {
+      id: 'safinah-syarat-rukun-shalat',
+      title: 'Fasal Shalat: Syarat Sah, 17 Rukun Shalat, & Pembatalnya',
+      category: 'Fasal Shalat',
+      summary: 'Safinatun Naja merinci 8 syarat sah shalat, 17 rukun shalat (termasuk tumakninah di 4 tempat), serta hal-hal yang membatalkan shalat.',
+      points: [
+        '17 Rukun Shalat dalam Safinatun Naja: Niat, berdiri bagi yang mampu, takbiratul ihram, membaca Al-Fatihah, rukuk, tumakninah dalam rukuk, iktidal, tumakninah dalam iktidal, sujud dua kali, tumakninah dalam sujud, duduk di antara dua sujud, tumakninah saat duduk, tasyahud akhir, duduk tasyahud akhir, shalawat kepada Nabi ﷺ, salam pertama, dan tertib.',
+        'Empat Tempat Wajib Tumakninah: Diam sejenak (sekadar membaca Subhanallah) saat rukuk, iktidal, sujud, dan duduk di antara dua sujud.',
+        'Pembatal Shalat (11 Perkara): Berhadats, terkena najis yang tidak dimaafkan, terbuka aurat (jika tidak segera ditutup), mengucapkan dua huruf yang bermakna sengaja, bergerak 3 kali berturut-turut, makan/minum, dan murtad.'
+      ],
+      practice: 'Periksa gerakan shalat harian Anda agar seluruh 4 tempat wajib tumakninah dilakukan dengan tenang dan tidak terburu-buru.',
+      source: hadith(757)
+    },
+    {
+      id: 'safinah-jenazah-puasa',
+      title: 'Fasal Jenazah & Puasa Ramadan dalam Safinatun Naja',
+      category: 'Jenazah & Puasa',
+      summary: 'Ringkasan kewajiban terhadap jenazah Muslim (4 perkara) serta syarat sah, rukun, dan pembatal puasa Ramadan menurut kitab Safinatun Naja.',
+      points: [
+        'Kewajiban atas Jenazah (4 Perkara Fardhu Kifayah): Memandikan, mengafani (minimal 1 lapis menutup seluruh tubuh, sunnah 3 lapis bagi laki-laki dan 5 lapis bagi perempuan), menshalatkan (7 rukun shalat jenazah), dan menguburkan.',
+        'Rukun Puasa (3 Perkara): Niat setiap malam sebelum fajar untuk puasa wajib, menahan diri dari segala pembatal sejak terbit fajar hingga terbenam matahari, dan orang yang berpuasa.',
+        'Syarat Wajib & Sah Puasa: Islam, berakal, suci dari haid/nifas, mampu berpuasa, dan mengetahui masuknya waktu puasa.'
+      ],
+      practice: 'Catat 7 rukun shalat jenazah dari Safinatun Naja (niat, berdiri, 4 takbir, Al-Fatihah, shalawat, doa mayit, salam) sebagai bekal amalan sosial.',
+      source: hadith(1333)
+    }
+  ]
+};
+
+export const kitabMatanTaqrib: Course = {
+  id: 'kitab-matan-taqrib',
+  title: 'Kitab Matan Taqrib / Fathul Qarib (Fiqih Syafi\'i Lengkap)',
+  description: 'Ringkasan kitab Al-Ghayah wat Taqrib karya Imam Abu Syuja\' al-Asfahani yang disyarahi dalam Fathul Qarib: thaharah, ibadah, muamalah, nikah, hingga peradilan.',
+  note: 'Matan Taqrib dan syarahnya Fathul Qarib merupakan kurikulum standar fiqih Syafi\'i di pesantren. Pelajarannya menekankan pembedaan antara rukun, syarat, dan sunnah.',
+  lessons: [
+    {
+      id: 'taqrib-thaharah-shalat',
+      title: 'Kitab Thaharah & Shalat: Pembagian Air hingga Shalat Jama\'-Qashar',
+      category: 'Ibadah',
+      summary: 'Imam Abu Syuja\' mengawali Matan Taqrib dengan pembagian 7 jenis air yang sah untuk bersuci dan rincian shalat fardhu serta shalat sunnah.',
+      points: [
+        'Tujuh Air yang Suci Mensucikan: Air hujan, air laut, air sungai, air sumur, air mata air, air salju, dan air embun; kemudian dibagi menjadi 4 kategori (suci mensucikan tidak makruh, suci mensucikan makruh/musyammas, suci tidak mensucikan/musta\'mal, dan mutanajjis).',
+        'Shalat Jama\' & Qashar Safar: Dibolehkan bagi musafir yang menempuh perjalanan mubah sejauh 16 farsakh (sekitar 81–88 km) dan bukan untuk maksiat.',
+        'Shalat Jamaah & Jum\'at: Menjelaskan syarat sah masjid/lokasi Jum\'at, dua khutbah, serta hukum makmum masbuk.'
+      ],
+      practice: 'Pelajari pembagian 4 jenis air dalam Matan Taqrib agar tidak ragu membedakan air suci mensucikan dengan air musta\'mal.',
+      source: quran('25/48')
+    },
+    {
+      id: 'taqrib-zakat-puasa-haji',
+      title: 'Kitab Zakat, Puasa, & Haji dalam Matan Taqrib',
+      category: 'Zakat, Puasa, Haji',
+      summary: 'Rincian harta wajib zakat (emas, perak, ternak, tanaman, perniagaan), ketentuan i\'tikaf, serta pembedaan rukun dan wajib haji.',
+      points: [
+        'Lima Harta Wajib Zakat: Hewan ternak (unta, sapi, kambing), emas dan perak (nisab 20 mitsqal emas ≈ 85 gr), tanaman makanan pokok, buah-buahan (kurma dan anggur), serta harta dagangan (urudh tijarah).',
+        'Delapan Golongan Mustahik (QS. At-Taubah: 60): Fakir, miskin, amil, muallaf, riqab, gharimin, fi sabilillah, dan ibnu sabil.',
+        'Pembedaan Rukun & Wajib Haji: Meninggalkan rukun haji (ihram, wukuf, tawaf, sai, tahallul, tertib) tidak bisa diganti dam, sedangkan meninggalkan wajib haji (ihram dari miqat, bermalam di Muzdalifah/Mina, melempar jumrah) wajib membayar dam.'
+      ],
+      practice: 'Gunakan kerangka Matan Taqrib untuk membedakan mana rukun dan mana wajib dalam ibadah haji dan umrah.',
+      source: quran('9/60')
+    },
+    {
+      id: 'taqrib-muamalah-munakahat',
+      title: 'Kitab Muamalah (Jual Beli) & Munakahat dalam Matan Taqrib',
+      category: 'Muamalah & Nikah',
+      summary: 'Mengurai syarat sah jual beli, larangan riba, akad gadai (rahn), sewa (ijarah), wakaf, hibah, hingga rukun nikah dan nafkah keluarga.',
+      points: [
+        'Tiga Syarat Barang Jual Beli: Suci zatnya, bermanfaat, dapat diserahterimakan, milik penjual/wakilnya, dan jelas diketahui kedua pihak (tidak gharar).',
+        'Khiyar (Hak Pilih dalam Jual Beli): Khiyar majelis (selama belum berpisah dari tempat akad), khiyar syarat (maksimal 3 hari), dan khiyar \'aib (jika ditemukan cacat tersembunyi).',
+        'Lima Rukun Nikah dalam Taqrib: Calon suami, calon istri, wali, dua orang saksi yang adil, dan shighat (ijab-qabul).'
+      ],
+      practice: 'Terapkan prinsip kejelasan akad dan khiyar \'aib dari Matan Taqrib saat bertransaksi jual beli daring maupun langsung.',
+      source: quran('2/275')
+    }
+  ]
+};
+
+export const kitabTalimulMutaallim: Course = {
+  id: 'kitab-talimul-mutaallim',
+  title: 'Kitab Ta\'limul Muta\'allim (Adab Menuntut Ilmu & Keberkahannya)',
+  description: 'Ringkasan kitab karya Syekh Burhanuddin az-Zarnuji tentang meluruskan niat belajar, adab memuliakan ilmu dan guru, memilih teman, serta menjaga hafalan.',
+  note: 'Ta\'limul Muta\'allim menekankan bahwa keberhasilan dan keberkahan ilmu tidak hanya ditentukan oleh kecerdasan, melainkan oleh adab, kesungguhan, dan doa.',
+  lessons: [
+    {
+      id: 'talim-niat-memilih-ilmu',
+      title: 'Meluruskan Niat Belajar & Memilih Ilmu, Guru, serta Teman',
+      category: 'Niat & Guru',
+      summary: 'Niat mencari ridha Allah dan menghilangkan kebodohan diri menjadi kunci utama, diikuti kehati-hatian memilih guru yang wara\' dan teman yang tekun.',
+      points: [
+        'Niat Belajar yang Benar: Menuntut ilmu untuk mencari ridha Allah, kebahagiaan akhirat, menghilangkan kebodohan diri dan umat, serta mensyukuri nikmat akal—bukan semata mencari pujian atau jabatan.',
+        'Memilih Guru yang Berilmu, Wara\', & Lebih Matang: Belajarlah kepada guru yang luas ilmunya, menjaga kehormatan diri (wara\'), dan sabar membimbing.',
+        'Memilih Teman Belajar: Pilihlah teman yang tekun, berakhlak baik, jujur, dan menjauhi teman yang pemalas atau suka membuang waktu.'
+      ],
+      practice: 'Perbarui niat sebelum membuka buku atau menghadiri kajian hari ini: "Saya belajar untuk memperbaiki diri dan memberi manfaat."',
+      source: hadith(1)
+    },
+    {
+      id: 'talim-memuliakan-ilmu-guru',
+      title: 'Mengagungkan Ilmu, Kitab, & Menghormati Guru (Ta\'zhimul \'Ilmi)',
+      category: 'Adab Pelajar',
+      summary: 'Syekh az-Zarnuji menegaskan bahwa seorang pelajar tidak akan memperoleh ilmu dan manfaatnya kecuali dengan memuliakan ilmu beserta ahli ilmu.',
+      points: [
+        'Adab kepada Guru: Tidak berjalan mendahului guru, tidak duduk di tempat guru, tidak memulai bicara sebelum diizinkan, dan tidak membantah dengan nada kasar.',
+        'Memuliakan Buku & Catatan Ilmu: Menjaga kitab dalam keadaan suci/bersih, tidak meletakkan barang sembarangan di atas buku ilmu, dan menulis catatan dengan rapi.',
+        'Syarat Meraih Ilmu (Syair Imam Syafi\'i dalam Ta\'lim): Kecerdasan, semangat tinggi, kesabaran, bekal biaya, bimbingan guru, dan waktu yang panjang.'
+      ],
+      practice: 'Jaga kerapian catatan belajar Anda dan doakan kebaikan bagi para guru yang pernah mengajarkan ilmu kepada Anda.',
+      source: quran('58/11')
+    },
+    {
+      id: 'talim-istiqamah-wara-hafalan',
+      title: 'Kesungguhan, Wara\', & Cara Menjaga Hafalan Agar Tidak Mudah Lupa',
+      category: 'Metode Belajar',
+      summary: 'Membangun konsistensi belajar di waktu emas (sahur dan antara Maghrib-Isya), menjauhi maksiat, serta memperbanyak muroja\'ah.',
+      points: [
+        'Tiga Kesungguhan (Jidd): Kesungguhan murid, guru, dan orang tua/wali yang mendoakan.',
+        'Waktu Terbaik Belajar & Mengulang: Waktu sahur (sepertiga malam akhir) dan waktu antara Maghrib dan Isya sangat dianjurkan untuk menghafal dan mengulang pelajaran.',
+        'Sebab Kuat vs Lemahnya Hafalan: Mengulang pelajaran, mengurangi makan berlebihan, shalat malam, membaca Al-Qur\'an dengan melihat mushaf menguatkan hafalan; sedangkan maksiat, kegelisahan duniawi berlebihan, dan kemalasan melemahkannya.'
+      ],
+      practice: 'Sisihkan 20 menit di waktu bakda Subuh atau bakda Maghrib khusus untuk mengulang pelajaran tanpa gangguan ponsel.',
+      source: quran('20/114')
+    }
+  ]
+};
+
+export const kitabNashaihulIbad: Course = {
+  id: 'kitab-nashaihul-ibad',
+  title: 'Kitab Nashaihul \'Ibad (Nasihat Penyucian Hati Karya Syekh Nawawi)',
+  description: 'Ringkasan kitab Nashaihul \'Ibad karya Syekh Nawawi al-Bantani yang menghimpun nasihat hikmah berpasangan dua hingga sepuluh perkara untuk hamba Allah.',
+  note: 'Nashaihul \'Ibad adalah syarah atas kumpulan atsar sahabat dan ulama salaf yang memadukan tauhid, akhlak, dan keikhlasan beramal.',
+  lessons: [
+    {
+      id: 'nashaihul-ibad-nasihat-dua-tiga',
+      title: 'Nasihat Berpasangan Dua & Tiga Perkara (Iman & Akhlak)',
+      category: 'Hikmah 2 & 3',
+      summary: 'Mengingat dua hal yang tak boleh dilupa (Allah dan kematian), dua hal yang harus dilupakan (kebaikan diri dan kesalahan orang lain), serta tiga tanda kebaikan.',
+      points: [
+        'Dua Hal yang Wajib Diingat & Dua Hal yang Wajib Dilupakan: Ingatlah selalu Allah dan kematian; lupakanlah kebaikan yang pernah engkau berikan kepada orang lain dan keburukan orang lain kepadamu.',
+        'Dua Perkara Paling Utama (Maqalah Pertama): Iman kepada Allah dan memberi manfaat kepada sesama Muslim (baik dengan harta, ilmu, tenaga, maupun ucapan baik).',
+        'Tiga Penjaga Hati di Akhir Zaman: Menjaga shalat berjamaah, memperbanyak istighfar, dan bersedekah secara tersembunyi.'
+      ],
+      practice: 'Latih hati hari ini untuk melupakan satu kebaikan yang pernah Anda lakukan agar terhindar dari ujub dan mengungkit pemberian.',
+      source: quran('2/264')
+    },
+    {
+      id: 'nashaihul-ibad-nasihat-empat-lima',
+      title: 'Nasihat Empat & Lima Perkara (Kehati-hatian & Zuhud)',
+      category: 'Hikmah 4 & 5',
+      summary: 'Membahas empat ciri orang beruntung, empat racun hati, serta lima kegelapan beserta lima pelita penerangnya.',
+      points: [
+        'Empat Tanda Kebahagiaan Hati: Mengingat dosa masa lalu dengan taubat, melupakan amal baik agar tetap ikhlas, memandang orang yang lebih tinggi dalam urusan agama, dan memandang orang yang lebih sederhana dalam urusan dunia.',
+        'Lima Kegelapan & Lima Penerangnya (Nasihat Abu Bakar ash-Shiddiq RA): Cinta dunia gelap dan penerangnya adalah takwa; dosa gelap dan penerangnya taubat; kubur gelap dan penerangnya kalimat La ilaha illallah; akhirat gelap dan penerangnya amal shalih; shirath gelap dan penerangnya keyakinan.',
+        'Menghindari Tergesa-gesa Kecuali dalam 5 Hal: Menyajikan makanan untuk tamu, mengurus jenazah, menikahkan anak gadis jika sudah ada calon sekufu, melunasi utang, dan bertaubat dari dosa.'
+      ],
+      practice: 'Evaluasi lima kegelapan dari nasihat Abu Bakar RA dan pilih satu penerang yang paling perlu Anda perkuat pekan ini.',
+      source: quran('59/18')
+    },
+    {
+      id: 'nashaihul-ibad-bekal-akhirat',
+      title: 'Nasihat Enam hingga Sepuluh Perkara: Bekal Menuju Akhirat',
+      category: 'Bekal Akhirat',
+      summary: 'Menutup rangkaian nasihat Syekh Nawawi al-Bantani tentang kesiapan menghadapi kematian, keutamaan sabar dalam ujian, dan menjaga kehormatan diri.',
+      points: [
+        'Bekal Terbaik di Sisi Allah: Takwa adalah bekal yang tidak pernah habis, akhlak mulia adalah teman perjalanan terbaik, dan qanaah adalah kekayaan yang tidak pernah berkurang.',
+        'Mengendalikan Nafsu Sebelum Mengkritik Orang Lain: Orang yang sibuk memperbaiki aib dirinya sendiri tidak akan punya waktu mencari-cari kesalahan saudaranya.',
+        'Penutup Nasihat Syekh Nawawi: Seluruh ilmu dan nasihat hanya akan bernilai jika diamalkan dengan ikhlas dan penuh harap kepada rahmat Allah.'
+      ],
+      practice: 'Pilih satu nasihat dari Nashaihul \'Ibad untuk dijadikan pengingat mingguan bersama keluarga di rumah.',
+      source: quran('2/197')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -9556,4 +9748,8 @@ export const courseLinks = [
   { href: '/fiqh-kelautan-nelayan', title: fiqhKelautanNelayan.title, description: fiqhKelautanNelayan.description },
   { href: '/perbandingan-mazhab-praktis', title: perbandinganMazhabPraktis.title, description: perbandinganMazhabPraktis.description },
   { href: '/fiqh-penerbangan-antariksa', title: fiqhPenerbanganAntariksa.title, description: fiqhPenerbanganAntariksa.description },
+  { href: '/kitab-safinatun-naja', title: kitabSafinatunNaja.title, description: kitabSafinatunNaja.description },
+  { href: '/kitab-matan-taqrib', title: kitabMatanTaqrib.title, description: kitabMatanTaqrib.description },
+  { href: '/kitab-talimul-mutaallim', title: kitabTalimulMutaallim.title, description: kitabTalimulMutaallim.description },
+  { href: '/kitab-nashaihul-ibad', title: kitabNashaihulIbad.title, description: kitabNashaihulIbad.description },
 ];
