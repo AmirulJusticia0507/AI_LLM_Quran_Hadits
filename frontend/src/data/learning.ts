@@ -9377,6 +9377,54 @@ export const perbandinganMazhabPraktis: Course = {
   ]
 };
 
+export const fiqhPenerbanganAntariksa: Course = {
+  id: 'fiqh-penerbangan-antariksa',
+  title: 'Fiqih Penerbangan & Ibadah di Pesawat Udara',
+  description: 'Panduan bersuci di kabin pesawat, menentukan arah kiblat dan waktu shalat di udara, tata cara shalat di kursi pesawat, serta puasa saat melintasi zona waktu.',
+  note: 'Perjalanan udara jarak jauh tetap menjaga kewajiban shalat dan puasa dengan kemudahan rukhsah safar tanpa membahayakan keselamatan penerbangan.',
+  lessons: [
+    {
+      id: 'wudhu-tayamum-kabin-pesawat',
+      title: 'Wudhu di Lavatory Kabin & Kapan Boleh Tayamum di Pesawat',
+      category: 'Bersuci di Udara',
+      summary: 'Penumpang dapat berwudhu dengan air secukupnya di toilet pesawat atau bertayamum jika air habis, dilarang berdiri karena turbulensi, atau antrean panjang menjelang habis waktu.',
+      points: [
+        'Hemat Air & Menjaga Kebersihan Lavatory: Gunakan air secukupnya dengan botol semprot atau tangan agar air tidak membasahi lantai toilet pesawat; boleh mengusap khuf/kaus kaki tebal yang memenuhi syarat jika dipakai dalam keadaan suci.',
+        'Kapan Boleh Tayamum: Jika air tidak tersedia, kondisi medis/turbulensi melarang ke toilet, atau waktu shalat hampir habis; tepuk debu halus yang menempel pada kursi/dinding kabin yang bersih.',
+        'Memakai Sabuk Pengaman Saat Turbulensi: Keselamatan jiwa didahulukan—jika tanda sabuk pengaman menyala dan belum sempat ke toilet, shalat tetap dikerjakan di kursi sesuai keadaan (atau jama\' ta\'khir jika masih memungkinkan).'
+      ],
+      practice: 'Biasakan berwudhu di ruang tunggu bandara sebelum naik pesawat dan pakai kaus kaki bersih agar lebih mudah menjaga kesucian selama penerbangan.',
+      source: quran('5/6')
+    },
+    {
+      id: 'shalat-kiblat-kursi-pesawat',
+      title: 'Shalat di Kursi Pesawat & Menentukan Arah Kiblat di Udara',
+      category: 'Shalat di Pesawat',
+      summary: 'Utamakan shalat berdiri di ruang kosong yang diizinkan awak kabin atau menggunakan jama\' di bandara; jika harus shalat di kursi, menghadaplah semampunya.',
+      points: [
+        'Prioritaskan Shalat Berdiri & Jama\'-Qashar: Jika memungkinkan, jama\' shalat sebelum berangkat atau setelah mendarat (jama\' taqdim/ta\'khir), atau shalat berdiri di area kosong kabin bila diizinkan awak pesawat.',
+        'Shalat di Kursi Saat Terpaksa: Apabila tidak ada ruang berdiri atau sabuk pengaman harus terpasang, shalatlah duduk di kursi dengan isyarat rukuk dan sujud (posisi sujud lebih rendah daripada rukuk).',
+        'Arah Kiblat di Pesawat: Cek arah rute penerbangan melalui layar peta (in-flight map) untuk memperkirakan arah Makkah saat memulai takbiratul ihram.'
+      ],
+      practice: 'Rencanakan waktu shalat sebelum penerbangan panjang dengan mengecek jadwal mendarat dan kemungkinan jama\' taqdim atau ta\'khir.',
+      source: hadith(1117)
+    },
+    {
+      id: 'puasa-lintas-zona-waktu',
+      title: 'Waktu Shalat & Puasa Ramadan Saat Melintasi Zona Waktu',
+      category: 'Lintas Zona Waktu',
+      summary: 'Di atas awan, waktu shalat dan berbuka puasa mengikuti posisi nyata matahari yang dilihat dari jendela pesawat atau garis lintang yang sedang dilewati.',
+      points: [
+        'Patokan Matahari Nyata di Ketinggian: Saat berpuasa di pesawat, jangan berbuka hanya karena jam tangan sudah menunjukkan pukul 18.00 di kota asal atau kota tujuan jika matahari masih tampak terang di luar jendela.',
+        'Berbuka Saat Matahari Terbenam di Horizon Pesawat: Ketika bulatan matahari sudah benar-benar terbenam di ufuk yang terlihat dari kabin, barulah waktu Maghrib masuk.',
+        'Penerbangan Sangat Panjang ke Arah Barat/Timur: Jika durasi siang di udara menjadi lebih dari 20 jam atau sangat singkat, tetap ikuti pergerakan matahari selama mampu; bila sangat memberatkan musafir, diperbolehkan berbuka dan mengqadha di hari lain (QS. Al-Baqarah: 185).'
+      ],
+      practice: 'Saat bepergian jauh di bulan Ramadan, catat rute dan zona waktu serta manfaatkan rukhsah musafir bila perjalanan sangat melelahkan.',
+      source: quran('2/185')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -9507,4 +9555,5 @@ export const courseLinks = [
   { href: '/fiqh-yatim-adopsi', title: fiqhYatimAdopsi.title, description: fiqhYatimAdopsi.description },
   { href: '/fiqh-kelautan-nelayan', title: fiqhKelautanNelayan.title, description: fiqhKelautanNelayan.description },
   { href: '/perbandingan-mazhab-praktis', title: perbandinganMazhabPraktis.title, description: perbandinganMazhabPraktis.description },
+  { href: '/fiqh-penerbangan-antariksa', title: fiqhPenerbanganAntariksa.title, description: fiqhPenerbanganAntariksa.description },
 ];

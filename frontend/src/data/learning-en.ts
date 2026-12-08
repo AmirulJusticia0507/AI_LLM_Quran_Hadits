@@ -57,6 +57,7 @@ export const courseEnglish: Record<string, { title: string; description: string;
   'fiqh-yatim-adopsi': { title: 'Orphan Care, Kafalah, & Adoption Rules in Islam', description: 'Virtues of supporting orphans, kafalah vs lineage-altering adoption, mahram boundaries, and protecting orphan property.', note: 'Islam strongly encourages caring for orphans while preserving their biological lineage (Qur’an 33:4–5).' },
   'fiqh-kelautan-nelayan': { title: 'Maritime Fiqh, Fishermen, & Worship at Sea', description: 'Purity of seawater, permissibility of seafood, prayer and qibla on moving vessels, and stewardship of ocean ecosystems.', note: 'Seawater is pure and its catch is lawful without ritual slaughter (Sunan Abi Dawud).' },
   'perbandingan-mazhab-praktis': { title: 'Practical Comparison of the Four Sunni Schools', description: 'Concrete examples of scholarly differences among Hanafi, Maliki, Shafi‘i, and Hanbali fiqh in daily worship to foster mutual respect.', note: 'Differences among the four schools stem from rigorous scholarship on valid evidence, never personal whim.' },
+  'fiqh-penerbangan-antariksa': { title: 'Aviation Fiqh & Worship Aboard Aircraft', description: 'Practical guidance for purification in cabins, determining prayer times and qibla mid-flight, seated prayer, and fasting across time zones.', note: 'Long-haul air travel preserves the obligation of prayer and fasting with traveler concessions and safety first.' },
 };
 
 export const categoryEnglish: Record<string, string> = {
