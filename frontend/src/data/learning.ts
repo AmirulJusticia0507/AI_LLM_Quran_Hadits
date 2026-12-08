@@ -7899,6 +7899,108 @@ export const sahabiyahTeladan: Course = {
   ]
 };
 
+export const shalatJumat: Course = {
+  id: 'shalat-jumat',
+  title: 'Shalat Jum\'at & Khutbah Kontekstual (Akhir Tahun & Akhir Zaman)',
+  description: 'Panduan fiqih & adab Shalat Jum\'at, rukun khutbah yang ringkas namun menggugah, serta inspirasi naskah khutbah segar untuk realita akhir tahun dan tantangan akhir zaman.',
+  note: 'Khutbah Jum\'at disyariatkan untuk mengingatkan dan menggerakkan umat dengan bahasa yang ringkas, jernih, dan membumi (HR. Muslim). Materi di bawah memadukan fiqih Jum\'at dan kerangka khutbah kontekstual agar mimbar tidak monoton.',
+  lessons: [
+    {
+      id: 'fiqih-adab-jumat',
+      title: 'Fiqih, Syarat, & Adab Shalat Jum\'at',
+      category: 'Fiqih Jum\'at',
+      summary: 'Shalat Jum\'at wajib bagi Muslim laki-laki baligh, berakal, merdeka, dan mukim; disertai sunnah mandi, datang awal, membaca Al-Kahfi, dan menyimak khutbah dengan tenang.',
+      points: [
+        'Kewajiban & Kedudukan (QS. Al-Jumu\'ah: 9): Ketika adzan Jum\'at dikumandangkan, tinggalkan transaksi duniawi dan bersegeralah mengingat Allah dengan khusyuk.',
+        'Sunnah Persiapan Hari Jum\'at: Mandi Jum\'at, membersihkan diri, memakai pakaian terbaik dan wewangian, berangkat lebih awal dengan berjalan kaki jika memungkinkan, serta memperbanyak shalawat kepada Nabi ﷺ.',
+        'Adab Saat Khutbah Berlangsung (HR. Bukhari no. 934): Wajib diam dan menyimak khutbah; bahkan menegur orang lain dengan ucapan "diamlah" saat khatib berkhutbah dapat menghilangkan keutamaan pahala Jum\'at.',
+        'Amalan Pengiring: Membaca Surah Al-Kahfi pada malam atau hari Jum\'at serta memanfaatkan waktu mustajab doa di antara duduknya imam hingga selesai shalat atau di akhir waktu Ashar menjelang Maghrib (HR. Muslim no. 854).'
+      ],
+      practice: 'Datang minimal 15 menit sebelum adzan Jum\'at, nonaktifkan notifikasi ponsel, dan sisihkan waktu di akhir Ashar hari Jum\'at untuk berdoa.',
+      source: quran('62/9'),
+      extraReferences: [
+        hadith(934),
+        { label: 'Sahih Muslim no. 854 (Keutamaan Hari Jum\'at)', href: 'https://sunnah.com/muslim:854' }
+      ]
+    },
+    {
+      id: 'rukun-khutbah-tidak-monoton',
+      title: 'Rukun Khutbah & Seni Mimbar agar Tidak Monoton',
+      category: 'Panduan Khatib',
+      summary: 'Pahami lima rukun khutbah Jum\'at dan teladan Nabi ﷺ yang menyampaikan khutbah ringkas, padat makna, serta menyentuh persoalan nyata jamaah.',
+      points: [
+        'Lima Rukun Khutbah (Mazhab Syafi\'i): (1) Mengucapkan hamdalah (pujian kepada Allah), (2) Bershalawat kepada Nabi Muhammad ﷺ, (3) Berwasiat taqwa pada khutbah pertama dan kedua, (4) Membaca minimal satu ayat Al-Qur\'an yang utuh maknanya pada salah satu khutbah, dan (5) Mendoakan kaum mukminin pada khutbah kedua.',
+        'Ringkas Namun Mengena (HR. Muslim no. 869): Nabi ﷺ menegaskan bahwa panjangnya shalat dan ringkasnya khutbah merupakan tanda kefaqihan seorang khatib. Durasi ideal 10–15 menit yang fokus jauh lebih efektif daripada khutbah panjang yang melelahkan jamaah.',
+        'Satu Khutbah, Satu Masalah Nyata: Hindari menumpuk terlalu banyak topik dalam satu Jum\'at. Angkat satu persoalan aktual yang dialami jamaah (keluarga, amanah kerja, tekanan ekonomi, atau fitnah digital), lalu hadirkan solusi Al-Qur\'an dan Hadits.',
+        'Bahasa Mengayomi & Solutif: Mimbar Jum\'at adalah ruang penguatan iman dan persaudaraan, bukan ajang mencela, berpolemik kasar, atau mengulang teks kaku tanpa menyentuh hati pendengar.'
+      ],
+      practice: 'Bagi khatib atau pengurus DKM, susun kalender tema khutbah bulanan yang memadukan pengingat akhirat dengan solusi persoalan harian jamaah.',
+      source: { label: 'Sahih Muslim no. 869 (Khutbah Ringkas & Shalat Panjang)', href: 'https://sunnah.com/muslim:869' }
+    },
+    {
+      id: 'khutbah-muhasabah-akhir-tahun',
+      title: 'Khutbah Akhir Tahun: Muhasabah Umur, Amanah, & Waktu',
+      category: 'Tema Akhir Tahun',
+      summary: 'Kerangka khutbah refleksi akhir tahun yang mengajak jamaah mengevaluasi kualitas ibadah, tanggung jawab sosial, dan penggunaan waktu sebelum tahun berganti.',
+      points: [
+        'Pembuka Khutbah I (QS. Al-Hasyr: 18): Ingatkan jamaah bahwa pergantian tahun bukan sekadar bergantinya angka kalender, melainkan berkurangnya jatah umur dan semakin dekatnya perjumpaan dengan Allah.',
+        'Tiga Audit Akhir Tahun: (1) Audit Ibadah — apakah shalat wajib, tilawah, dan doa kita membaik dibanding awal tahun? (2) Audit Amanah & Utang — adakah hak sesama, janji, atau utang yang belum diselesaikan? (3) Audit Waktu (QS. Al-Asr) — berapa jam waktu kita habis di layar hiburan dibanding untuk ilmu dan keluarga?',
+        'Menyikapi Perayaan Pergantian Tahun: Arahkan jamaah untuk tidak larut dalam pemborosan atau kelalaian, melainkan menggantinya dengan syukur, doa kebaikan, dan menyantuni sesama.',
+        'Penutup Khutbah II: Tutup dengan doa memohon ampunan atas kelalaian setahun yang lalu, keberkahan rezeki yang halal, dan keteguhan istiqamah di tahun mendatang.'
+      ],
+      practice: 'Gunakan kerangka 3 audit (ibadah, amanah, waktu) sebagai inti khutbah akhir tahun berdurasi 12 menit atau bahan refleksi pribadi bersama keluarga.',
+      source: quran('59/18'),
+      extraReferences: [quran('103/1-3')]
+    },
+    {
+      id: 'khutbah-akhir-zaman-fitnah-digital',
+      title: 'Khutbah Akhir Zaman: Fitnah Layar, Hoaks, & Krisis Amanah',
+      category: 'Tema Akhir Zaman',
+      summary: 'Mengaitkan peringatan Nabi ﷺ tentang fitnah akhir zaman dengan realita era digital: derasnya hoaks, adu domba algoritma, dan mudahnya manusia kehilangan adab.',
+      points: [
+        'Relevansi Hadits Fitnah (HR. Muslim no. 118): Nabi ﷺ mengingatkan akan datangnya fitnah seperti potongan malam yang gelap, di mana seseorang beriman di pagi hari namun tergelincir di sore hari—sebuah pengingat untuk bersegera beramal dan menjaga iman.',
+        'Fitnah di Genggaman Tangan: Di akhir zaman, ujian iman sering masuk lewat layar ponsel berupa kabar bohong, ujaran kebencian, pamer kemewahan, hingga konten yang merusak kehormatan keluarga.',
+        'Benteng Tabayyun (QS. Al-Hujurat: 6): Ajak jamaah membiasakan saring sebelum sharing, tidak mudah menghakimi sesama Muslim hanya dari potongan video atau narasi provokatif.',
+        'Mengingatkan Tanpa Menakut-nakuti Kosong: Pembahasan akhir zaman di mimbar bukan untuk berspekulasi tentang tanggal kiamat, melainkan untuk membangkitkan kewaspadaan moral, kejujuran, dan amal shalih.'
+      ],
+      practice: 'Ajak jamaah berkomitmen melakukan verifikasi berita sebelum menyebarkannya dan menjaga jempol dari komentar yang menyakiti sesama.',
+      source: quran('49/6'),
+      extraReferences: [
+        { label: 'Sahih Muslim no. 118 (Bersegera Beramal Sebelum Fitnah)', href: 'https://sunnah.com/muslim:118' }
+      ]
+    },
+    {
+      id: 'khutbah-akhir-zaman-ekonomi-mental',
+      title: 'Khutbah Akhir Zaman: Menjaga Kehalalan Harta & Ketenangan Jiwa',
+      category: 'Tema Akhir Zaman',
+      summary: 'Khutbah yang menyentuh kegelisahan ekonomi jamaah hari ini: godaan pinjaman ribawi, judi online, dan krisis mental, dengan solusi tawakal dan solidaritas masjid.',
+      points: [
+        'Ujian Harta di Akhir Zaman (HR. Bukhari no. 2059): Nabi ﷺ memperingatkan akan datangnya masa ketika orang tidak lagi peduli apakah hartanya diperoleh dari jalan halal atau haram.',
+        'Menyentuh Realita Jamaah: Banyak keluarga tertekan oleh biaya hidup akhir tahun, cicilan, godaan pinjaman berbunga tinggi, serta maraknya judi online yang merusak rumah tangga.',
+        'Solusi Qur\'ani (QS. Ath-Thalaq: 2–3): Taqwa dan tawakal melahirkan jalan keluar serta ketenangan batin; rezeki yang sedikit namun halal dan berkah jauh lebih menyelamatkan daripada limpahan harta yang mengundang kegelisahan.',
+        'Solidaritas Sosial Masjid: Ajak jamaah yang diberi kelapangan untuk peka membantu tetangga yang kesulitan melalui infaq, zakat, dan membuka akses usaha halal.'
+      ],
+      practice: 'Padukan khutbah bertema ekonomi ini dengan gerakan nyata masjid, seperti kotak pangan jamaah atau pendampingan literasi keuangan bebas riba dan bebas judi.',
+      source: hadith(2059),
+      extraReferences: [quran('65/2-3')]
+    },
+    {
+      id: 'khutbah-ketahanan-keluarga-masjid',
+      title: 'Khutbah Solutif: Ketahanan Keluarga & Masjid sebagai Ruang Aman',
+      category: 'Tema Akhir Zaman',
+      summary: 'Menutup rangkaian pengingat dengan langkah membangun benteng keluarga (QS. At-Tahrim: 6) dan menjadikan masjid sebagai pusat solusi umat, bukan sekadar seremonial mingguan.',
+      points: [
+        'Benteng Pertama Adalah Rumah (QS. At-Tahrim: 6): Di tengah derasnya arus nilai asing dan kesibukan kerja hingga akhir tahun, orang tua wajib menjaga iman, akhlak, dan komunikasi hangat bersama anak.',
+        'Hadir Secara Utuh di Rumah: Ingatkan para ayah agar tidak hanya hadir secara finansial, tetapi juga hadir secara emosional dan spiritual—menjadi teladan shalat dan kelembutan di rumah.',
+        'Masjid Ramah Jamaah: Dorong pengurus dan jamaah menjadikan masjid sebagai tempat yang menyejukkan bagi anak muda, pekerja, dan musafir—bukan hanya ramai saat Jum\'at lalu sepi di hari biasa.',
+        'Pesan Penutup: Perubahan zaman tidak bisa dihentikan, tetapi iman, keluarga yang hangat, dan jamaah yang saling menguatkan akan menjaga umat tetap kokoh.'
+      ],
+      practice: 'Berikan tantangan praktis di akhir khutbah: luangkan minimal 15 menit tanpa gawai setiap malam untuk berbincang, mengaji, dan mendoakan keluarga.',
+      source: quran('66/6')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -8000,4 +8102,5 @@ export const courseLinks = [
   { href: '/otentisitas-wahyu', title: otentisitasWahyu.title, description: otentisitasWahyu.description },
   { href: '/fiqh-talak-iddah', title: fiqhTalakIddah.title, description: fiqhTalakIddah.description },
   { href: '/sahabiyah-teladan', title: sahabiyahTeladan.title, description: sahabiyahTeladan.description },
+  { href: '/shalat-jumat', title: shalatJumat.title, description: shalatJumat.description },
 ];

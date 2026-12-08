@@ -62,7 +62,7 @@ function getCourseCategory(href: string): CategoryKey {
   if (['/ulumul-quran', '/ilmu-tafsir', '/ilmu-qiraat', '/tajweed', '/iqro', '/asbabun-nuzul', '/kosakata-quran', '/otentisitas-wahyu', '/metode-tahfidz', '/tadabbur-juz-amma', '/tadabbur-surat-pilihan', '/kisah-pilihan-quran', '/nahwu-dasar', '/sharaf-dasar', '/balaghoh', '/kaligrafi-islam', '/sains'].includes(href)) {
     return 'Al-Qur\'an & Bahasa';
   }
-  if (['/fiqh', '/ushul-fiqh', '/qawaid-fiqhiyyah', '/fiqh-thaharah', '/shalat-sunnah', '/fiqh-jamaah-sujud', '/fiqh-safar', '/fiqh-ramadan', '/fiqh-hari-raya', '/zakat-kontemporer', '/fiqh-haji-umrah', '/fiqh-qurban-aqiqah', '/jenazah-praktis', '/fiqh-pasien', '/fiqh-darah-wanita', '/fiqh-sumpah-kaffarah', '/fiqh-talak-iddah', '/fiqh-sembelihan-halal', '/makanan-halal', '/medis', '/ilmu-falak'].includes(href)) {
+  if (['/fiqh', '/ushul-fiqh', '/qawaid-fiqhiyyah', '/fiqh-thaharah', '/shalat-sunnah', '/shalat-jumat', '/fiqh-jamaah-sujud', '/fiqh-safar', '/fiqh-ramadan', '/fiqh-hari-raya', '/zakat-kontemporer', '/fiqh-haji-umrah', '/fiqh-qurban-aqiqah', '/jenazah-praktis', '/fiqh-pasien', '/fiqh-darah-wanita', '/fiqh-sumpah-kaffarah', '/fiqh-talak-iddah', '/fiqh-sembelihan-halal', '/makanan-halal', '/medis', '/ilmu-falak'].includes(href)) {
     return 'Fiqh & Ibadah';
   }
   if (['/muamalah', '/ekonomi-syariah', '/wakaf', '/fiqh-properti-gadai', '/fiqh-ketenagakerjaan', '/fiqh-kontemporer', '/fiqh-digital', '/fiqh-jinayat-hudud', '/fiqh-sosial-kemanusiaan', '/siyasah', '/integritas', '/lingkungan', '/kepemimpinan-islami', '/lembaga-islam-indonesia'].includes(href)) {
