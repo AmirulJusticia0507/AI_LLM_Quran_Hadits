@@ -8897,6 +8897,294 @@ export const duniaIslamModern: Course = {
   ]
 };
 
+export const fiqhPakaianPerhiasan: Course = {
+  id: 'fiqh-pakaian-perhiasan',
+  title: 'Fiqih Pakaian, Perhiasan, & Penampilan Muslim',
+  description: 'Batasan aurat laki-laki dan perempuan, hukum emas dan sutra bagi laki-laki, adab berhias tanpa tabarruj, serta perbedaan pendapat ulama tentang isbal.',
+  note: 'Pakaian dalam Islam berfungsi menutup aurat, menjaga kehormatan, dan memuliakan penampilan tanpa kesombongan (QS. Al-A\'raf: 26).',
+  lessons: [
+    {
+      id: 'batas-aurat-pakaian-syari',
+      title: 'Fungsi Pakaian & Batasan Aurat Laki-Laki dan Perempuan',
+      category: 'Adab Berpakaian',
+      summary: 'Pakaian takwa mencakup ketenangan batin dan busana lahiriah yang menutup aurat secara sopan, tidak tipis menerawang, dan tidak ketat membentuk lekuk tubuh.',
+      points: [
+        'Aurat Laki-Laki (Jumhur Ulama): Antara pusar hingga lutut saat di hadapan orang lain, dan menutup bahu ketika shalat bila mampu (HR. Bukhari no. 359).',
+        'Aurat Perempuan di Hadapan Non-Mahram (Jumhur): Seluruh tubuh selain wajah dan kedua telapak tangan (merujuk QS. An-Nur: 31 dan HR. Abu Dawud no. 4104); pakaian longgar dan tidak transparan.',
+        'Pakaian Takwa (QS. Al-A\'raf: 26): Berpakaian rapi dan bersih di masjid atau ruang publik adalah bentuk syukur atas nikmat Allah, bukan untuk berbangga diri.'
+      ],
+      practice: 'Periksa kembali kelengkapan busana harian agar nyaman, bersih, dan menutup aurat dengan sempurna saat shalat maupun beraktivitas.',
+      source: quran('7/26')
+    },
+    {
+      id: 'emas-sutra-isbal-ikhtilaf',
+      title: 'Hukum Emas & Sutra bagi Laki-Laki serta Ikhtilaf Seputar Isbal',
+      category: 'Perhiasan & Pakaian',
+      summary: 'Laki-laki Muslim dilarang memakai emas dan kain sutra murni, sementara dalam masalah menjulurkan kain di bawah mata kaki (isbal) terdapat rincian perbedaan ulama.',
+      points: [
+        'Emas & Sutra Khusus Perempuan (HR. Tirmidzi no. 1720): Nabi ﷺ mengharamkan emas dan sutra murni bagi laki-laki umatnya dan menghalalkannya bagi perempuan; laki-laki boleh memakai cincin perak.',
+        'Perbedaan Pendapat Soal Isbal (Menjulurkan Kain di Bawah Mata Kaki): Sebagian ulama (merujuk HR. Bukhari no. 5787) melarang isbal secara mutlak bagi laki-laki; sementara mazhab Syafi\'i dan jumhur ulama membedakan: haram jika disertai kesombongan (khuyala\') dan makruh/khilaful aula jika tanpa kesombongan (merujuk kisah Abu Bakar RA dalam HR. Bukhari no. 3665).',
+        'Sikap Bijak: Hindari memanjangkan celana/sarung melebihi mata kaki untuk kehati-hatian, namun jangan mudah memvonis sesama Muslim dalam masalah khilafiyah.'
+      ],
+      practice: 'Jauhi perhiasan emas dan pakaian sutra bagi laki-laki, serta jaga kebersihan ujung celana/sarung agar tidak terkena najis jalanan.',
+      source: hadith(3665)
+    },
+    {
+      id: 'adab-berhias-tanpa-tabarruj',
+      title: 'Adab Berhias, Larangan Tabarruj, & Mengubah Ciptaan Allah',
+      category: 'Penampilan',
+      summary: 'Islam menganjurkan kerapian dan kebersihan (fitrah), namun melarang berhias berlebihan untuk memikat non-mahram serta mengubah ciptaan Allah secara permanen.',
+      points: [
+        'Sunnah Fitrah (HR. Bukhari no. 5889): Memotong kuku, mencukur bulu ketiak dan kemaluan, merapikan kumis, serta bersiwak/gosok gigi adalah bagian dari kebersihan diri.',
+        'Larangan Mengubah Ciptaan Allah (HR. Bukhari no. 5931): Nabi ﷺ melarang membuat tato permanen, mengikir gigi demi kecantikan, dan menyambung rambut (sanggul rambut manusia/palsu) yang menipu.',
+        'Menghindari Tabarruj (QS. Al-Ahzab: 33): Berhias di hadapan suami bernilai ibadah, sedangkan berhias mencolok di ruang publik untuk memikat perhatian non-mahram dilarang.'
+      ],
+      practice: 'Biasakan menjaga kebersihan kuku, gigi, dan aroma tubuh dengan wewangian yang tidak berlebihan sebelum keluar rumah atau ke masjid.',
+      source: hadith(5889)
+    }
+  ]
+};
+
+export const fiqhUtangPiutang: Course = {
+  id: 'fiqh-utang-piutang',
+  title: 'Fiqih Utang-Piutang, Catatan Akad, & Penundaan Bayar',
+  description: 'Kewajiban mencatat utang (QS. Al-Baqarah: 282), dosa menunda pembayaran saat mampu, adab memberi kelonggaran kepada yang kesulitan, dan penyelesaian utang wafat.',
+  note: 'Utang adalah amanah berat yang tetap dituntut pertanggungjawabannya hingga akhirat jika tidak dilunasi atau diikhlaskan (HR. Muslim no. 1886).',
+  lessons: [
+    {
+      id: 'kewajiban-mencatat-utang',
+      title: 'Adab Mencatat Utang & Menghindari Riba (QS. Al-Baqarah: 282)',
+      category: 'Akad Utang',
+      summary: 'Ayat terpanjang dalam Al-Qur\'an secara khusus memerintahkan pencatatan utang-piutang dan menghadirkan saksi demi mencegah perselisihan di kemudian hari.',
+      points: [
+        'Catat Nominal & Jatuh Tempo (QS. Al-Baqarah: 282): Baik utang kecil maupun besar, tulis jumlah, tanggal pinjam, dan rencana waktu pelunasan yang disepakati.',
+        'Setiap Pinjaman yang Menarik Keuntungan adalah Riba: Pemberi pinjaman tidak boleh mensyaratkan tambahan bunga atau hadiah dalam akad qardh (pinjaman kebaikan).',
+        'Jangan Merasa Tersinggung Diminta Mencatat: Pencatatan bukan tanda tidak percaya, melainkan bentuk menjalankan perintah Allah untuk menjaga persaudaraan.'
+      ],
+      practice: 'Catat seluruh utang dan piutang Anda di buku atau catatan digital keluarga agar tidak ada hak sesama yang terlupa.',
+      source: quran('2/282')
+    },
+    {
+      id: 'dosa-menunda-bayar-utang',
+      title: 'Dosa Menunda Pembayaran Saat Mampu & Memberi Kelonggaran',
+      category: 'Etika Pelunasan',
+      summary: 'Menunda pembayaran utang padahal sudah memiliki kemampuan adalah kezaliman; sebaliknya memberi tangguh kepada yang benar-benar kesulitan bernilai sedekah.',
+      points: [
+        'Menunda Saat Mampu adalah Kezaliman (HR. Bukhari no. 2287): "Penundaan pembayaran utang oleh orang yang mampu adalah kezaliman"—tidak pantas bergaya hidup mewah sementara utang jatuh tempo diabaikan.',
+        'Memberi Kelonggaran (QS. Al-Baqarah: 280): Jika peminjam benar-benar kesulitan, berilah tangguh hingga ia lapang atau sedekahkan sebagian/seluruhnya.',
+        'Etika Menagih & Berkomunikasi: Penagih menjaga adab tanpa teror atau mempermalukan di depan umum; peminjam bersikap jujur mengabari kondisi dan mencicil sesuai kemampuan.'
+      ],
+      practice: 'Prioritaskan melunasi utang jatuh tempo begitu menerima penghasilan sebelum membelanjakan untuk kebutuhan sekunder.',
+      source: hadith(2287)
+    },
+    {
+      id: 'utang-orang-meninggal-dunia',
+      title: 'Penyelesaian Utang Ketika Peminjam Meninggal Dunia',
+      category: 'Amanah Akhirat',
+      summary: 'Sebelum harta warisan dibagikan kepada ahli waris, kewajiban pertama atas harta peninggalan adalah biaya pemakaman yang wajar dan pelunasan utang.',
+      points: [
+        'Urutan Pembagian Tirkah (QS. An-Nisa: 11): Harta peninggalan mayit digunakan untuk biaya pengurusan jenazah, pelunasan utang, pelaksanaan wasiat (maksimal 1/3), baru kemudian dibagi sebagai warisan.',
+        'Bahaya Utang Tak Terlunasi (HR. Bukhari no. 2295): Jiwa seorang mukmin tergantung karena utangnya sampai utang tersebut dilunasi.',
+        'Peran Keluarga & Ahli Waris: Ahli waris dianjurkan segera mengumumkan kepada kerabat dan rekan jika ada piutang almarhum yang belum terselesaikan agar segera dibereskan.'
+      ],
+      practice: 'Simpan daftar kontak pemberi pinjaman atau piutang di tempat yang diketahui pasangan/keluarga inti.',
+      source: hadith(2295)
+    }
+  ]
+};
+
+export const fiqhKosmetikObat: Course = {
+  id: 'fiqh-kosmetik-obat',
+  title: 'Fiqih Kosmetik, Skincare, & Bahan Obat Halal',
+  description: 'Titik kritis kehalalan kosmetik dan skincare: alkohol/etanol dalam parfum, kolagen dan bahan hewani, sifat tembus air (wudhu-friendly), serta obat modern.',
+  note: 'Kosmetik yang menempel di kulit saat shalat harus suci dari najis dan tidak menghalangi sampainya air wudhu ke kulit (MUI Fatwa No. 26/2013).',
+  lessons: [
+    {
+      id: 'titik-kritis-kosmetik-skincare',
+      title: 'Titik Kritis Bahan Kosmetik: Kolagen, Plasenta, & Lemak Hewani',
+      category: 'Bahan Kosmetik',
+      summary: 'Mengenali sumber bahan aktif skincare dan kosmetik agar bebas dari unsur babi, bangkai, atau bagian tubuh manusia.',
+      points: [
+        'Kolagen, Gliserin, & Stearat: Bisa berasal dari tumbuhan (halal), hewan halal yang disembelih syar\'i, atau babi/hewan tidak disembelih (haram); pastikan memilih produk bersertifikat halal resmi.',
+        'Haramnya Bahan Turunan Manusia: Penggunaan ekstrak plasenta manusia atau sel manusia untuk kosmetik dilarang karena memuliakan kehormatan jasad manusia (QS. Al-Isra: 70).',
+        'Pewangi & Kuas Makeup: Hindari kuas makeup yang terbuat dari bulu babi (bristle) dan gunakan kuas sintetis atau bulu hewan halal.'
+      ],
+      practice: 'Periksa label sertifikasi halal BPJPH/MUI sebelum membeli produk skincare atau kosmetik harian.',
+      source: quran('17/70')
+    },
+    {
+      id: 'etanol-parfum-wudhu-friendly',
+      title: 'Hukum Etanol dalam Parfum & Kosmetik Tahan Air (Waterproof)',
+      category: 'Ibadah & Kosmetik',
+      summary: 'Memahami perbedaan khamr dengan etanol industri dalam parfum, serta memastikan makeup waterproof tidak menghalangi sahnya wudhu.',
+      points: [
+        'Etanol dalam Parfum & Kosmetik (Fatwa MUI No. 11/2018): Etanol yang bukan berasal dari industri khamr (minuman keras) bersifat suci dan boleh digunakan untuk produk luar (parfum, toner) selama tidak membahayakan.',
+        'Penghalang Air Wudhu (Waterproof): Cat kuku konvensional (kuteks), lem bulu mata tebal, atau foundation kedap air yang membentuk lapisan penutup kulit harus dibersihkan sebelum berwudhu agar air sampai ke kulit dan kuku.',
+        'Alternatif Praktis: Gunakan kosmetik yang breathable/mudah dibersihkan dengan micellar water sebelum masuk waktu shalat.'
+      ],
+      practice: 'Bersihkan riasan wajah yang bersifat waterproof atau cat kuku sebelum berwudhu agar wudhu sah sempurna.',
+      source: quran('5/6')
+    },
+    {
+      id: 'obat-vaksin-suplemen-halal',
+      title: 'Kehalalan Obat, Kapsul Gelatin, & Prinsip Darurat Medis',
+      category: 'Farmasi Halal',
+      summary: 'Mengutamakan obat dan suplemen halal, sekaligus memahami kaidah syar\'i apabila dalam kondisi darurat medis belum tersedia alternatif halal.',
+      points: [
+        'Cangkang Kapsul & Vitamin: Perhatikan bahan gelatin pada kapsul lunak (softgel) dan permen kenyal; pilih produk dengan gelatin sapi halal atau rumput laut.',
+        'Prinsip Ikhtiar Halal Terlebih Dahulu: Konsultasikan kepada dokter atau apoteker mengenai alternatif obat yang bersertifikat halal.',
+        'Kaidah Darurat (QS. Al-Baqarah: 173): Dalam kondisi sakit yang mengancam nyawa atau kerusakan organ dan belum ada obat halal pengganti menurut penilaian dokter tepercaya, syariat memberi keringanan darurat.'
+      ],
+      practice: 'Biasakan menanyakan status kehalalan suplemen rutin atau alternatif obat kepada apoteker saat menebus resep.',
+      source: quran('2/173')
+    }
+  ]
+};
+
+export const adabBertamuJamuan: Course = {
+  id: 'adab-bertamu-jamuan',
+  title: 'Adab Bertamu, Memuliakan Tamu, & Jamuan Makan',
+  description: 'Tata cara meminta izin sebelum masuk rumah (QS. An-Nur: 27), kewajiban memuliakan tamu, batas waktu bertamu, dan adab menghadiri jamuan makan.',
+  note: 'Memuliakan tamu adalah tanda keimanan kepada Allah dan Hari Akhir (HR. Bukhari no. 6018).',
+  lessons: [
+    {
+      id: 'adab-meminta-izin-bertamu',
+      title: 'Adab Meminta Izin, Mengetuk Pintu, & Menjaga Pandangan',
+      category: 'Adab Tamu',
+      summary: 'Bertamu dimulai dengan memberi kabar terlebih dahulu, mengucapkan salam maksimal tiga kali, dan tidak mengintip ke dalam rumah tuan rumah.',
+      points: [
+        'Meminta Izin & Salam (QS. An-Nur: 27–28): Jangan masuk rumah orang lain sebelum meminta izin dan mengucapkan salam; jika tidak ada jawaban setelah tiga kali salam/ketukan, pulanglah dengan lapang dada (HR. Bukhari no. 6245).',
+        'Menjaga Pandangan: Berdirilah di samping pintu agar pandangan tidak langsung tertuju ke bagian dalam rumah yang mungkin sedang terbuka aurat penghuninya.',
+        'Memperhatikan Waktu Istirahat: Buat janji terlebih dahulu melalui pesan dan hindari bertamu mendadak saat jam istirahat siang, larut malam, atau jam makan keluarga.'
+      ],
+      practice: 'Selalu kirim pesan konfirmasi waktu kedatangan sebelum berkunjung ke rumah kerabat atau sahabat.',
+      source: quran('24/27')
+    },
+    {
+      id: 'memuliakan-tamu-batas-bertamu',
+      title: 'Kewajiban Tuan Rumah Memuliakan Tamu & Batas Waktu Bertamu',
+      category: 'Adab Tuan Rumah',
+      summary: 'Tuan rumah menyambut tamu dengan wajah ramah dan hidangan sesuai kemampuan tanpa memaksakan diri, sementara tamu tahu batas waktu berkunjung.',
+      points: [
+        'Ikramudh Dhaif (HR. Bukhari no. 6135): Memuliakan tamu adalah hak tiga hari—hari pertama jamuan istimewa sesuai kemampuan, dua hari berikutnya jamuan wajar keluarga; lebih dari tiga hari terhitung sedekah.',
+        'Tidak Memberatkan Tuan Rumah: Tamu tidak menuntut hidangan tertentu, dan tuan rumah tidak perlu berutang demi menjamu tamu secara berlebihan.',
+        'Doa untuk Tuan Rumah (HR. Muslim no. 2042): "Allahumma barik lahum fima razaqtahum, waghfir lahum warhamhum" (Ya Allah, berkahilah rezeki mereka, ampuni dan rahmati mereka).'
+      ],
+      practice: 'Sambut setiap tamu dengan senyum hangat, air minum yang layak, dan ucapkan doa keberkahan saat dijamu orang lain.',
+      source: hadith(6135)
+    },
+    {
+      id: 'adab-jamuan-makan-wisata',
+      title: 'Adab Jamuan Makan Bersama & Wisata Halal Keluarga',
+      category: 'Jamuan & Wisata',
+      summary: 'Mengambil makanan secukupnya tanpa mubazir, tidak mencela hidangan, serta menjaga shalat dan kebersihan saat berwisata.',
+      points: [
+        'Tidak Mencela Makanan (HR. Bukhari no. 5409): Nabi ﷺ tidak pernah mencela makanan; jika suka beliau memakannya, jika tidak suka beliau meninggalkannya dengan sopan.',
+        'Menghindari Mubazir di Prasmanan: Ambil porsi secukupnya agar tidak membuang makanan sisa di piring.',
+        'Adab Wisata Halal: Tetap menjaga waktu shalat, menutup aurat, tidak merusak fasilitas alam, dan memilih destinasi yang aman bagi akhlak keluarga.'
+      ],
+      practice: 'Habiskan makanan yang sudah diambil ke piring dan ajak keluarga mendoakan tuan rumah setelah selesai makan.',
+      source: hadith(5409)
+    }
+  ]
+};
+
+export const fiqhPertanianPangan: Course = {
+  id: 'fiqh-pertanian-pangan',
+  title: 'Fiqih Pertanian, Bagi Hasil Lahan, & Ketahanan Pangan',
+  description: 'Akad kerja sama lahan (muzara\'ah & musaqah), perhitungan zakat hasil panen, larangan menimbun pangan (ihtikar), dan etika menjaga kesuburan bumi.',
+  note: 'Menanam pohon dan menghasilkan pangan yang dimakan manusia maupun burung bernilai sedekah jariyah bagi penanamnya (HR. Bukhari no. 2320).',
+  lessons: [
+    {
+      id: 'akad-muzaraah-musaqah',
+      title: 'Akad Muzara\'ah, Musaqah, & Kerja Sama Lahan Pertanian',
+      category: 'Muamalah Tani',
+      summary: 'Bentuk kemitraan syariah yang adil antara pemilik lahan/kebun dan petani penggarap berdasarkan kesepakatan bagi hasil panen.',
+      points: [
+        'Muzara\'ah & Mukhabarah: Kerja sama pengolahan lahan pertanian antara pemilik tanah dan penggarap dengan pembagian hasil panen berdasarkan persentase (misal 50:50 atau 60:40), bukan jumlah tonase tetap yang merugikan jika gagal panen.',
+        'Musaqah (Perawatan Kebun): Kerja sama perawatan dan pengairan kebun buah/tanaman keras dengan pembagian hasil panen secara adil.',
+        'Kejelasan Modal Bibit & Pupuk: Pastikan tertulis jelas siapa yang menanggung biaya bibit, pupuk, dan tenaga agar akad bebas dari sengketa (gharar).'
+      ],
+      practice: 'Jika memiliki lahan menganggur, manfaatkan dengan akad bagi hasil yang adil bersama petani sekitar agar produktif.',
+      source: hadith(2320)
+    },
+    {
+      id: 'zakat-pertanian-tanpa-haul',
+      title: 'Zakat Hasil Pertanian (5% vs 10%) Saat Panen',
+      category: 'Zakat Tani',
+      summary: 'Zakat hasil bumi berupa makanan pokok ditunaikan langsung pada hari panen apabila mencapai nisab, tanpa menunggu satu tahun (haul).',
+      points: [
+        'Waktu Tunaikan Saat Panen (QS. Al-An\'am: 141): Berbeda dengan zakat emas/dagang, zakat pertanian dikeluarkan setiap kali panen ketika hasilnya mencapai nisab (5 wasaq ≈ 653 kg gabah / 520 kg beras menurut perkiraan umum ulama).',
+        'Tarif 10% vs 5% (HR. Bukhari no. 1483): Lahan yang diairi air hujan atau sungai alami tanpa biaya pengairan dizakati 10%; lahan yang menggunakan irigasi berbiaya/pompa diesel dizakati 5%.',
+        'Mengurangi Biaya Operasional: Sebagian ulama membolehkan menghitung biaya produksi berat atau memprioritaskan penyaluran kepada buruh tani dan dhuafa di desa setempat.'
+      ],
+      practice: 'Hitung hasil panen makanan pokok setiap kali panen dan salurkan zakatnya kepada mustahik di sekitar lahan pertanian.',
+      source: hadith(1483)
+    },
+    {
+      id: 'larangan-ihtikar-ketahanan-pangan',
+      title: 'Larangan Menimbun Pangan (Ihtikar) & Menjaga Ketahanan Pangan',
+      category: 'Etika Pangan',
+      summary: 'Menimbun bahan pokok saat masyarakat membutuhkan demi menaikkan harga secara tidak wajar adalah dosa besar dalam ekonomi Islam.',
+      points: [
+        'Ancaman Penimbun (HR. Muslim no. 1605): "Tidaklah seseorang menimbun barang (ihtikar) melainkan ia berdosa"—karena mempermainkan hajat hidup orang banyak.',
+        'Kejujuran Timbangan & Kualitas (QS. Al-Muthaffifin: 1–3): Haram mencampur beras/hasil panen berkualitas buruk di bagian bawah karung atau mengurangi timbangan.',
+        'Menghidupkan Lahan Tidur: Islam mendorong pemanfaatan lahan terlantar untuk menanam bahan pangan dan menjaga ketersediaan air.'
+      ],
+      practice: 'Dukung petani lokal dengan membeli hasil panen secara adil dan hindari perilaku panic buying saat harga pangan bergejolak.',
+      source: { label: 'Sahih Muslim no. 1605 (Larangan Ihtikar)', href: 'https://sunnah.com/muslim:1605' }
+    }
+  ]
+};
+
+export const etikaJurnalistikRiset: Course = {
+  id: 'etika-jurnalistik-riset',
+  title: 'Etika Jurnalistik, Penulisan Berita, & Konten Media',
+  description: 'Menerapkan prinsip sanad dan tabayyun dalam jurnalisme, menghindari ghibah berkedok gosip/infotainment, serta amanah informasi publik dan riset.',
+  note: 'Setiap kata yang ditulis, direkam, atau disiarkan ke publik akan dimintai pertanggungjawaban di sisi Allah (QS. Qaf: 18).',
+  lessons: [
+    {
+      id: 'sanad-tabayyun-jurnalistik',
+      title: 'Prinsip Sanad & Tabayyun dalam Menulis Berita dan Riset',
+      category: 'Verifikasi Informasi',
+      summary: 'Metodologi hadits Islam mengajarkan verifikasi sumber primer sebelum mempublikasikan kabar—persis seperti etika jurnalistik yang jujur.',
+      points: [
+        'Cukup Berdosa Jika Menyampaikan Semua yang Didengar (HR. Muslim no. 5): Jurnalis dan kreator konten wajib menyaring fakta, bukan mengejar kecepatan klik (clickbait) tanpa verifikasi.',
+        'Konfirmasi Dua Sisi (Tabayyun, QS. Al-Hujurat: 6): Berita yang menyangkut kehormatan atau tuduhan terhadap seseorang harus memberi ruang klarifikasi yang berimbang.',
+        'Kejujuran Judul & Konteks: Haram membuat judul sensasional yang menipu pembaca sementara isi beritanya berbeda.'
+      ],
+      practice: 'Sebelum membagikan atau menulis ulang berita, cek sumber primer, tanggal kejadian, dan pastikan judul sesuai dengan fakta.',
+      source: quran('49/6')
+    },
+    {
+      id: 'hindari-ghibah-gosip-media',
+      title: 'Menghindari Ghibah Berkedok Gosip, Infotainment, & Penggiringan Opini',
+      category: 'Etika Konten',
+      summary: 'Mengumbar aib pribadi orang lain di media massa atau kanal video demi rating dan adsense tetap terhitung ghibah dan penyebaran keburukan.',
+      points: [
+        'Larangan Mengumbar Aib Pribadi (QS. An-Nur: 19): Membahas masalah rumah tangga pribadi atau aib masa lalu orang lain yang tidak menyangkut kepentingan publik dilarang keras.',
+        'Kapan Kritik Diperbolehkan: Mengungkap kezaliman publik, korupsi, atau penipuan konsumen dibolehkan demi melindungi masyarakat (amar ma\'ruf nahi munkar), dengan tetap menjaga fakta tanpa fitnah.',
+        'Menghindari Buzzer & Fitnah Berbayar: Haram menerima bayaran untuk memfitnah, mencemarkan nama baik, atau memanipulasi opini publik dengan kebohongan.'
+      ],
+      practice: 'Berhenti mengikuti atau menyebarkan kanal gosip yang hanya menjual aib dan pertengkaran pribadi orang lain.',
+      source: quran('24/19')
+    },
+    {
+      id: 'amanah-penulis-literasi-publik',
+      title: 'Amanah Penulis, Sitasi Ilmiah, & Literasi Masyarakat',
+      category: 'Tanggung Jawab Media',
+      summary: 'Karya tulis, riset, dan konten edukasi yang benar menjadi amal jariyah ilmu, sedangkan tulisan menyesatkan menjadi beban jangka panjang.',
+      points: [
+        'Menyebutkan Sumber Asli (Keberkahan Ilmu): Mengutip data, foto, atau gagasan orang lain dengan mencantumkan sumber asli adalah bentuk amanah ilmiah.',
+        'Berani Meralat Kesalahan: Apabila tulisan yang terlanjur terbit mengandung kekeliruan fakta atau dalil, segera lakukan ralat terbuka dengan rendah hati.',
+        'Menghasilkan Konten yang Mencerahkan: Fokus menyajikan informasi yang mendidik, menenangkan, dan memberi solusi nyata bagi masyarakat.'
+      ],
+      practice: 'Cantumkan sumber rujukan secara jelas pada setiap tulisan, poster kajian, atau konten edukasi yang Anda buat.',
+      source: quran('50/18')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -9017,4 +9305,10 @@ export const courseLinks = [
   { href: '/fiqh-satwa-peliharaan', title: fiqhSatwaPeliharaan.title, description: fiqhSatwaPeliharaan.description },
   { href: '/persiapan-pranikah', title: persiapanPranikah.title, description: persiapanPranikah.description },
   { href: '/dunia-islam-modern', title: duniaIslamModern.title, description: duniaIslamModern.description },
+  { href: '/fiqh-pakaian-perhiasan', title: fiqhPakaianPerhiasan.title, description: fiqhPakaianPerhiasan.description },
+  { href: '/fiqh-utang-piutang', title: fiqhUtangPiutang.title, description: fiqhUtangPiutang.description },
+  { href: '/fiqh-kosmetik-obat', title: fiqhKosmetikObat.title, description: fiqhKosmetikObat.description },
+  { href: '/adab-bertamu-jamuan', title: adabBertamuJamuan.title, description: adabBertamuJamuan.description },
+  { href: '/fiqh-pertanian-pangan', title: fiqhPertanianPangan.title, description: fiqhPertanianPangan.description },
+  { href: '/etika-jurnalistik-riset', title: etikaJurnalistikRiset.title, description: etikaJurnalistikRiset.description },
 ];
