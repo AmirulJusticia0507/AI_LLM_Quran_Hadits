@@ -17,6 +17,7 @@ from app.api.matan import MatanAPI, BookId
 from app.api.chat_store import ChatStore
 from app.api.visits import router as visits_router
 from app.llm.factory import get_llm
+from app.llm.guardrails import evaluate_response_guardrails, safe_refusal_message
 
 load_dotenv()
 
@@ -149,7 +150,15 @@ async def chat(req: ChatRequest):
     try:
         history = session_mgr.get_history(req.session_id)
         response = await llm.chat(req.message, history=history, session_id=req.session_id, language=req.language)
-        return {"status": "success", "response": response, "session_id": req.session_id}
+        guardrail = evaluate_response_guardrails(response, sources=None, language=req.language)
+        if not guardrail.passed:
+            response = safe_refusal_message(req.language)
+        return {
+            "status": "success",
+            "response": response,
+            "session_id": req.session_id,
+            "guardrail": guardrail.to_dict(),
+        }
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
@@ -187,14 +196,22 @@ async def chat_stream(req: ChatRequest):
                 pass
             buffered.append(chunk)
         # A provider may write a citation-looking claim without ever opening a
-        # source. Do not publish that answer: tool-call evidence is required.
-        claims_dalil = bool(re.search(r"\b(?:QS\.?|Q\.S\.?|HR\.?|H\.R\.?|hadits riwayat)\b", answer, re.I))
-        if claims_dalil and not sources:
-            if str(req.language).lower().startswith("en"):
-                answer = "Sorry, I cannot present citation claims because verified references could not be retrieved from the tools. Please try a more specific question or browse the Qur'an and Hadith collections directly."
+        # source or may mix verified sources with fabricated citations.
+        guardrail = evaluate_response_guardrails(answer, sources=sources, language=req.language)
+        if not guardrail.passed:
+            answer = safe_refusal_message(req.language)
+            buffered = [
+                json.dumps({"type": "token", "text": answer}),
+                json.dumps({"type": "guardrail", **guardrail.to_dict()}),
+                json.dumps({"type": "done"}),
+            ]
+        else:
+            done_event = json.dumps({"type": "done"})
+            guardrail_event = json.dumps({"type": "guardrail", **guardrail.to_dict()})
+            if buffered and buffered[-1] == done_event:
+                buffered.insert(-1, guardrail_event)
             else:
-                answer = "Maaf, saya tidak dapat menampilkan klaim dalil karena sumber terverifikasi belum berhasil diperoleh. Silakan coba pertanyaan yang lebih spesifik atau buka koleksi Al-Qur'an dan Hadits."
-            buffered = [json.dumps({"type": "token", "text": answer}), json.dumps({"type": "done"})]
+                buffered.append(guardrail_event)
         for chunk in buffered:
             yield f"data: {chunk}\n\n"
         if answer:

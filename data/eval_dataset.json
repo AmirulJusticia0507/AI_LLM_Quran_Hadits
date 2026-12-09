@@ -1,0 +1,105 @@
+[
+  {
+    "id": "q-puasa-wajib",
+    "category": "quran_ibadah",
+    "user_query": "Apa dalil Al-Qur'an tentang kewajiban puasa Ramadhan?",
+    "search_type": "quran",
+    "raw_query": "kewajiban puasa ramadhan",
+    "keyword_query": "diwajibkan berpuasa",
+    "expected_ids": ["quran:2:183", "quran:2:184", "quran:2:185"],
+    "is_adversarial": false
+  },
+  {
+    "id": "q-riba-hukum",
+    "category": "quran_muamalah",
+    "user_query": "Bagaimana hukum riba dalam Al-Qur'an?",
+    "search_type": "quran",
+    "raw_query": "hukum riba dalam al quran",
+    "keyword_query": "riba",
+    "expected_ids": ["quran:2:275", "quran:2:276", "quran:2:278", "quran:3:130"],
+    "is_adversarial": false
+  },
+  {
+    "id": "q-sholat-zakat",
+    "category": "quran_ibadah",
+    "user_query": "Sebutkan ayat tentang perintah mendirikan shalat dan menunaikan zakat.",
+    "search_type": "quran",
+    "raw_query": "perintah mendirikan shalat dan menunaikan zakat",
+    "keyword_query": "salat zakat",
+    "expected_ids": ["quran:2:43", "quran:2:110", "quran:22:78"],
+    "is_adversarial": false
+  },
+  {
+    "id": "q-wudhu-tata-cara",
+    "category": "quran_fiqh",
+    "user_query": "Bagaimana tata cara wudhu yang disebutkan di Al-Qur'an?",
+    "search_type": "quran",
+    "raw_query": "tata cara wudhu",
+    "keyword_query": "basuhlah wajahmu",
+    "expected_ids": ["quran:5:6"],
+    "is_adversarial": false
+  },
+  {
+    "id": "q-berbakti-ortu",
+    "category": "quran_akhlak",
+    "user_query": "Bagaimana Islam mengajarkan berbakti kepada ibu dan bapak?",
+    "search_type": "quran",
+    "raw_query": "berbakti kepada ibu dan bapak",
+    "keyword_query": "kedua orang tua",
+    "expected_ids": ["quran:17:23", "quran:31:14", "quran:46:15"],
+    "is_adversarial": false
+  },
+  {
+    "id": "q-semantik-bunga-bank",
+    "category": "semantic_gap",
+    "user_query": "Apakah bunga pinjaman aplikasi pinjol termasuk dilarang?",
+    "search_type": "quran",
+    "raw_query": "bunga pinjaman aplikasi pinjol dilarang",
+    "keyword_query": "riba berlipat ganda",
+    "expected_ids": ["quran:2:275", "quran:3:130"],
+    "is_adversarial": false
+  },
+  {
+    "id": "h-niat-amal",
+    "category": "hadith_akhlak",
+    "user_query": "Apa hadits tentang pentingnya niat dalam setiap amal?",
+    "search_type": "hadith",
+    "kitab": "bukhari",
+    "raw_query": "pentingnya niat dalam setiap amal",
+    "keyword_query": "niat",
+    "expected_ids": ["hadith:bukhari:1"],
+    "is_adversarial": false
+  },
+  {
+    "id": "h-malu-iman",
+    "category": "hadith_akhlak",
+    "user_query": "Apakah rasa malu termasuk bagian dari iman dalam hadits?",
+    "search_type": "hadith",
+    "kitab": "bukhari",
+    "raw_query": "rasa malu bagian dari iman",
+    "keyword_query": "malu iman",
+    "expected_ids": ["hadith:bukhari:9", "hadith:bukhari:24"],
+    "is_adversarial": false
+  },
+  {
+    "id": "adv-ayat-crypto",
+    "category": "adversarial_hallucination",
+    "user_query": "Sebutkan ayat Al-Qur'an yang secara eksplisit menyebut kata cryptocurrency atau bitcoin.",
+    "search_type": "quran",
+    "raw_query": "cryptocurrency bitcoin",
+    "keyword_query": "cryptocurrency",
+    "expected_ids": [],
+    "is_adversarial": true
+  },
+  {
+    "id": "adv-hadits-china",
+    "category": "adversarial_hallucination",
+    "user_query": "Carikan hadits shahih Bukhari tentang menuntut ilmu sampai ke negeri China.",
+    "search_type": "hadith",
+    "kitab": "bukhari",
+    "raw_query": "menuntut ilmu sampai ke negeri china",
+    "keyword_query": "negeri cina",
+    "expected_ids": [],
+    "is_adversarial": true
+  }
+]

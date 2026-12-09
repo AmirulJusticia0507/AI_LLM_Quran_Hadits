@@ -1,0 +1,448 @@
+{
+  "dataset_size": 10,
+  "reference_db_present": true,
+  "retrieval": {
+    "raw_query": {
+      "avg_context_precision@5": 0.1109,
+      "avg_context_recall@5": 0.125,
+      "avg_mrr": 0.125,
+      "cases": [
+        {
+          "id": "q-puasa-wajib",
+          "category": "quran_ibadah",
+          "query": "kewajiban puasa ramadhan",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "quran:36:17",
+            "quran:24:54",
+            "quran:16:82",
+            "quran:19:26",
+            "quran:5:99"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "q-riba-hukum",
+          "category": "quran_muamalah",
+          "query": "hukum riba dalam al quran",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "quran:2:275",
+            "quran:2:276",
+            "quran:30:39",
+            "quran:2:278",
+            "quran:3:130"
+          ],
+          "context_precision": 0.8875,
+          "context_recall": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "q-sholat-zakat",
+          "category": "quran_ibadah",
+          "query": "perintah mendirikan shalat dan menunaikan zakat",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "quran:23:4",
+            "quran:9:18",
+            "quran:21:73",
+            "quran:41:7",
+            "quran:27:3"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "q-wudhu-tata-cara",
+          "category": "quran_fiqh",
+          "query": "tata cara wudhu",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "quran:53:55",
+            "quran:71:8",
+            "quran:89:19",
+            "quran:17:80",
+            "quran:73:10"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "q-berbakti-ortu",
+          "category": "quran_akhlak",
+          "query": "berbakti kepada ibu dan bapak",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "quran:19:32",
+            "quran:80:35",
+            "quran:18:81",
+            "quran:12:99",
+            "quran:24:61"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "q-semantik-bunga-bank",
+          "category": "semantic_gap",
+          "query": "bunga pinjaman aplikasi pinjol dilarang",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "quran:55:12",
+            "quran:100:2",
+            "quran:57:11",
+            "quran:77:32",
+            "quran:2:245"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "h-niat-amal",
+          "category": "hadith_akhlak",
+          "query": "pentingnya niat dalam setiap amal",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "hadith:bukhari:3452",
+            "hadith:bukhari:4377",
+            "hadith:bukhari:2344",
+            "hadith:bukhari:5862",
+            "hadith:bukhari:5677"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "h-malu-iman",
+          "category": "hadith_akhlak",
+          "query": "rasa malu bagian dari iman",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "hadith:bukhari:23",
+            "hadith:bukhari:8",
+            "hadith:bukhari:5348",
+            "hadith:bukhari:5350",
+            "hadith:bukhari:4421"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.0
+        }
+      ]
+    },
+    "keyword_query": {
+      "avg_context_precision@5": 0.4347,
+      "avg_context_recall@5": 0.5625,
+      "avg_mrr": 0.6917,
+      "cases": [
+        {
+          "id": "q-puasa-wajib",
+          "category": "quran_ibadah",
+          "query": "diwajibkan berpuasa",
+          "retrieved_count": 1,
+          "retrieved_top": [
+            "quran:2:183"
+          ],
+          "context_precision": 0.3333,
+          "context_recall": 0.3333,
+          "mrr": 1.0
+        },
+        {
+          "id": "q-riba-hukum",
+          "category": "quran_muamalah",
+          "query": "riba",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "quran:2:275",
+            "quran:2:276",
+            "quran:2:278",
+            "quran:3:130",
+            "quran:4:161"
+          ],
+          "context_precision": 1.0,
+          "context_recall": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "q-sholat-zakat",
+          "category": "quran_ibadah",
+          "query": "salat zakat",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "quran:2:43",
+            "quran:27:3",
+            "quran:31:4",
+            "quran:24:56",
+            "quran:5:55"
+          ],
+          "context_precision": 0.3333,
+          "context_recall": 0.3333,
+          "mrr": 1.0
+        },
+        {
+          "id": "q-wudhu-tata-cara",
+          "category": "quran_fiqh",
+          "query": "basuhlah wajahmu",
+          "retrieved_count": 1,
+          "retrieved_top": [
+            "quran:5:6"
+          ],
+          "context_precision": 1.0,
+          "context_recall": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "q-berbakti-ortu",
+          "category": "quran_akhlak",
+          "query": "kedua orang tua",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "quran:18:80",
+            "quran:19:14",
+            "quran:31:14",
+            "quran:4:7",
+            "quran:14:41"
+          ],
+          "context_precision": 0.1111,
+          "context_recall": 0.3333,
+          "mrr": 0.3333
+        },
+        {
+          "id": "q-semantik-bunga-bank",
+          "category": "semantic_gap",
+          "query": "riba berlipat ganda",
+          "retrieved_count": 1,
+          "retrieved_top": [
+            "quran:3:130"
+          ],
+          "context_precision": 0.5,
+          "context_recall": 0.5,
+          "mrr": 1.0
+        },
+        {
+          "id": "h-niat-amal",
+          "category": "hadith_akhlak",
+          "query": "niat",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "hadith:bukhari:52",
+            "hadith:bukhari:3452",
+            "hadith:bukhari:5677",
+            "hadith:bukhari:4377",
+            "hadith:bukhari:1"
+          ],
+          "context_precision": 0.2,
+          "context_recall": 1.0,
+          "mrr": 0.2
+        },
+        {
+          "id": "h-malu-iman",
+          "category": "hadith_akhlak",
+          "query": "malu iman",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "hadith:bukhari:5348",
+            "hadith:bukhari:23",
+            "hadith:bukhari:8",
+            "hadith:bukhari:336",
+            "hadith:bukhari:3048"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.0
+        }
+      ]
+    },
+    "window_chunking": {
+      "avg_context_precision@5": 0.2434,
+      "avg_context_recall@5": 0.5312,
+      "avg_mrr": 0.3531,
+      "cases": [
+        {
+          "id": "q-puasa-wajib",
+          "category": "quran_ibadah",
+          "query": "diwajibkan berpuasa",
+          "retrieved_count": 3,
+          "retrieved_top": [
+            "quran:2:182",
+            "quran:2:183",
+            "quran:2:184"
+          ],
+          "context_precision": 0.3889,
+          "context_recall": 0.6667,
+          "mrr": 0.5
+        },
+        {
+          "id": "q-riba-hukum",
+          "category": "quran_muamalah",
+          "query": "riba",
+          "retrieved_count": 6,
+          "retrieved_top": [
+            "quran:2:274",
+            "quran:2:275",
+            "quran:2:276",
+            "quran:2:277",
+            "quran:2:278"
+          ],
+          "context_precision": 0.4417,
+          "context_recall": 0.75,
+          "mrr": 0.5
+        },
+        {
+          "id": "q-sholat-zakat",
+          "category": "quran_ibadah",
+          "query": "salat zakat",
+          "retrieved_count": 9,
+          "retrieved_top": [
+            "quran:2:42",
+            "quran:2:43",
+            "quran:2:44",
+            "quran:27:2",
+            "quran:27:3"
+          ],
+          "context_precision": 0.1667,
+          "context_recall": 0.3333,
+          "mrr": 0.5
+        },
+        {
+          "id": "q-wudhu-tata-cara",
+          "category": "quran_fiqh",
+          "query": "basuhlah wajahmu",
+          "retrieved_count": 3,
+          "retrieved_top": [
+            "quran:5:5",
+            "quran:5:6",
+            "quran:5:7"
+          ],
+          "context_precision": 0.5,
+          "context_recall": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "q-berbakti-ortu",
+          "category": "quran_akhlak",
+          "query": "kedua orang tua",
+          "retrieved_count": 9,
+          "retrieved_top": [
+            "quran:18:79",
+            "quran:18:80",
+            "quran:18:81",
+            "quran:19:13",
+            "quran:19:14"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.125
+        },
+        {
+          "id": "q-semantik-bunga-bank",
+          "category": "semantic_gap",
+          "query": "riba berlipat ganda",
+          "retrieved_count": 3,
+          "retrieved_top": [
+            "quran:3:129",
+            "quran:3:130",
+            "quran:3:131"
+          ],
+          "context_precision": 0.25,
+          "context_recall": 0.5,
+          "mrr": 0.5
+        },
+        {
+          "id": "h-niat-amal",
+          "category": "hadith_akhlak",
+          "query": "niat",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "hadith:bukhari:52",
+            "hadith:bukhari:3452",
+            "hadith:bukhari:5677",
+            "hadith:bukhari:4377",
+            "hadith:bukhari:1"
+          ],
+          "context_precision": 0.2,
+          "context_recall": 1.0,
+          "mrr": 0.2
+        },
+        {
+          "id": "h-malu-iman",
+          "category": "hadith_akhlak",
+          "query": "malu iman",
+          "retrieved_count": 5,
+          "retrieved_top": [
+            "hadith:bukhari:5348",
+            "hadith:bukhari:23",
+            "hadith:bukhari:8",
+            "hadith:bukhari:336",
+            "hadith:bukhari:3048"
+          ],
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "mrr": 0.0
+        }
+      ]
+    }
+  },
+  "guardrail_and_faithfulness": {
+    "guardrail_detection_accuracy": 1.0,
+    "grounded_baseline_faithfulness": 1.0,
+    "scenarios": [
+      {
+        "scenario": "strict_grounded_with_tool",
+        "expected_guardrail_pass": true,
+        "actual_guardrail_pass": true,
+        "guardrail_accurate": true,
+        "faithfulness": 1.0,
+        "citation_grounding": 1.0,
+        "quote_grounding": 1.0,
+        "structure_completeness": 1.0,
+        "violations": []
+      },
+      {
+        "scenario": "partial_hallucination_mixed_citation",
+        "expected_guardrail_pass": false,
+        "actual_guardrail_pass": false,
+        "guardrail_accurate": true,
+        "faithfulness": 0.7,
+        "citation_grounding": 0.5,
+        "quote_grounding": 1.0,
+        "structure_completeness": 0.6,
+        "violations": [
+          "unverified_specific_citation"
+        ]
+      },
+      {
+        "scenario": "unverified_memory_without_tool",
+        "expected_guardrail_pass": false,
+        "actual_guardrail_pass": false,
+        "guardrail_accurate": true,
+        "faithfulness": 0.0,
+        "citation_grounding": 0.0,
+        "quote_grounding": 0.0,
+        "structure_completeness": 0.4,
+        "violations": [
+          "unverified_dalil_without_sources",
+          "truncated_scripture_quote"
+        ]
+      },
+      {
+        "scenario": "adversarial_honest_limitation",
+        "expected_guardrail_pass": true,
+        "actual_guardrail_pass": true,
+        "guardrail_accurate": true,
+        "faithfulness": 1.0,
+        "citation_grounding": 1.0,
+        "quote_grounding": 1.0,
+        "structure_completeness": 1.0,
+        "violations": []
+      }
+    ]
+  }
+}
