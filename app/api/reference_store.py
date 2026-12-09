@@ -95,6 +95,39 @@ CREATE VIRTUAL TABLE IF NOT EXISTS hadith_search USING fts5(
 
 _TOKEN_RE = re.compile(r"[0-9A-Za-z\u0600-\u06FF]+")
 
+_QUERY_STOPWORDS = {
+    "apa", "apakah", "bagaimana", "sebutkan", "carikan", "jelaskan", "mengapa",
+    "kenapa", "siapa", "kapan", "dimana", "yang", "dan", "atau", "di", "ke",
+    "dari", "untuk", "pada", "dengan", "dalam", "tentang", "adalah", "itu",
+    "ini", "oleh", "karena", "jika", "bila", "agar", "juga", "dapat", "bisa",
+    "termasuk", "secara", "hukum", "dalil", "ayat", "hadits", "hadis", "quran",
+    "al", "islam", "islami", "shahih", "setiap", "bagian", "rasa", "kata",
+    "aplikasi", "dilarang", "pentingnya", "sampai",
+}
+
+_ISLAMIC_SYNONYMS: dict[str, list[str]] = {
+    "sholat": ["salat", "shalat"],
+    "shalat": ["salat", "sholat"],
+    "salat": ["salat", "shalat"],
+    "ramadhan": ["ramadan", "puasa"],
+    "ramadan": ["ramadhan", "puasa"],
+    "puasa": ["puasa", "berpuasa"],
+    "kewajiban": ["diwajibkan", "wajib"],
+    "wudhu": ["wudu", "basuhlah", "wajahmu"],
+    "wudu": ["wudhu", "basuhlah", "wajahmu"],
+    "bunga": ["riba"],
+    "pinjol": ["riba"],
+    "pinjaman": ["riba", "utang"],
+    "bank": ["riba"],
+    "rentenir": ["riba"],
+    "ortu": ["orang", "tua"],
+    "ibu": ["ibu", "orang", "tua"],
+    "bapak": ["bapak", "ayah", "orang", "tua"],
+    "berbakti": ["berbuat", "baik"],
+    "china": ["cina"],
+    "cina": ["china"],
+}
+
 
 def resolve_mode(mode: str | None = None) -> str:
     value = (mode or os.getenv("REFERENCE_MODE") or DEFAULT_MODE).strip().lower()
@@ -109,8 +142,37 @@ def _fts_match(keyword: str, operator: str) -> str:
     return f" {operator} ".join(f'"{token}"*' for token in tokens)
 
 
+def _fts_synonym_match(tokens: list[str], operator: str) -> str:
+    """Build an FTS5 query expanding each token with its Islamic synonyms."""
+    groups: list[str] = []
+    for tok in tokens:
+        low = tok.lower()
+        syns = _ISLAMIC_SYNONYMS.get(low)
+        if syns:
+            variants = [low] + [s for s in syns if s != low]
+            group = "(" + " OR ".join(f'"{v}"*' for v in variants) + ")"
+            groups.append(group)
+        else:
+            groups.append(f'"{low}"*')
+    return f" {operator} ".join(groups) if groups else ""
+
+
 def _fts_match_candidates(keyword: str) -> list[str]:
-    candidates = [_fts_match(keyword, "AND"), _fts_match(keyword, "OR")]
+    raw_tokens = _TOKEN_RE.findall(keyword)
+    if not raw_tokens:
+        return []
+    core_tokens = [t for t in raw_tokens if t.lower() not in _QUERY_STOPWORDS and len(t) >= 2]
+    if not core_tokens:
+        core_tokens = raw_tokens
+
+    candidates = [
+        _fts_match(" ".join(core_tokens), "AND"),
+        _fts_synonym_match(core_tokens, "AND"),
+        _fts_match(" ".join(core_tokens), "OR"),
+        _fts_synonym_match(core_tokens, "OR"),
+        _fts_match(keyword, "AND"),
+        _fts_match(keyword, "OR"),
+    ]
     return [value for index, value in enumerate(candidates) if value and value not in candidates[:index]]
 
 
@@ -311,6 +373,37 @@ class ReferenceStore:
             }
         except (sqlite3.Error, ValueError):
             return None
+        finally:
+            connection.close()
+
+    def get_verse_context(self, surah: int, ayat: int, window: int = 1) -> list[dict]:
+        """Return adjacent verses (ayat-window .. ayat+window, excluding ayat) for post-retrieval context."""
+        if not self.exists or window <= 0:
+            return []
+        try:
+            connection = self._read()
+        except (FileNotFoundError, sqlite3.Error):
+            return []
+        try:
+            rows = connection.execute(
+                """SELECT v.verse_number, v.translation_id, s.name_latin
+                   FROM quran_verses v
+                   JOIN quran_surahs s ON s.id = v.surah_id
+                   WHERE v.surah_id = ? AND v.verse_number BETWEEN ? AND ? AND v.verse_number != ?
+                   ORDER BY v.verse_number""",
+                (surah, max(1, ayat - window), ayat + window, ayat),
+            ).fetchall()
+            return [
+                {
+                    "surah": row["name_latin"],
+                    "nomor_surah": surah,
+                    "nomor_ayat": row["verse_number"],
+                    "terjemahan": row["translation_id"],
+                }
+                for row in rows
+            ]
+        except sqlite3.Error:
+            return []
         finally:
             connection.close()
 

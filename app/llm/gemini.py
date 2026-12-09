@@ -38,6 +38,7 @@ class GeminiLLM:
         self.quran_api = QuranAPI()
         self.hadith_api = HadithAPI()
         self.chats: dict[str, object] = {}
+        self.last_sources: list[dict] = []
 
     def _get_chat(self, session_id: str, language: str = "id"):
         chat_key = f"{session_id}:{language}"
@@ -58,7 +59,7 @@ class GeminiLLM:
 
         if name == "get_quran_verse":
             return await self.quran_api.get_verse(
-                surah=args["surah"], ayat=args["ayat"]
+                surah=args["surah"], ayat=args["ayat"], include_context=True
             )
         elif name == "get_hadith":
             return await self.hadith_api.get_hadith(
@@ -85,6 +86,7 @@ class GeminiLLM:
             return ""
 
     async def chat(self, user_message: str, history: list[dict] = None, session_id: str = None, language: str = "id", **kwargs) -> str:
+        self.last_sources = []
         try:
             chat_session = self._get_chat(session_id or "default", language=language)
             response = chat_session.send_message(
@@ -106,6 +108,9 @@ class GeminiLLM:
                 for part in response.candidates[0].content.parts:
                     if hasattr(part, "function_call") and part.function_call:
                         result = await self._execute_tool(part.function_call)
+                        src = source_from_tool(part.function_call.name, dict(part.function_call.args), result)
+                        if src:
+                            self.last_sources.append(src)
                         function_responses.append(
                             {
                                 "function_response": {

@@ -60,10 +60,13 @@ Berdasarkan audit codebase (`app/main.py`, `app/llm/*`, `app/api/reference_store
      python -m app.eval.runner
      ```
    - Hasil pengukuran aktual pada `data/reference.sqlite3`:
-     - `raw_query`: `ContextPrecision@5=0.1109`, `ContextRecall@5=0.1250`, `MRR=0.1250`
-     - `keyword_query`: `ContextPrecision@5=0.4347`, `ContextRecall@5=0.5625`, `MRR=0.6917`
-     - `window_chunking`: `ContextPrecision@5=0.2434`, `ContextRecall@5=0.5312`, `MRR=0.3531`
-     - `guardrails`: `DetectionAccuracy=1.0000`, `GroundedFaithfulness=1.0000`
+     - **Sebelum ekspansi sinonim:** `raw_query` hanya mencapai `ContextPrecision@5=0.1109`, `ContextRecall@5=0.1250`, `MRR=0.1250`.
+     - **Setelah stopword filtering + ekspansi sinonim Islami (`app/api/reference_store.py`):**
+       - `raw_query`: `ContextPrecision@5=0.3229` (+191%), `ContextRecall@5=0.3750` (+200%), `MRR=0.5000` (+300%)
+       - `keyword_query`: `ContextPrecision@5=0.4347`, `ContextRecall@5=0.5625`, `MRR=0.6917`
+       - `window_chunking`: `ContextPrecision@5=0.2434`, `ContextRecall@5=0.5312`, `MRR=0.3531`
+       - `guardrails`: `DetectionAccuracy=1.0000`, `GroundedFaithfulness=1.0000`
+     - **Post-Retrieval Context Window & `/api/chat` Parity:** `ReferenceStore.get_verse_context()` menyertakan ayat `v-1` dan `v+1` saat tool `get_quran_verse` dipanggil (`include_context=True`), serta `GeminiLLM.chat` dan `GripHubLLM.chat` kini mencatat `last_sources` agar `/api/chat` non-streaming memvalidasi guardrails secara setara dengan `/api/chat/stream`.
 
 ---
 

@@ -36,6 +36,7 @@ class GripHubLLM:
         self.history_messages = max(0, min(int(os.getenv("GRIPHUB_HISTORY_MESSAGES", "8")), 20))
         self.quran_api = QuranAPI()
         self.hadith_api = HadithAPI()
+        self.last_sources = []
 
     async def _execute_tool(self, name, raw_arguments):
         try:
@@ -43,7 +44,7 @@ class GripHubLLM:
             if name == "get_quran_verse":
                 from app.models.schemas import QuranVerseRequest
                 params = QuranVerseRequest(**args)
-                return await self.quran_api.get_verse(surah=params.surah, ayat=params.ayat)
+                return await self.quran_api.get_verse(surah=params.surah, ayat=params.ayat, include_context=True)
             if name == "get_hadith":
                 from app.models.schemas import HadithRequest
                 params = HadithRequest(**args)
@@ -141,12 +142,15 @@ class GripHubLLM:
             # Never expose upstream response bodies, headers, or credentials.
             yield json.dumps({"type": "error", "message": "Jawaban GripHub Router belum selesai. Silakan coba lagi."})
 
-    async def chat(self, user_message, history=None, session_id=None):
+    async def chat(self, user_message, history=None, session_id=None, language="id"):
+        self.last_sources = []
         parts = []
-        async for raw in self.chat_stream(user_message, session_id=session_id, history=history):
+        async for raw in self.chat_stream(user_message, session_id=session_id, history=history, language=language):
             event = json.loads(raw)
             if event["type"] == "error":
                 raise RuntimeError(event["message"])
+            if event["type"] == "sources":
+                self.last_sources.extend(event.get("sources", []))
             if event["type"] == "token":
                 parts.append(event["text"])
         return "".join(parts)

@@ -3,25 +3,21 @@
   "reference_db_present": true,
   "retrieval": {
     "raw_query": {
-      "avg_context_precision@5": 0.1109,
-      "avg_context_recall@5": 0.125,
-      "avg_mrr": 0.125,
+      "avg_context_precision@5": 0.3229,
+      "avg_context_recall@5": 0.375,
+      "avg_mrr": 0.5,
       "cases": [
         {
           "id": "q-puasa-wajib",
           "category": "quran_ibadah",
           "query": "kewajiban puasa ramadhan",
-          "retrieved_count": 5,
+          "retrieved_count": 1,
           "retrieved_top": [
-            "quran:36:17",
-            "quran:24:54",
-            "quran:16:82",
-            "quran:19:26",
-            "quran:5:99"
+            "quran:2:185"
           ],
-          "context_precision": 0.0,
-          "context_recall": 0.0,
-          "mrr": 0.0
+          "context_precision": 0.3333,
+          "context_recall": 0.3333,
+          "mrr": 1.0
         },
         {
           "id": "q-riba-hukum",
@@ -31,11 +27,11 @@
           "retrieved_top": [
             "quran:2:275",
             "quran:2:276",
-            "quran:30:39",
             "quran:2:278",
-            "quran:3:130"
+            "quran:3:130",
+            "quran:4:161"
           ],
-          "context_precision": 0.8875,
+          "context_precision": 1.0,
           "context_recall": 1.0,
           "mrr": 1.0
         },
@@ -77,15 +73,15 @@
           "query": "berbakti kepada ibu dan bapak",
           "retrieved_count": 5,
           "retrieved_top": [
+            "quran:31:14",
+            "quran:19:14",
             "quran:19:32",
-            "quran:80:35",
-            "quran:18:81",
-            "quran:12:99",
-            "quran:24:61"
+            "quran:46:15",
+            "quran:18:81"
           ],
-          "context_precision": 0.0,
-          "context_recall": 0.0,
-          "mrr": 0.0
+          "context_precision": 0.5,
+          "context_recall": 0.6667,
+          "mrr": 1.0
         },
         {
           "id": "q-semantik-bunga-bank",
@@ -93,15 +89,15 @@
           "query": "bunga pinjaman aplikasi pinjol dilarang",
           "retrieved_count": 5,
           "retrieved_top": [
-            "quran:55:12",
-            "quran:100:2",
-            "quran:57:11",
-            "quran:77:32",
-            "quran:2:245"
+            "quran:2:275",
+            "quran:2:276",
+            "quran:2:278",
+            "quran:3:130",
+            "quran:4:161"
           ],
-          "context_precision": 0.0,
-          "context_recall": 0.0,
-          "mrr": 0.0
+          "context_precision": 0.75,
+          "context_recall": 1.0,
+          "mrr": 1.0
         },
         {
           "id": "h-niat-amal",
@@ -110,10 +106,10 @@
           "retrieved_count": 5,
           "retrieved_top": [
             "hadith:bukhari:3452",
+            "hadith:bukhari:5677",
             "hadith:bukhari:4377",
             "hadith:bukhari:2344",
-            "hadith:bukhari:5862",
-            "hadith:bukhari:5677"
+            "hadith:bukhari:5862"
           ],
           "context_precision": 0.0,
           "context_recall": 0.0,
@@ -125,11 +121,11 @@
           "query": "rasa malu bagian dari iman",
           "retrieved_count": 5,
           "retrieved_top": [
+            "hadith:bukhari:5348",
             "hadith:bukhari:23",
             "hadith:bukhari:8",
-            "hadith:bukhari:5348",
-            "hadith:bukhari:5350",
-            "hadith:bukhari:4421"
+            "hadith:bukhari:336",
+            "hadith:bukhari:3048"
           ],
           "context_precision": 0.0,
           "context_recall": 0.0,

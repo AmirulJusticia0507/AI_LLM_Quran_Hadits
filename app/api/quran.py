@@ -71,11 +71,16 @@ class QuranAPI:
         except (httpx.HTTPError, ValueError, KeyError, TypeError):
             return {"status": "error", "message": "Gagal mengambil surah lengkap. Silakan coba lagi."}
 
-    async def get_verse(self, surah: int, ayat: int) -> dict:
+    async def get_verse(self, surah: int, ayat: int, include_context: bool = False) -> dict:
         if self.mode != "online":
             local = await asyncio.to_thread(self.store.get_verse, surah, ayat)
             if local:
-                return {**local, "source": "offline"}
+                payload = {**local, "source": "offline"}
+                if include_context:
+                    ctx = await asyncio.to_thread(self.store.get_verse_context, surah, ayat, 1)
+                    if ctx:
+                        payload["context_verses"] = ctx
+                return payload
             if self.mode == "local":
                 return self._offline_only(
                     f"Ayat {surah}:{ayat} belum tersedia di database offline."

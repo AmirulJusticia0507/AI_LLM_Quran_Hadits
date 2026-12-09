@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from app.api.reference_store import ReferenceStore
+from app.api.reference_store import ReferenceStore, _fts_match_candidates
 from app.eval.metrics import (
     context_precision_at_k,
     context_recall_at_k,
@@ -90,6 +90,34 @@ class EvalMetricsTests(unittest.TestCase):
             )
             self.assertTrue(report["reference_db_present"])
             self.assertEqual(report["guardrail_and_faithfulness"]["guardrail_detection_accuracy"], 1.0)
+
+    def test_synonym_expansion_and_verse_context_window(self):
+        candidates = _fts_match_candidates("apakah bunga pinjaman pinjol dilarang")
+        joined = " ".join(candidates)
+        self.assertIn("riba", joined)
+        self.assertNotIn('"apakah"*', candidates[0])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "ref.sqlite3"
+            store = ReferenceStore(db_path)
+            store.save_surah(
+                {
+                    "nomor": 2,
+                    "nama": "البقرة",
+                    "namaLatin": "Al-Baqarah",
+                    "jumlahAyat": 3,
+                    "tempatTurun": "Madinah",
+                    "arti": "Sapi",
+                    "deskripsi": "",
+                    "ayat": [
+                        {"nomorAyat": 182, "teksArab": "a182", "teksLatin": "l182", "teksIndonesia": "Ayat 182"},
+                        {"nomorAyat": 183, "teksArab": "a183", "teksLatin": "l183", "teksIndonesia": "Ayat 183"},
+                        {"nomorAyat": 184, "teksArab": "a184", "teksLatin": "l184", "teksIndonesia": "Ayat 184"},
+                    ],
+                }
+            )
+            ctx = store.get_verse_context(2, 183, window=1)
+            self.assertEqual([c["nomor_ayat"] for c in ctx], [182, 184])
 
 
 if __name__ == "__main__":

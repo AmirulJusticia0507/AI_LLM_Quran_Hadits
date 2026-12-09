@@ -150,7 +150,8 @@ async def chat(req: ChatRequest):
     try:
         history = session_mgr.get_history(req.session_id)
         response = await llm.chat(req.message, history=history, session_id=req.session_id, language=req.language)
-        guardrail = evaluate_response_guardrails(response, sources=None, language=req.language)
+        sources = getattr(llm, "last_sources", None)
+        guardrail = evaluate_response_guardrails(response, sources=sources, language=req.language)
         if not guardrail.passed:
             response = safe_refusal_message(req.language)
         return {
