@@ -666,7 +666,7 @@ export default function IqroPage() {
             </span>
           </button>
 
-          {(hasNextLesson || hasNextVolume) && (
+          {(hasNextLesson || hasNextVolume) ? (
             <button
               type="button"
               onClick={goToNextStep}
@@ -683,6 +683,18 @@ export default function IqroPage() {
               </span>
               <ChevronRight className="w-4 h-4" />
             </button>
+          ) : (
+            <Link
+              href="/lanjutan-iqro-6"
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-900 dark:bg-white text-white dark:text-slate-900 hover:opacity-90 transition-opacity"
+            >
+              <span>
+                {isEn
+                  ? "Continue to Post-Iqro 6 (Gharib & Tartil)"
+                  : "Lanjut ke Materi Pasca-Iqro 6 (Gharib & Tartil)"}
+              </span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           )}
         </div>
       </section>

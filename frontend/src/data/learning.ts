@@ -9713,6 +9713,243 @@ export const kitabAlAjurrumiyyah: Course = {
   ]
 };
 
+export const lanjutanIqro6: Course = {
+  id: 'lanjutan-iqro-6',
+  title: 'Lanjutan Iqro 6 (Gharib, Musykilat & Tartil)',
+  description: 'Jembatan pasca-Iqro 6 menuju bacaan Al-Qur\'an tartil: bacaan gharib (saktah, imalah, isymam, tashil, naql), tanda shifir, waqaf-ibtida\', dan praktik Juz \'Amma.',
+  note: 'Materi disusun merujuk kaidah riwayat Hafsh \'an \'Ashim (Mushaf Utsmani / Standar Indonesia). Bacaan gharib sangat dianjurkan dipraktikkan langsung di hadapan guru mengaji (talaqqi).',
+  lessons: [
+    {
+      id: 'gharib-saktah-imalah-isymam-tashil',
+      title: 'Bacaan Gharib: Saktah, Imalah, Isymam, & Tashil',
+      category: 'Gharib Al-Qur\'an',
+      summary: 'Empat bacaan khusus dalam riwayat Hafsh yang tidak mengikuti pola ejaan biasa dan perlu diperhatikan pelafalannya.',
+      points: [
+        'Saktah (berhenti sejenak ±2 harakat tanpa mengambil napas): terdapat di 4 tempat wajib — QS. Al-Kahfi: 1–2 (عِوَجًا ۜ قَيِّمًا), QS. Yasin: 52 (مَرْقَدِنَا ۜ هٰذَا), QS. Al-Qiyamah: 27 (مَنْ ۜ رَاقٍ), dan QS. Al-Muthaffifin: 14 (بَلْ ۜ رَانَ).',
+        'Imalah (memiringkan bunyi fathah ke kasrah, antara "a" dan "i" seperti bunyi "e" pada kata "sate"): hanya ada 1 tempat di QS. Hud: 41 (مَجْرٖىهَا dibaca majreehaa).',
+        'Isymam (memonyongkan kedua bibir sebagai isyarat dhammah di tengah dengung tanpa suara): pada QS. Yusuf: 11 (لَا تَأْمَنَّا).',
+        'Tashil (meringankan pelafalan hamzah kedua antara hamzah dan alif): pada QS. Fushshilat: 44 (ءَاَعْجَمِيٌّ).'
+      ],
+      practice: 'Tandai keempat ayat tersebut di mushaf pribadi dan praktikkan satu per satu dengan bimbingan guru atau audio qari murattal.',
+      source: quran('18/1')
+    },
+    {
+      id: 'naql-nun-wiqayah-shifir',
+      title: 'Naql, Nun Wiqayah, & Tanda Shifir (Bulatan)',
+      category: 'Musykilat Bacaan',
+      summary: 'Mengatasi pertemuan hamzah washal dengan tanwin serta memahami tanda bulatan kecil di atas alif agar panjang bacaan tidak keliru.',
+      points: [
+        'Naql (memindahkan harakat hamzah ke huruf sukun sebelumnya): pada QS. Al-Hujurat: 11 (بِئْسَ الِاسْمُ dibaca bi\'salismu, bukan bi\'sal-ismu).',
+        'Nun Wiqayah (nun kecil berharakat kasrah): muncul ketika tanwin bertemu hamzah washal saat disambung, misalnya QS. Al-Ikhlas: 1–2 (أَحَدٌ ٱللَّهُ dibaca ahadunillaahu) atau QS. Al-A\'raf: 177.',
+        'Shifir Mustadir (bulatan penuh ْ): huruf alif/waw/ya tidak dibaca panjang baik saat washal maupun waqaf (contoh: أُولٰٓئِكَ atau مِائَةٍ).',
+        'Shifir Mustathil (bulatan lonjong): alif tidak dibaca panjang saat disambung (washal), namun dibaca panjang 2 harakat saat berhenti (waqaf), seperti kata أَنَا۠ dan لٰكِنَّا۠.'
+      ],
+      practice: 'Latih membaca QS. Al-Ikhlas ayat 1–2 secara washal (disambung) menggunakan nun wiqayah, lalu bedakan dengan bacaan waqaf per ayat.',
+      source: quran('49/11')
+    },
+    {
+      id: 'kaidah-waqaf-ibtida',
+      title: 'Kaidah Waqaf & Ibtida\' (Berhenti & Memulai)',
+      category: 'Waqaf & Ibtida\'',
+      summary: 'Berhenti di tempat yang tepat dan memulai kembali dengan benar menjaga keutuhan makna ayat Al-Qur\'an.',
+      points: [
+        'Tanda Waqaf Utama: Waqaf Lazim (مـ — harus berhenti), Waqaf Mamnu\' (لا — dilarang berhenti), Waqaf Jaiz (ج — boleh berhenti/lanjut), Washal Aula (صلى — lebih utama lanjut), dan Waqaf Aula (قلى — lebih utama berhenti).',
+        'Waqaf Mu\'anaqah (∴ ... ∴): berhenti di salah satu dari dua tanda titik tiga, tidak boleh di kedua-duanya (contoh: QS. Al-Baqarah: 2).',
+        'Aturan Waqaf (Sukun Akhir): huruf terakhir berharakat fathah/kasrah/dhammah disukunkan; ta marbuthah (ة) berubah menjadi ha sukun (هْ); tanwin fathah (ـً) dibaca panjang 2 harakat (Mad \'Iwadh).',
+        'Ibtida\' (Memulai Kembali): jika kehabisan napas di tengah ayat, berhenti sejenak lalu ulangi 1–2 kata sebelumnya yang maknanya masih tersambung.'
+      ],
+      practice: 'Buka QS. Al-Baqarah ayat 1–5 di mushaf, identifikasi setiap tanda waqafnya, dan latih pengulangan kata saat napas pendek.',
+      source: quran('2/2')
+    },
+    {
+      id: 'tartil-juz-amma-pilihan',
+      title: 'Praktik Tartil Juz \'Amma & Surat Pilihan',
+      category: 'Tartil Al-Qur\'an',
+      summary: 'Menggabungkan makhraj, ghunnah, mad, qalqalah, dan waqaf secara konsisten pada surat-surat yang paling sering dibaca.',
+      points: [
+        'Al-Fatihah: jaga ketebalan huruf ض dan ظ, tasydid pada إِيَّاكَ, serta Mad Lazim 6 harakat pada وَلَا الضَّالِّيْنَ.',
+        'Al-Mu\'awwidzat (Al-Ikhlas, Al-Falaq, An-Nas): perhatikan Qalqalah Kubra di akhir ayat Al-Ikhlas dan Al-Falaq, serta Ghunnah 2 harakat pada النَّاسِ.',
+        'Ad-Dhuha & Al-Insyirah: latih konsistensi panjang Mad Thabi\'i (2 harakat) dan Mad Wajib/Jaiz (4–5 harakat) agar tempo bacaan stabil.',
+        'Al-Qadr & Al-Kafirun: perhatikan perubahan panjang pada kata أَنَا۠ (pendek saat lanjut) dan bacaan tafkhim-tarqiq pada lafadz Allah.'
+      ],
+      practice: 'Rekam bacaan QS. Al-Fatihah dan QS. Al-Ikhlas–An-Nas, lalu dengarkan ulang untuk memeriksa apakah ada harakat pendek yang tanpa sadar dipanjangkan.',
+      source: quran('73/4')
+    },
+    {
+      id: 'transisi-iqro-ke-mushaf',
+      title: 'Peralihan ke Mushaf Al-Qur\'an & Talaqqi',
+      category: 'Langkah Lanjutan',
+      summary: 'Setelah menuntaskan Iqro 6 dan materi gharib, santri siap membaca Mushaf Utsmani secara berkesinambungan.',
+      points: [
+        'Mulai dari Juz 1 atau Juz 30 dengan target harian yang realistis (misalnya 1–2 halaman per hari) agar tidak tergesa-gesa.',
+        'Lakukan Tasmi\'/Talaqqi: setorkan bacaan minimal seminggu sekali kepada ustadz/ustadzah agar kesalahan halus (lahn khafi) segera terkoreksi.',
+        'Padukan bacaan dengan Tadabbur: baca terjemahan ayat yang baru dibaca di halamanquran/tadabbur agar Al-Qur\'an hidup dalam keseharian.',
+        'Siapkan diri mengikuti uji kelayakan (munaqasyah) sebelum acara Haflah Khotmil Qur\'an.'
+      ],
+      practice: 'Tetapkan jadwal tilawah rutin 10–15 menit setelah shalat Subuh atau Maghrib menggunakan mushaf standar.',
+      source: hadith(5027)
+    }
+  ]
+};
+
+export const multazam: Course = {
+  id: 'multazam',
+  title: 'Multazam: Keutamaan, Adab & Doa Mustajab',
+  description: 'Panduan lengkap mengenai Al-Multazam di Ka\'bah: letak geografis, riwayat keutamaan, adab mendekat setelah thawaf, keselamatan jamaah, dan doa-doa pilihan.',
+  note: 'Penjelasan merujuk pada hadits-hadits fiqh manasik dan fatwa ulama tentang keselamatan jamaah saat padat. Menjaga keselamatan diri dan sesama jamaah lebih utama daripada memaksakan menyentuh dinding Ka\'bah.',
+  lessons: [
+    {
+      id: 'mengenal-al-multazam',
+      title: 'Mengenal Letak & Kedudukan Al-Multazam',
+      category: 'Pengenalan Lokasi',
+      summary: 'Al-Multazam adalah bagian dinding Ka\'bah di antara Hajar Aswad dan Pintu Ka\'bah yang dikenal sebagai tempat mustajab untuk berdoa.',
+      points: [
+        'Lokasi Tepat: membentang sekitar ±2 meter di sisi timur laut dinding Ka\'bah, persis di antara sudut Hajar Aswad dan Pintu Ka\'bah.',
+        'Asal Penamaan: berasal dari kata iltizam (الالتزام) yang berarti menempelkan atau memegang erat, karena para sahabat dahulu menempelkan dada dan tangan mereka saat berdoa di sana.',
+        'Keutamaan Riwayat: dalam riwayat Ibnu Abbas RA dan Amr bin Syu\'aib (HR. Abu Dawud & Ibnu Majah), kawasan antara Rukun (Hajar Aswad) dan Pintu Ka\'bah disebut sebagai Al-Multazam yang menjadi tempat dikabulkannya doa.',
+        'Fungsi Ibadah: Multazam bukan bagian dari rukun atau wajib thawaf, melainkan amalan sunnah berdoa setelah menyelesaikan rangkaian thawaf.'
+      ],
+      practice: 'Kenali denah Ka\'bah (Hajar Aswad, Multazam, Pintu Ka\'bah, Maqam Ibrahim, Hijr Ismail, dan Rukun Yamani) sebelum berangkat umrah atau haji.',
+      source: { label: 'Sunan Abi Dawud no. 1899 (Bab Al-Multazam)', href: 'https://sunnah.com/abudawud:1899' }
+    },
+    {
+      id: 'waktu-adab-mendekat-multazam',
+      title: 'Waktu & Adab Berdoa di Multazam Setelah Thawaf',
+      category: 'Tata Cara & Adab',
+      summary: 'Urutan yang benar adalah menyelesaikan 7 putaran thawaf dan shalat sunnah thawaf terlebih dahulu, baru kemudian berdoa di Multazam.',
+      points: [
+        'Urutan Manasik: selesaikan 7 putaran thawaf, shalat sunnah 2 rakaat di belakang Maqam Ibrahim (atau area Masjidil Haram mana saja jika penuh), lalu menuju arah Multazam.',
+        'Adab Fisik (Jika Lengang): dalam kondisi longgar dan aman, dianjurkan berdiri menghadap dinding Multazam, menempelkan dada, wajah/pipi kanan, serta merentangkan kedua telapak tangan ke dinding Ka\'bah sambil berdoa.',
+        'Sikap Hati: hadirkan rasa harap (raja\'), takut kepada Allah (khauf), penyesalan atas dosa, dan kekhusyukan penuh tanpa riya atau sibuk berswafoto.',
+        'Larangan Mengusap untuk Berkah: tidak dianjurkan mengusap-usap kain Kiswah atau mencium dinding Ka\'bah di luar Hajar Aswad, serta tidak berkeyakinan bahwa benda fisiknya memberi manfaat tersendiri.'
+      ],
+      practice: 'Siapkan niat untuk fokus berdoa dengan khusyuk dan matikan notifikasi ponsel saat memasuki area thawaf hingga selesai berdoa di Multazam.',
+      source: quran('2/125')
+    },
+    {
+      id: 'etika-keselamatan-saat-padat',
+      title: 'Etika Keselamatan & Keringanan Saat Masjidil Haram Padat',
+      category: 'Keselamatan Jamaah',
+      summary: 'Berdesak-desakan hingga menyakiti jamaah lain atau membahayakan diri sendiri hukumnya terlarang dan menghilangkan kekhusyukan.',
+      points: [
+        'Prioritas Keselamatan (Hifz al-Nafs): mayoritas ulama menegaskan bahwa sunnah menempel di Multazam hanya berlaku jika kondisi memungkinkan tanpa menyakiti atau terdorong arus thawaf.',
+        'Solusi Saat Penuh: jika area sekitar Multazam padat, cukup berhenti di pinggir area thawaf yang aman sejajar/menghadap arah Multazam, angkat kedua tangan menghadap Ka\'bah, dan panjatkan doa.',
+        'Perhatian Khusus Jamaah Perempuan & Lansia: jamaah perempuan, lansia, dan jamaah dengan keterbatasan fisik sangat dianjurkan menghindari kerumunan keras di dekat dinding Ka\'bah.',
+        'Menjaga Jalur Thawaf: jangan berhenti mendadak di jalur arus thawaf yang padat karena dapat memicu tabrakan jamaah di belakang.'
+      ],
+      practice: 'Utamakan doa yang khusyuk dari jarak aman daripada memaksakan menempel ke dinding Ka\'bah saat musim puncak umrah/haji.',
+      source: quran('22/29')
+    },
+    {
+      id: 'kumpulan-doa-pilihan-multazam',
+      title: 'Kumpulan Doa Pilihan yang Dianjurkan di Multazam',
+      category: 'Panduan Doa',
+      summary: 'Tidak ada lafadz doa baku yang wajib; jamaah boleh membaca doa ma\'tsur dari Al-Qur\'an/Sunnah maupun doa pribadi dengan bahasa sendiri.',
+      points: [
+        'Pembuka Doa: awali dengan memuji Allah (hamdalah) dan bershalawat kepada Nabi Muhammad ﷺ sebelum menyampaikan hajat.',
+        'Doa Sapu Jagat (QS. Al-Baqarah: 201): رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.',
+        'Doa Ampunan & Ketetapan Iman: memohon ampunan dosa masa lalu, perlindungan dari api neraka, keistiqamahan hati, dan husnul khatimah.',
+        'Doa untuk Keluarga & Umat: doakan kedua orang tua, pasangan, anak keturunan, guru, serta kaum muslimin — termasuk titipan doa dari kerabat di tanah air.'
+      ],
+      practice: 'Catat daftar doa pribadi (untuk diri sendiri, keluarga, dan amanah teman) di buku saku kecil agar tidak gugup atau lupa saat berdoa.',
+      source: quran('2/201')
+    },
+    {
+      id: 'tempat-mustajab-sekitar-kabah',
+      title: 'Mengenal Area Mustajab Lain di Sekitar Ka\'bah',
+      category: 'Wawasan Haramain',
+      summary: 'Selain Multazam, terdapat beberapa titik bersejarah di sekitar Ka\'bah yang memiliki adab dan keutamaan masing-masing.',
+      points: [
+        'Hajar Aswad & Rukun Yamani: titik awal dan akhir putaran thawaf; disunnahkan memberi isyarat tangan/mengecup jarak jauh bila padat.',
+        'Maqam Ibrahim: tempat shalat sunnah 2 rakaat setelah thawaf (QS. Al-Baqarah: 125).',
+        'Hijr Ismail (Al-Hatim): bagian melingkar yang termasuk area dalam Ka\'bah; shalat sunnah di dalamnya bernilai seperti shalat di dalam Ka\'bah.',
+        'Bukit Shafa & Marwah serta Zamzam: tempat berdoa saat Sa\'i dan meminum air Zamzam dengan niat kebaikan dunia dan akhirat.'
+      ],
+      practice: 'Pelajari perbedaan antara rukun thawaf, area shalat sunnah, dan titik-titik berdoa agar rangkaian umrah/haji berjalan tenang dan sesuai sunnah.',
+      source: hadith(1603)
+    }
+  ]
+};
+
+export const haflah: Course = {
+  id: 'haflah',
+  title: 'Haflah Akhirussanah & Khotmil Qur\'an',
+  description: 'Panduan lengkap menyelenggarakan dan memaknai Haflah Akhirussanah & Khotmil Qur\'an: dasar syariat, susunan acara, tata cara bacaan khataman, doa Khotmil Qur\'an, dan adab pasca-haflah.',
+  note: 'Haflah adalah tradisi baik (syiar memuliakan Al-Qur\'an dan ungkapan syukur) selama dijaga dari pemborosan, pamer (riya), dan tetap mengutamakan adab kepada Al-Qur\'an serta guru.',
+  lessons: [
+    {
+      id: 'makna-tujuan-haflah',
+      title: 'Makna & Tujuan Haflah Khotmil Qur\'an dan Akhirussanah',
+      category: 'Landasan & Makna',
+      summary: 'Haflah berarti perayaan syukur dan pengukuhan santri yang menuntaskan Iqro 1–6 atau khatam Al-Qur\'an sebagai syiar cinta Al-Qur\'an.',
+      points: [
+        'Arti Kata: dalam bahasa Arab, haflah (حَفْلَة) berarti acara, perkumpulan, atau perayaan resmi yang penuh kehormatan.',
+        'Ungkapan Syukur: berkumpul bersama orang tua, guru, dan santri untuk mensyukuri nikmat selesai membaca Al-Qur\'an atau lulus jenjang Iqro 1–6.',
+        'Memuliakan Ahli Al-Qur\'an: Rasulullah ﷺ menganjurkan memuliakan pembelajar dan penghafal Al-Qur\'an, serta memberi motivasi kepada anak-anak agar mencintai kitab suci.',
+        'Doa Bersama saat Khatam: para sahabat seperti Anas bin Malik RA mengumpulkan keluarga dan anak-anaknya ketika mengkhatamkan Al-Qur\'an untuk berdoa bersama.'
+      ],
+      practice: 'Luruskan niat panitia, wali santri, dan peserta bahwa Haflah digelar sebagai syukur kepada Allah dan syiar Al-Qur\'an, bukan ajang pamer.',
+      source: quran('10/58')
+    },
+    {
+      id: 'susunan-acara-haflah',
+      title: 'Susunan Acara Haflah yang Tertib & Khidmat',
+      category: 'Panduan Acara',
+      summary: 'Rangkaian acara Haflah di TPQ, madrasah, atau pesantren disusun runtut agar pesan spiritual dan apresiasi santri tersampaikan dengan baik.',
+      points: [
+        '1. Pembukaan & Tilawah: diawali pembacaan basmalah/Al-Fatihah serta tilawah ayat suci Al-Qur\'an dengan tartil.',
+        '2. Prosesi Khotmil Qur\'an & Tashih (Uji Publik): santri membaca surat-surat akhir Juz 30 secara bersama atau bergantian, dilanjutkan uji sambung ayat/tajwid ringan di hadapan hadirin.',
+        '3. Sambutan & Penyerahan Syahadah: sambutan pengasuh/kepala TPQ dan perwakilan wali santri, lalu penyerahan sertifikat/ijazah kelulusan Iqro atau Khatam.',
+        '4. Mauidhoh Hasanah & Doa Khotmil Qur\'an: tausiyah singkat tentang keutamaan Al-Qur\'an, ditutup doa Khotmil Qur\'an oleh kyai/ustadz dan ramah tamah.'
+      ],
+      practice: 'Susun rundown acara dengan durasi wajar (sekitar 90–120 menit) agar jamaah tetap fokus hingga sesi doa penutup.',
+      source: hadith(5027)
+    },
+    {
+      id: 'tata-cara-bacaan-khotmil-quran',
+      title: 'Tata Cara Pembacaan Khotmil Qur\'an (Juz \'Amma)',
+      category: 'Prosesi Khatam',
+      summary: 'Prosesi khataman umumnya membaca rangkaian surat akhir Juz 30 hingga awal Surah Al-Baqarah sebelum doa khatam.',
+      points: [
+        'Rangkaian Surat Akhir: dimulai dari QS. Ad-Dhuha hingga QS. An-Nas secara berurutan.',
+        'Bacaan Pemisah Antar-Surat: tradisi di banyak majelis menyisipkan tahlil/takbir (لَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ) di antara surat Ad-Dhuha sampai An-Nas sebagai bentuk pengagungan kepada Allah.',
+        'Menyambung Awal Al-Qur\'an: setelah QS. An-Nas, dilanjutkan membaca QS. Al-Fatihah dan awal QS. Al-Baqarah ayat 1–5 (الٓمٓ ... هُمُ الْمُفْلِحُوْنَ) sebagai simbol bahwa khatam bukan berhenti membaca, melainkan memulai siklus tilawah baru.',
+        'Menjaga Makhraj & Tempo: meski dibaca bersama-sama, pastikan tajwid, panjang mad, dan keserempakan suara tetap terjaga.'
+      ],
+      practice: 'Latih kekompakan bacaan Ad-Dhuha hingga An-Nas bersama santri 2–3 kali sebelum hari pelaksanaan Haflah.',
+      source: quran('2/1-5')
+    },
+    {
+      id: 'doa-khotmil-quran-keberkahan',
+      title: 'Doa Khotmil Qur\'an & Doa Keberkahan Ilmu',
+      category: 'Doa Khatam',
+      summary: 'Saat khatam Al-Qur\'an merupakan salah satu waktu mustajab untuk memanjatkan doa bagi santri, guru, dan orang tua.',
+      points: [
+        'Doa Utama yang Masyhur: اَللّٰهُمَّ ارْحَمْنَا بِالْقُرْآنِ وَاجْعَلْهُ لَنَا إِمَامًا وَنُوْرًا وَهُدًى وَرَحْمَةً (Ya Allah, rahmatilah kami dengan Al-Qur\'an, jadikanlah ia pemimpin, cahaya, petunjuk, dan rahmat bagi kami).',
+        'Memohon Ingatan & Pengamalan: اَللّٰهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِيْنَا وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا (Ya Allah, ingatkan kami apa yang kami lupa darinya dan ajarkan kami apa yang belum kami ketahui).',
+        'Doa untuk Guru & Orang Tua: memohonkan ampunan, kesehatan, dan pahala jariyah bagi ustadz/ustadzah serta kedua orang tua yang memfasilitasi belajar.',
+        'Adab Mengaminkan: hadirin mendengarkan dengan tenang, menengadahkan tangan, dan mengaminkan doa dengan khusyuk.'
+      ],
+      practice: 'Hafalkan dan pahami arti doa "Allahummarhamna bil Qur\'an" agar dapat dibaca bersama keluarga setiap kali selesai mengkhatamkan Al-Qur\'an.',
+      source: { label: 'QS. Al-Isra: 82 (Al-Qur\'an sebagai Syifa & Rahmat)', href: 'https://quran.com/17/82' }
+    },
+    {
+      id: 'adab-kesederhanaan-pasca-haflah',
+      title: 'Kesederhanaan Acara & Istiqamah Pasca-Haflah',
+      category: 'Langkah Lanjutan',
+      summary: 'Keberhasilan Haflah diukur dari berlanjutnya kebiasaan mengaji dan memuliakan guru setelah acara usai, bukan dari kemewahan panggung.',
+      points: [
+        'Hindari Pemborosan (Israf): selenggarakan acara sesuai kemampuan lembaga dan wali santri tanpa membebani keluarga kurang mampu.',
+        'Memuliakan Guru Ngaji: ajarkan santri untuk tetap menghormati ustadz/ustadzah, menjaga silaturahmi, dan mendoakan mereka.',
+        'Komitmen Pasca-Haflah: lulus Iqro 6 bukan akhir belajar — lanjutkan ke tahap Gharib/Tartil Al-Qur\'an, Tahfidz Juz \'Amma, atau pendalaman tajwid.',
+        'Menjaga Hafalan & Tilawah: jadikan rumah sebagai tempat yang hidup dengan lantunan Al-Qur\'an setiap hari.'
+      ],
+      practice: 'Setelah acara Haflah selesai, langsung lanjutkan program lanjutan (seperti Lanjutan Iqro 6 atau Tadabbur Juz \'Amma) agar semangat belajar tidak terputus.',
+      source: quran('17/27')
+    }
+  ]
+};
+
 export const courseLinks = [
   { href: '/tazkiyah', title: tazkiyah.title, description: tazkiyah.description },
   { href: '/aqidah', title: aqidah.title, description: aqidah.description },
@@ -9742,6 +9979,9 @@ export const courseLinks = [
   { href: '/sirah', title: sirah.title, description: sirah.description },
   { href: '/tajweed', title: 'Ilmu Tajwid & Makhraj Huruf', description: '20 kaidah bacaan, 17 makhraj dalam 5 wilayah, serta latihan artikulasi huruf.' },
   { href: '/iqro', title: 'Praktik Baca Iqro 1–6', description: 'Latihan membaca bertahap dari Iqro 1 hingga Iqro 6 dengan audio pelafalan dan uji suara.' },
+  { href: '/lanjutan-iqro-6', title: lanjutanIqro6.title, description: lanjutanIqro6.description },
+  { href: '/multazam', title: multazam.title, description: multazam.description },
+  { href: '/haflah', title: haflah.title, description: haflah.description },
   { href: '/balaghoh', title: balaghoh.title, description: balaghoh.description },
   { href: '/alam-ghaib', title: alamGhaib.title, description: alamGhaib.description },
   { href: '/adab-ikhtilaf', title: adabIkhtilaf.title, description: adabIkhtilaf.description },
