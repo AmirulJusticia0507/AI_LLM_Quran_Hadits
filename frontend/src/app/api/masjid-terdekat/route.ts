@@ -114,7 +114,7 @@ async function fetchFromOverpass(
   lng: number,
   radius: number
 ): Promise<MosqueApiItem[] | null> {
-  const query = `[out:json][timeout:12];nwr["amenity"="place_of_worship"]["religion"="muslim"](around:${radius},${lat},${lng});out center tags 80;`;
+  const query = `[out:json][timeout:14];nwr["amenity"="place_of_worship"]["religion"="muslim"](around:${radius},${lat},${lng});out center tags 200;`;
 
   for (const endpoint of OVERPASS_ENDPOINTS) {
     try {
@@ -181,7 +181,7 @@ async function fetchFromPhoton(
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), 7000);
         try {
-          const url = `https://photon.komoot.io/api/?q=${q}&lat=${lat}&lon=${lng}&limit=25`;
+          const url = `https://photon.komoot.io/api/?q=${q}&lat=${lat}&lon=${lng}&limit=50`;
           const res = await fetch(url, {
             headers: { 'User-Agent': USER_AGENT },
             signal: controller.signal,

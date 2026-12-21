@@ -72,6 +72,7 @@ export default function MasjidTerdekat() {
   const [coords, setCoords] = useState<Coords>(DEFAULT_COORDS);
   const [radius, setRadius] = useState<number>(2000);
   const [typeFilter, setTypeFilter] = useState<'all' | 'masjid' | 'musholla' | 'favorites'>('all');
+  const [sortOrder, setSortOrder] = useState<'nearest' | 'farthest'>('nearest');
   const [keywordFilter, setKeywordFilter] = useState('');
   const [cityQuery, setCityQuery] = useState('');
   const [mosques, setMosques] = useState<MosquePlace[]>([]);
@@ -191,11 +192,11 @@ export default function MasjidTerdekat() {
     };
   }, [fetchNearbyMosques]);
 
-  const handleCitySearch = async (e: React.FormEvent) => {
-    e.preventDefault();
-    const q = cityQuery.trim();
+  const searchCityArea = async (areaName: string) => {
+    const q = areaName.trim();
     if (!q) return;
 
+    setCityQuery(q);
     setLoading(true);
     setErrorMsg(null);
     try {
@@ -220,6 +221,11 @@ export default function MasjidTerdekat() {
     }
   };
 
+  const handleCitySearch = async (e: React.FormEvent) => {
+    e.preventDefault();
+    await searchCityArea(cityQuery);
+  };
+
   const handleRadiusChange = (nextRadius: number) => {
     setRadius(nextRadius);
     void fetchNearbyMosques(coords, nextRadius);
@@ -229,13 +235,33 @@ export default function MasjidTerdekat() {
     const source = typeFilter === 'favorites' ? favorites : mosques;
     const q = keywordFilter.trim().toLowerCase();
 
-    return source.filter((item) => {
+    const filtered = source.filter((item) => {
       if (typeFilter === 'masjid' && item.type !== 'masjid') return false;
       if (typeFilter === 'musholla' && item.type !== 'musholla') return false;
       if (!q) return true;
       return item.name.toLowerCase().includes(q) || item.address.toLowerCase().includes(q);
     });
-  }, [mosques, favorites, typeFilter, keywordFilter]);
+
+    return [...filtered].sort((a, b) =>
+      sortOrder === 'nearest'
+        ? a.distanceMeters - b.distanceMeters
+        : b.distanceMeters - a.distanceMeters
+    );
+  }, [mosques, favorites, typeFilter, keywordFilter, sortOrder]);
+
+  const closestPlace = useMemo(() => {
+    if (displayedList.length === 0) return null;
+    return displayedList.reduce((min, cur) =>
+      cur.distanceMeters < min.distanceMeters ? cur : min
+    );
+  }, [displayedList]);
+
+  const farthestPlace = useMemo(() => {
+    if (displayedList.length === 0) return null;
+    return displayedList.reduce((max, cur) =>
+      cur.distanceMeters > max.distanceMeters ? cur : max
+    );
+  }, [displayedList]);
 
   const googleMapsSearchUrl = `https://www.google.com/maps/search/masjid/@${coords.lat},${coords.lng},15z`;
 
@@ -353,6 +379,24 @@ export default function MasjidTerdekat() {
             ))}
           </div>
         </div>
+
+        {/* Quick Pick Areas */}
+        <div className="flex flex-wrap items-center gap-1.5 text-xs">
+          <span className="text-slate-500 dark:text-slate-400 mr-1">Pilih Cepat:</span>
+          {['Yogyakarta', 'Sleman DIY', 'Bantul DIY', 'Jakarta Pusat', 'Bandung', 'Surabaya'].map(
+            (area) => (
+              <button
+                key={area}
+                type="button"
+                onClick={() => void searchCityArea(area)}
+                disabled={loading}
+                className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-emerald-50 hover:text-emerald-700 dark:hover:bg-emerald-950/50 transition-colors cursor-pointer"
+              >
+                {area}
+              </button>
+            )
+          )}
+        </div>
       </section>
 
       {/* Filter Results */}
@@ -405,27 +449,53 @@ export default function MasjidTerdekat() {
           </button>
         </div>
 
-        <div className="relative w-full sm:w-64">
-          <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-          <input
-            type="text"
-            value={keywordFilter}
-            onChange={(e) => setKeywordFilter(e.target.value)}
-            placeholder="Saring nama masjid..."
-            className="w-full pl-8 pr-8 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
-          />
-          {keywordFilter && (
-            <button
-              type="button"
-              onClick={() => setKeywordFilter('')}
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer"
-              aria-label="Hapus filter nama"
-            >
-              <X className="w-3.5 h-3.5" />
-            </button>
-          )}
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setSortOrder((s) => (s === 'nearest' ? 'farthest' : 'nearest'))}
+            className="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-emerald-500 transition-colors cursor-pointer"
+          >
+            Urutan: {sortOrder === 'nearest' ? 'Terdekat → Terjauh' : 'Terjauh → Terdekat'}
+          </button>
+
+          <div className="relative w-full sm:w-60">
+            <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              type="text"
+              value={keywordFilter}
+              onChange={(e) => setKeywordFilter(e.target.value)}
+              placeholder="Saring nama masjid..."
+              className="w-full pl-8 pr-8 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
+            />
+            {keywordFilter && (
+              <button
+                type="button"
+                onClick={() => setKeywordFilter('')}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer"
+                aria-label="Hapus filter nama"
+              >
+                <X className="w-3.5 h-3.5" />
+              </button>
+            )}
+          </div>
         </div>
       </section>
+
+      {!loading && displayedList.length > 0 && closestPlace && farthestPlace && (
+        <div className="rounded-xl border border-emerald-200 dark:border-emerald-800/70 bg-emerald-50/70 dark:bg-emerald-950/30 px-4 py-3 text-xs text-emerald-900 dark:text-emerald-200 flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span>
+            Ditemukan <strong>{displayedList.length}</strong> lokasi
+          </span>
+          <span>
+            • Terdekat: <strong>{closestPlace.name}</strong> ({formatDistance(closestPlace.distanceMeters)})
+          </span>
+          {displayedList.length > 1 && (
+            <span>
+              • Terjauh: <strong>{farthestPlace.name}</strong> ({formatDistance(farthestPlace.distanceMeters)})
+            </span>
+          )}
+        </div>
+      )}
 
       {errorMsg && (
         <div className="rounded-2xl border border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/30 p-4 text-sm text-amber-800 dark:text-amber-200">
@@ -454,9 +524,10 @@ export default function MasjidTerdekat() {
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {displayedList.map((place) => {
+          {displayedList.map((place, idx) => {
             const isFav = favorites.some((f) => f.id === place.id);
             const gmapsDirUrl = `https://www.google.com/maps/dir/?api=1&destination=${place.lat},${place.lng}`;
+            const rankNumber = sortOrder === 'nearest' ? idx + 1 : displayedList.length - idx;
 
             return (
               <article
@@ -466,6 +537,9 @@ export default function MasjidTerdekat() {
                 <div className="flex items-start justify-between gap-3">
                   <div className="space-y-1.5">
                     <div className="flex items-center gap-2 flex-wrap">
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-[11px] font-bold text-slate-600 dark:text-slate-300">
+                        #{rankNumber}
+                      </span>
                       <h2 className="text-base font-bold text-slate-900 dark:text-white">
                         {place.name}
                       </h2>
