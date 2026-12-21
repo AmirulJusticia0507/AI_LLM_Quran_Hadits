@@ -344,6 +344,10 @@ export default function LearningPage() {
           <span className="block text-xs uppercase tracking-wider text-emerald-200 mb-1">Mimbar &amp; DKM</span>
           Penyusun Naskah Khutbah
         </Link>
+        <Link href="/nama-islami" className="block rounded-2xl bg-linear-to-br from-emerald-700 to-teal-950 p-6 text-white font-semibold shadow-sm hover:scale-[1.01] transition-transform">
+          <span className="block text-xs uppercase tracking-wider text-emerald-200 mb-1">Keluarga &amp; Parenting</span>
+          Nama Islami Anak (Putra &amp; Putri)
+        </Link>
       </div>
 
       <Link
