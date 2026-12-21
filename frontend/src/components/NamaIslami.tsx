@@ -34,6 +34,7 @@ const CATEGORIES: Array<'all' | NameCategory> = [
   'Sahabiyah & Tokoh Wanita',
   'Al-Qur’an & Sifat Mulia',
   'Hamba Allah (Abdul ...)',
+  'Islami Modern & Kekinian',
 ];
 
 type GenderFilter = 'all' | NameGender | 'favorites';
