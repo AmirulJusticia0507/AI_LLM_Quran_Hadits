@@ -348,6 +348,10 @@ export default function LearningPage() {
           <span className="block text-xs uppercase tracking-wider text-emerald-200 mb-1">Keluarga &amp; Parenting</span>
           Nama Islami Anak (Putra &amp; Putri)
         </Link>
+        <Link href="/masjid-terdekat" className="block rounded-2xl bg-linear-to-br from-teal-700 to-emerald-950 p-6 text-white font-semibold shadow-sm hover:scale-[1.01] transition-transform">
+          <span className="block text-xs uppercase tracking-wider text-emerald-200 mb-1">Ibadah &amp; Lokasi</span>
+          Masjid &amp; Musholla Terdekat
+        </Link>
       </div>
 
       <Link
