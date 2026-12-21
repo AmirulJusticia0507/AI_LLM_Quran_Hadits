@@ -9,6 +9,7 @@ interface MosqueApiItem {
   address: string;
   distanceMeters: number;
   direction: string;
+  imageUrl?: string;
 }
 
 interface OverpassElement {
@@ -109,6 +110,76 @@ function buildOverpassAddress(tags: Record<string, string>): string {
   return parts.length > 0 ? parts.join(', ') : 'Alamat belum tercatat di OpenStreetMap';
 }
 
+function extractOsmImage(tags: Record<string, string>): string | undefined {
+  const rawImg = tags.image?.trim();
+  if (rawImg && /^https?:\/\/.+\.(jpg|jpeg|png|webp)/i.test(rawImg)) {
+    return rawImg;
+  }
+  const commons = tags.wikimedia_commons?.trim();
+  if (commons) {
+    const fileName = commons.replace(/^File:/i, '').trim();
+    if (fileName && /\.(jpg|jpeg|png|webp)$/i.test(fileName)) {
+      return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(fileName)}?width=640`;
+    }
+  }
+  return undefined;
+}
+
+async function lookupMosquePhoto(name: string): Promise<string | null> {
+  const cleanName = name.trim();
+  if (!cleanName || cleanName.toLowerCase().includes('tanpa nama')) return null;
+
+  // 1. Try Indonesian Wikipedia pageimages
+  try {
+    const wpUrl = `https://id.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(cleanName)}&gsrlimit=2&prop=pageimages&pithumbsize=640&format=json`;
+    const wpRes = await fetch(wpUrl, { headers: { 'User-Agent': USER_AGENT } });
+    if (wpRes.ok) {
+      const wpData = (await wpRes.json()) as {
+        query?: { pages?: Record<string, { title?: string; thumbnail?: { source?: string } }> };
+      };
+      const pages = Object.values(wpData.query?.pages || {});
+      for (const page of pages) {
+        const title = (page.title || '').toLowerCase();
+        if (
+          page.thumbnail?.source &&
+          (title.includes('masjid') || title.includes('musholla') || title.includes('musala'))
+        ) {
+          return page.thumbnail.source;
+        }
+      }
+    }
+  } catch {
+    // Ignore Wikipedia error
+  }
+
+  // 2. Fallback to Wikimedia Commons file search
+  try {
+    const cmUrl = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(cleanName)}&gsrlimit=5&prop=imageinfo&iiprop=url&iiurlwidth=640&format=json`;
+    const cmRes = await fetch(cmUrl, { headers: { 'User-Agent': USER_AGENT } });
+    if (cmRes.ok) {
+      const cmData = (await cmRes.json()) as {
+        query?: {
+          pages?: Record<
+            string,
+            { title?: string; imageinfo?: Array<{ thumburl?: string; url?: string }> }
+          >;
+        };
+      };
+      const pages = Object.values(cmData.query?.pages || {});
+      for (const page of pages) {
+        const title = (page.title || '').toLowerCase();
+        if (!/\.(jpg|jpeg|png|webp)$/i.test(title)) continue;
+        const url = page.imageinfo?.[0]?.thumburl || page.imageinfo?.[0]?.url;
+        if (url) return url;
+      }
+    }
+  } catch {
+    // Ignore Wikimedia Commons error
+  }
+
+  return null;
+}
+
 async function fetchFromOverpass(
   lat: number,
   lng: number,
@@ -157,6 +228,7 @@ async function fetchFromOverpass(
           address: buildOverpassAddress(tags),
           distanceMeters: haversineMeters(lat, lng, elLat, elLng),
           direction: bearingDirection(lat, lng, elLat, elLng),
+          imageUrl: extractOsmImage(tags),
         });
       }
       return items.sort((a, b) => a.distanceMeters - b.distanceMeters);
@@ -290,7 +362,13 @@ async function fetchFromNominatim(
 
 export async function GET(request: NextRequest) {
   const { searchParams } = request.nextUrl;
+  const photoName = searchParams.get('photoName');
   const city = searchParams.get('city');
+
+  if (photoName && photoName.trim()) {
+    const imageUrl = await lookupMosquePhoto(photoName);
+    return NextResponse.json({ imageUrl });
+  }
 
   // Geocode city if requested
   if (city && city.trim()) {

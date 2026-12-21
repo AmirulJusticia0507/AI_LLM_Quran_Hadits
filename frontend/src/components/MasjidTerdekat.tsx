@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 
 import Link from 'next/link';
 import {
   ArrowLeft,
+  Camera,
   Compass,
   ExternalLink,
   Heart,
@@ -31,6 +32,95 @@ interface MosquePlace {
   address: string;
   distanceMeters: number;
   direction: string;
+  imageUrl?: string;
+}
+
+const photoCache = new Map<string, string | null>();
+
+function MosquePhotoBanner({
+  name,
+  type,
+  initialUrl,
+  autoLookup,
+}: {
+  name: string;
+  type: 'masjid' | 'musholla';
+  initialUrl?: string;
+  autoLookup: boolean;
+}) {
+  const [fetchedUrl, setFetchedUrl] = useState<string | null>(() => {
+    const cached = photoCache.get(name);
+    return cached !== undefined ? cached : null;
+  });
+  const [failedUrl, setFailedUrl] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (initialUrl || !autoLookup || photoCache.has(name)) return;
+
+    let cancelled = false;
+    void fetch(`/api/masjid-terdekat?photoName=${encodeURIComponent(name)}`)
+      .then((res) => (res.ok ? res.json() : { imageUrl: null }))
+      .then((data: { imageUrl?: string | null }) => {
+        const url = data.imageUrl ?? null;
+        photoCache.set(name, url);
+        if (!cancelled && url) {
+          setFetchedUrl(url);
+        }
+      })
+      .catch(() => {
+        photoCache.set(name, null);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [name, initialUrl, autoLookup]);
+
+  const effectiveUrl = initialUrl || fetchedUrl;
+  const imgFailed = Boolean(effectiveUrl && failedUrl === effectiveUrl);
+
+  if (effectiveUrl && !imgFailed) {
+    return (
+      <div className="relative h-40 w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={effectiveUrl}
+          alt={name}
+          loading="lazy"
+          onError={() => setFailedUrl(effectiveUrl)}
+          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+        />
+        <span className="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-black/55 text-[10px] text-white backdrop-blur-xs">
+          Wikimedia / OSM
+        </span>
+      </div>
+    );
+  }
+
+  return (
+    <div
+      className={`relative h-28 w-full overflow-hidden flex items-center justify-center ${
+        type === 'masjid'
+          ? 'bg-linear-to-br from-emerald-800 via-emerald-900 to-teal-950'
+          : 'bg-linear-to-br from-teal-800 via-teal-900 to-slate-900'
+      }`}
+    >
+      <svg
+        viewBox="0 0 120 70"
+        className="w-24 h-14 text-emerald-200/35"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path d="M60 6c-3 6-10 10-14 16-3 5-3 10-3 14h34c0-4 0-9-3-14-4-6-11-10-14-16z" />
+        <rect x="22" y="28" width="8" height="34" rx="1" />
+        <path d="M26 18l-4 10h8l-4-10z" />
+        <rect x="90" y="28" width="8" height="34" rx="1" />
+        <path d="M94 18l-4 10h8l-4-10z" />
+        <rect x="34" y="36" width="52" height="26" rx="2" />
+        <path d="M55 62V49a5 5 0 0 1 10 0v13H55z" fill="#064e3b" />
+      </svg>
+    </div>
+  );
 }
 
 const DEFAULT_COORDS: Coords = {
@@ -527,68 +617,89 @@ export default function MasjidTerdekat() {
           {displayedList.map((place, idx) => {
             const isFav = favorites.some((f) => f.id === place.id);
             const gmapsDirUrl = `https://www.google.com/maps/dir/?api=1&destination=${place.lat},${place.lng}`;
+            const gmapsPhotoUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.name)}@${place.lat},${place.lng}`;
             const rankNumber = sortOrder === 'nearest' ? idx + 1 : displayedList.length - idx;
 
             return (
               <article
                 key={place.id}
-                className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 flex flex-col justify-between gap-4 shadow-xs hover:border-emerald-300 dark:hover:border-emerald-700 transition-colors"
+                className="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden flex flex-col justify-between shadow-xs hover:border-emerald-300 dark:hover:border-emerald-700 transition-colors"
               >
-                <div className="flex items-start justify-between gap-3">
-                  <div className="space-y-1.5">
-                    <div className="flex items-center gap-2 flex-wrap">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-[11px] font-bold text-slate-600 dark:text-slate-300">
-                        #{rankNumber}
-                      </span>
-                      <h2 className="text-base font-bold text-slate-900 dark:text-white">
-                        {place.name}
-                      </h2>
-                      <span
-                        className={`px-2 py-0.5 rounded-full text-[11px] font-semibold ${
-                          place.type === 'masjid'
-                            ? 'bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300'
-                            : 'bg-teal-100 dark:bg-teal-900/50 text-teal-700 dark:text-teal-300'
-                        }`}
-                      >
-                        {place.type === 'masjid' ? 'Masjid' : 'Musholla'}
-                      </span>
+                <MosquePhotoBanner
+                  name={place.name}
+                  type={place.type}
+                  initialUrl={place.imageUrl}
+                  autoLookup={idx < 16}
+                />
+
+                <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="space-y-1.5">
+                      <div className="flex items-center gap-2 flex-wrap">
+                        <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-[11px] font-bold text-slate-600 dark:text-slate-300">
+                          #{rankNumber}
+                        </span>
+                        <h2 className="text-base font-bold text-slate-900 dark:text-white">
+                          {place.name}
+                        </h2>
+                        <span
+                          className={`px-2 py-0.5 rounded-full text-[11px] font-semibold ${
+                            place.type === 'masjid'
+                              ? 'bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300'
+                              : 'bg-teal-100 dark:bg-teal-900/50 text-teal-700 dark:text-teal-300'
+                          }`}
+                        >
+                          {place.type === 'masjid' ? 'Masjid' : 'Musholla'}
+                        </span>
+                      </div>
+                      <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                        {place.address}
+                      </p>
                     </div>
-                    <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                      {place.address}
-                    </p>
+
+                    <div className="text-right shrink-0">
+                      <p className="text-sm font-bold text-emerald-700 dark:text-emerald-400">
+                        {formatDistance(place.distanceMeters)}
+                      </p>
+                      <p className="text-[11px] text-slate-400">Arah {place.direction}</p>
+                    </div>
                   </div>
 
-                  <div className="text-right shrink-0">
-                    <p className="text-sm font-bold text-emerald-700 dark:text-emerald-400">
-                      {formatDistance(place.distanceMeters)}
-                    </p>
-                    <p className="text-[11px] text-slate-400">Arah {place.direction}</p>
+                  <div className="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800">
+                    <div className="flex items-center gap-3">
+                      <a
+                        href={gmapsDirUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline"
+                      >
+                        <Navigation className="w-3.5 h-3.5" />
+                        Petunjuk Arah
+                      </a>
+                      <a
+                        href={gmapsPhotoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-emerald-700 dark:hover:text-emerald-400 hover:underline"
+                      >
+                        <Camera className="w-3.5 h-3.5" />
+                        Foto Maps
+                      </a>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => toggleFavorite(place)}
+                      className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
+                        isFav
+                          ? 'bg-rose-50 dark:bg-rose-950/40 text-rose-600'
+                          : 'text-slate-400 hover:text-rose-600'
+                      }`}
+                      title={isFav ? 'Hapus dari favorit' : 'Simpan masjid favorit'}
+                    >
+                      <Heart className={`w-4 h-4 ${isFav ? 'fill-current' : ''}`} />
+                    </button>
                   </div>
-                </div>
-
-                <div className="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800">
-                  <a
-                    href={gmapsDirUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline"
-                  >
-                    <Navigation className="w-3.5 h-3.5" />
-                    Petunjuk Arah
-                  </a>
-
-                  <button
-                    type="button"
-                    onClick={() => toggleFavorite(place)}
-                    className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
-                      isFav
-                        ? 'bg-rose-50 dark:bg-rose-950/40 text-rose-600'
-                        : 'text-slate-400 hover:text-rose-600'
-                    }`}
-                    title={isFav ? 'Hapus dari favorit' : 'Simpan masjid favorit'}
-                  >
-                    <Heart className={`w-4 h-4 ${isFav ? 'fill-current' : ''}`} />
-                  </button>
                 </div>
               </article>
             );
