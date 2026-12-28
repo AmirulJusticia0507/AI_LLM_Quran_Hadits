@@ -763,7 +763,7 @@ export const komparasi: Course = {
         'Pembakuan Ejaan "Jesus" (1629–1769) & "Yesus" di Indonesia: Ejaan "Jesus" mulai dipakai pada revisi KJV Cambridge (1629 & 1638) dan dibakukan permanen pada revisi KJV Benjamin Blayney tahun 1769. Sementara di Indonesia, kata "Yesus" diserap dari bahasa Belanda "Jezus" (yang tetap melafalkan huruf "J" sebagai "Y"). Dalam Al-Qur’an, namanya disebut ‘Isa (عيسى).',
       ],
       practice: 'Pahami bahwa perbedaan pelafalan Yeshua, Iēsous, Iesus, Jesus, Yesus, dan ‘Isa berakar dari pergeseran bahasa lintas abad, bukan merujuk pada sosok yang berbeda.',
-      source: quran('3/45'),
+      source: { label: 'Unduh PDF Bukti Sejarah & Garis Bawah Warna', href: '/docs/asal-usul-nama-yesus-jesus.pdf' },
     },
     {
       id: 'nubuat-muhammad',
