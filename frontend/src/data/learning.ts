@@ -751,6 +751,21 @@ export const komparasi: Course = {
       source: quran('5/73'),
     },
     {
+      id: 'asal-usul-nama-yesus-jesus',
+      title: 'Asal-Usul Nama Yeshua, Iēsous, Iesus, Jesus, hingga Yesus (Abad ke-1 s/d Modern)',
+      category: 'Sejarah Bahasa',
+      summary: 'Jejak perubahan linguistik dan aksara dari nama asli Ibrani-Aram "Yeshua" hingga menjadi ejaan "Jesus" dan "Yesus".',
+      points: [
+        'Abad ke-1 M (Ibrani–Aram): Semasa hidupnya, Nabi Isa dipanggil Yeshua (יֵשׁוּעַ), bentuk ringkas dari Yehoshua (יְהוֹשֻׁעַ, "YHWH menyelamatkan"). Pada masa ini bunyi maupun huruf "J" belum ada.',
+        'Abad ke-1 s/d ke-2 M (Yunani Koine): Saat Injil ditulis dalam bahasa Yunani, Yeshua disesuaikan menjadi Iēsous (Ἰησοῦς) karena bahasa Yunani tidak memiliki bunyi "sy/sh", tidak memakai konsonan "y" di awal kata tersebut, dan menambahkan akhiran "-s" untuk nama laki-laki.',
+        'Abad ke-2 s/d Abad Pertengahan (Latin Vetus Latina & Vulgata): Nama Iēsous ditransliterasikan ke huruf Latin menjadi Iesus (tetap diawali huruf "I", bukan "J"). Selama lebih dari 1.000 tahun, huruf "I" dan "J" belum dipisahkan.',
+        'Tahun 1524 (Lahirnya Huruf "J"): Ahli tata bahasa Italia Gian Giorgio Trissino pertama kali memisahkan huruf "J" (konsonan) dari "I" (vokal). Namun percetakan Alkitab awal—termasuk King James Version (KJV) edisi pertama tahun 1611—masih menulis "Iesus".',
+        'Pembakuan Ejaan "Jesus" (1629–1769) & "Yesus" di Indonesia: Ejaan "Jesus" mulai dipakai pada revisi KJV Cambridge (1629 & 1638) dan dibakukan permanen pada revisi KJV Benjamin Blayney tahun 1769. Sementara di Indonesia, kata "Yesus" diserap dari bahasa Belanda "Jezus" (yang tetap melafalkan huruf "J" sebagai "Y"). Dalam Al-Qur’an, namanya disebut ‘Isa (عيسى).',
+      ],
+      practice: 'Pahami bahwa perbedaan pelafalan Yeshua, Iēsous, Iesus, Jesus, Yesus, dan ‘Isa berakar dari pergeseran bahasa lintas abad, bukan merujuk pada sosok yang berbeda.',
+      source: quran('3/45'),
+    },
+    {
       id: 'nubuat-muhammad',
       title: 'Nubuat Nabi Terakhir (Muhammad ﷺ) dalam Alkitab',
       category: 'Nubuat Kenabian',

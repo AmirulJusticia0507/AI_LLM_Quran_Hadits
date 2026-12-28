@@ -78,6 +78,6 @@ export const categoryEnglish: Record<string, string> = {
   'Prinsip Dasar': 'Basic principles', 'Larangan Utama': 'Key prohibitions', 'Transaksi Harta': 'Property transactions', 'Kemitraan Bisnis': 'Business partnerships', 'Fikih Kontemporer': 'Contemporary fiqh',
   'Kategori Makanan': 'Food categories', 'Proses Halal': 'Halal processing', 'Zat Berbahaya': 'Harmful substances', 'Industri Pangan': 'Food industry',
   'Prinsip Kedokteran': 'Medical principles', 'Tindakan Medis': 'Medical procedures', 'Teknologi Medis': 'Medical technology',
-  'Tauhid & Logika': 'Tawhid and reason', 'Kenabian Isa AS': 'Prophethood of Jesus', 'Komparasi Alkitab': 'Biblical comparison',
+  'Tauhid & Logika': 'Tawhid and reason', 'Kenabian Isa AS': 'Prophethood of Jesus', 'Komparasi Alkitab': 'Biblical comparison', 'Sejarah Bahasa': 'Linguistic History',
   'Maani': 'Ma‘ani', 'Bayan': 'Bayan', 'Badi': 'Badi‘',
 };
