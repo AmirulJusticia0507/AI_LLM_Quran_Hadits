@@ -766,6 +766,21 @@ export const komparasi: Course = {
       source: { label: 'Unduh PDF Bukti Sejarah & Garis Bawah Warna', href: '/docs/asal-usul-nama-yesus-jesus.pdf' },
     },
     {
+      id: 'perbedaan-kanon-alkitab-vs-quran',
+      title: '114 Surah Al-Qur’an vs Perbedaan Jumlah Kitab Alkitab (66, 73, 78, 81)',
+      category: 'Komparasi Alkitab',
+      summary: 'Al-Qur’an di seluruh dunia mutlak 114 surah dalam satu mushaf yang sama, sedangkan jumlah kitab dalam Alkitab berbeda-beda antar-aliran Kristen.',
+      points: [
+        'Al-Qur’an Mutlak 114 Surah (30 Juz, 6.236 Ayat): Seluruh umat Islam di dunia sepakat pada satu mushaf yang sama sejak masa sahabat (Mushaf Utsmani) karena dijaga lewat hafalan massal (mutawatir) dan catatan langsung dalam satu bahasa Arab.',
+        'Alkitab Protestan (66 Kitab = 39 PL + 27 PB): Pada abad ke-16, Martin Luther membuang 7 kitab dari Alkitab Katolik dan menyebutnya Apokrifa, sehingga hanya memakai kanon Ibrani Yahudi (Teks Masoret).',
+        'Alkitab Katolik (73 Kitab = 46 PL + 27 PB): Mempertahankan 7 kitab Deuterokanonika (Tobit, Yudit, 1–2 Makabe, Kebijaksanaan Salomo, Sirakh, Barukh) dari terjemahan Yunani Septuaginta dan meresmikannya di Konsili Trente (1546).',
+        'Alkitab Ortodoks Timur (±78 Kitab, berkisar 76–79) & Ortodoks Ethiopia (81 Kitab): Ortodoks Timur menambah kitab Septuaginta seperti 1 Esdras, 3 Makabe, Doa Manasye, dan Mazmur 151; sedangkan Gereja Tewahedo Ethiopia memiliki kanon terluas (81 kitab) termasuk Kitab Henokh dan Kitab Yobel.',
+        'Akar Perbedaan: Batas kitab suci Alkitab ditetapkan oleh konsili-konsili gereja ratusan tahun setelah Nabi Isa tiada, berbeda dengan Al-Qur’an yang terjaga utuh 114 surah sejak generasi pertama (QS. Al-Hijr: 9).',
+      ],
+      practice: 'Gunakan data perbedaan kanon ini untuk menunjukkan kemurnian penjagaan Al-Qur’an secara historis tanpa menyakiti perasaan lawan bicara.',
+      source: quran('15/9'),
+    },
+    {
       id: 'nubuat-muhammad',
       title: 'Nubuat Nabi Terakhir (Muhammad ﷺ) dalam Alkitab',
       category: 'Nubuat Kenabian',
