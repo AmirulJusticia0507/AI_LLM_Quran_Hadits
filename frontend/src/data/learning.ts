@@ -795,6 +795,20 @@ export const komparasi: Course = {
       source: quran('7/157'),
     },
     {
+      id: 'perpuluhan-pengakuan-dosa-indulgensi',
+      title: 'Mengenal Perpuluhan, Bilik Pengakuan Dosa, & Surat Indulgensi vs Prinsip Islam',
+      category: 'Komparasi Alkitab',
+      summary: 'Penjelasan praktik perpuluhan (10%), pengakuan dosa di hadapan romo/pastor, serta sejarah surat pengampunan dosa (indulgensi) dan perbandingannya dengan ajaran Islam.',
+      points: [
+        'Batas Toleransi Akidah (QS. Al-Kafirun: 6): "Untukmu agamamu, dan untukkulah agamaku." Islam menghormati kebebasan beragama tanpa memaksa, sekaligus menjaga akidah dan memahami praktik ajaran lain secara objektif.',
+        'Perpuluhan (Tithe 10%) vs Zakat: Dalam tradisi gereja, perpuluhan menyisihkan 10% penghasilan (berakar dari Imamat 27:30 & Maleakhi 3:10 untuk suku Lewi/Bait Suci). Dalam Islam, zakat harta (mal) hanya 2,5% bagi yang hartanya mencapai nishab & haul, dan penyalurannya ditetapkan Allah untuk 8 golongan (QS. At-Taubah: 60), terutama fakir miskin.',
+        'Bilik Pengakuan Dosa (Confession) vs Taubat Langsung: Dalam Gereja Katolik/Ortodoks, jemaat mengaku dosa secara lisan kepada romo/pastor untuk menerima absolusi (penafsiran Yohanes 20:23). Dalam Islam, tidak ada perantara manusia untuk mengampuni dosa—hamba bertaubat langsung kepada Allah kapan saja (QS. Az-Zumar: 53).',
+        'Surat Pengampunan Dosa (Indulgensi Abad Pertengahan): Pada abad pertengahan, praktik surat indulgensi (pengurangan siksa dosa) sempat diperjualbelikan dengan uang—puncaknya pada 1517 untuk dana Basilika Santo Petrus—yang memicu protes Martin Luther (95 Dalil) hingga lahirnya Protestan; jual-beli surat ini baru dilarang Gereja Katolik pada 1567. Dalam Islam, ampunan Allah tidak pernah dijual atau diterbitkan dalam bentuk surat oleh manusia.',
+      ],
+      practice: 'Syukuri kemudahan syariat Islam: ibadah, sedekah, dan taubat dilakukan langsung kepada Allah tanpa perantara manusia atau biaya tebusan dosa.',
+      source: quran('109/6'),
+    },
+    {
       id: 'adab-dialog',
       title: 'Adab & Metode Ilmiah Berdialog dengan Ahli Kitab',
       category: 'Metode Dialog',
